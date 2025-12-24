@@ -1,0 +1,31 @@
+name: Validate PR
+
+on:
+  pull_request:
+    branches: [ "release/1.6.0" ]
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v2
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v2
+        with:
+          dotnet-version: 8.0.x
+      - name: Add nuget source
+        run: dotnet nuget add source --username ${{ secrets.READ_GH_PACKAGES_USER }} --password ${{ secrets.READ_GH_PACKAGES_PASS }} --store-password-in-clear-text --name github "https://nuget.pkg.github.com/edenlabllc/index.json"
+      - uses: actions/cache@v3
+        with:
+          path: ~/.nuget/packages
+          key: ${{ runner.os }}-nuget-${{ hashFiles('**/packages.lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-nuget-
+      - name: Restore dependencies
+        run: dotnet restore Terrasoft.Configuration.sln
+      - name: Build
+        run: dotnet build --no-restore Terrasoft.Configuration.sln
+      - name: Test
+        run: dotnet test --no-restore Terrasoft.Configuration.sln

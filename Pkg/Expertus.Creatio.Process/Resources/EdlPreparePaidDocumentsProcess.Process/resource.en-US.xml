@@ -1,0 +1,423 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Зміна замовлення" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Caption" Value="Зміна замовлення для авансу" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask2.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Caption" Value="Скасування договорів" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Parameters.EntitySchemaUId.Caption" Value="Object" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Parameters.IsMatchConditions.Caption" Value="If object meets the following conditions" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask3.Parameters.RecordColumnValues.Caption" Value="Set column values" />
+			<Item Name="BaseElements.ConditionalSequenceFlow10.Caption" Value="ID Замовлення заповнене" />
+			<Item Name="BaseElements.ConditionalSequenceFlow11.Caption" Value="Є продукти в замовленні" />
+			<Item Name="BaseElements.ConditionalSequenceFlow13.Caption" Value="Сценарій оплати НЕ аванс" />
+			<Item Name="BaseElements.ConditionalSequenceFlow14.Caption" Value="Аванс" />
+			<Item Name="BaseElements.ConditionalSequenceFlow15.Caption" Value="КА заповненний" />
+			<Item Name="BaseElements.ConditionalSequenceFlow16.Caption" Value=" Стадія замовлення НЕ Закрито успішно або Закрито неуспішно" />
+			<Item Name="BaseElements.ConditionalSequenceFlow18.Caption" Value="Сценарій оплати - Оплата частинами" />
+			<Item Name="BaseElements.ConditionalSequenceFlow19.Caption" Value="Стадія замовлення НЕ Закрито успішно або Закрито неуспішно" />
+			<Item Name="BaseElements.ConditionalSequenceFlow21.Caption" Value="pdf" />
+			<Item Name="BaseElements.ConditionalSequenceFlow22.Caption" Value="Є ДФ для налаштування" />
+			<Item Name="BaseElements.ConditionalSequenceFlow23.Caption" Value="КА заповненний" />
+			<Item Name="BaseElements.ConditionalSequenceFlow3.Caption" Value="КА заповненний" />
+			<Item Name="BaseElements.ConditionalSequenceFlow6.Caption" Value="Кількість однакова" />
+			<Item Name="BaseElements.ConditionalSequenceFlow8.Caption" Value="Дата оновлення інформації за день до формування документів" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Caption" Value="Новий Email" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Account.DisplayValue" Value="[#Читаємо замовлення.Перший елемент результуючої колекції.Контрагент#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.ActivityCategory.Caption" Value="Category" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.ActivityCategory.DisplayValue" Value="[#Lookup.961e2086-a12b-4d27-b095-40b1e64d6cc0.8038a396-7825-e011-8165-00155d043204#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.ActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Attachments1.Attachments1FileLocator.Caption" Value="Attachment" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Attachments1.Attachments1FileLocator.DisplayValue" Value="[#Всі фали замовлення.Колекція файлів:Файл#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Attachments1.Caption" Value="Attachments collection" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Attachments1.DisplayValue" Value="[#Всі фали замовлення.Колекція файлів#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Body.Caption" Value="Body" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.BodyConfig.Caption" Value="Body config for content builder" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.BodyTemplateType.Caption" Value="What kind of email to send?" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.BodyTemplateType.DisplayValue" Value="Лист за шаблоном" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.BtcBtcPrescript.Caption" Value="Prescripts" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.BtcLicenses.Caption" Value="УКД" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Change.Caption" Value="Change" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Contact.DisplayValue" Value="[#Читаємо замовлення.Перший елемент результуючої колекції.Контакт#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.CreateActivity.Caption" Value="Create activity" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.CreateActivity.DisplayValue" Value="false" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Duration.DisplayValue" Value="5" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.EmailTemplateEntityId.Caption" Value="Record for macros" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.EmailTemplateEntityId.DisplayValue" Value="[#Замовлення#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.EmailTemplateId.Caption" Value="Template message" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.EmailTemplateId.DisplayValue" Value="Документи для передплати (US)" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Event.Caption" Value="Event" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.ExecutionContext.Caption" Value="Execution context" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.IgnoreErrors.Caption" Value="Ignore email errors" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.IgnoreErrors.DisplayValue" Value="True" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Importance.Caption" Value="Importance" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Importance.DisplayValue" Value="1" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Incident.Caption" Value="Incident" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Listing.Caption" Value="Listing" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Opportunity.Caption" Value="Opportunity" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Order.Caption" Value="Order" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Order.DisplayValue" Value="[#Замовлення#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.OwnerId.DisplayValue" Value="[#Читаємо замовлення.Перший елемент результуючої колекції.Відповідальний#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Problem.Caption" Value="Problem" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Project.Caption" Value="Project" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Property.Caption" Value="Property" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.QueueItem.Caption" Value="Queue item" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Recipient1.Caption" Value="Кому 1" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Recipient1.DisplayValue" Value="[#Читаємо замовлення.Перший елемент результуючої колекції.Контакт#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Recommendation.DisplayValue" Value="Новий Email" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Recommendation.Value" Value="Новий Email" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Release.Caption" Value="Release" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Requests.Caption" Value="Request" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.SendEmailType.Caption" Value="How is the message sent?" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.SendEmailType.DisplayValue" Value="Надіслати email вручну" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Sender.Caption" Value="From" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Sender.DisplayValue" Value="[#Отримуємо поштову скриньку відправника.Перший елемент результуючої колекції.Id#]" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.ShowExecutionPage.DisplayValue" Value="True" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.ShowInScheduler.DisplayValue" Value="False" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Subject.Caption" Value="Subject" />
+			<Item Name="BaseElements.EmailTemplateUserTask2.Parameters.Subject.DisplayValue" Value="Документи для передплати Експертус" />
+			<Item Name="BaseElements.FormulaTask1.Caption" Value="Встановити розширення документу" />
+			<Item Name="BaseElements.FormulaTask2.Caption" Value="Встановити розширення документу" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Caption" Value="Всі фали замовлення" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.ConnectedObjectColumnUId.Caption" Value="UId of the connected object column" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.ConnectedObjectId.Caption" Value="Id of the connected object" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.CreatedObjectFileIds.Caption" Value="Id of created files" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source filters" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.ObjectFiles.Caption" Value="Collection of files" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.ObjectFiles.File.Caption" Value="File" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.OrderByInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.RecordsToRead.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.ResultActionType.Caption" Value="File action type" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.ResultActionType.DisplayValue" Value="1" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.SourceDataEntitySchemaUId.Caption" Value="Source data object" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.SourceEntitySchemaUId.Caption" Value="Source object" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.TargetDataEntitySchemaUId.Caption" Value="Target data object" />
+			<Item Name="BaseElements.ObjectFileProcessingUserTask1.Parameters.TargetEntitySchemaUId.Caption" Value="Target object" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Caption" Value="Відкрити сторінку налаштувань" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Account.Caption" Value="Account" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ActivityPriority.Caption" Value="Priority" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ActivityPriority.DisplayValue" Value="ab96fa02-7fe6-df11-971b-001d60e938c6" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ActivityResult.Caption" Value="Result of activity" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.BtcBtcPrescript.Caption" Value="Prescripts" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.BtcLicenses.Caption" Value="УКД" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Buttons.Value.a0bbf8dd-8343-4b53-8ea3-0e18c03dbf93.Caption" Value="Зберегти | SaveButton" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Case.Caption" Value="Case" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ClientUnitSchemaUId.Caption" Value="Module" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ClientUnitSchemaUId.DisplayValue" Value="Сторінка налаштувань друкованих форм | EdlPrintFormSettings_PreconfiguredPage" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Contact.Caption" Value="Contact" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Contract.Caption" Value="Contract" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ContractServiceAccountTaxForm.Caption" Value="Форма оподаткування контрагента п.10.3." />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ContractServiceStateClassifier.Caption" Value="Державний класифікатор п.1.3." />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.CreateActivity.Caption" Value="Create activity" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.CreateActivity.DisplayValue" Value="false" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.CurrentActivityId.Caption" Value="Task Id" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Document.Caption" Value="Document" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Duration.Caption" Value="Duration" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Duration.DisplayValue" Value="5" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.DurationPeriod.Caption" Value="Duration (period)" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.DurationPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.EntityId.Caption" Value="Object" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.EntitySchemaUId.Caption" Value="Object schema" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.EntryPointId.Caption" Value="Entry point" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Event.Caption" Value="Event" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.FileExtension.Caption" Value="Розширення файлів" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.FileExtensionText.Caption" Value="Розширення файлу" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.InformationOnStep.Caption" Value="Information on step" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Invoice.Caption" Value="Invoice" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.IsActivityCompleted.Caption" Value="Activity completed" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.IsActivityCompleted.DisplayValue" Value="false" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.IsRunning.Caption" Value="Running" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Lead.Caption" Value="Lead" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Module.Caption" Value="Card module" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Module.DisplayValue" Value="[#Lookup.90fa6d02-3e93-45d6-a72b-58dcffa411ae.eb89c336-08b9-4951-bffd-3f5abc433174#]" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.OmniChat.Caption" Value="Chat" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Order.Caption" Value="Замовлення" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Order.DisplayValue" Value="[#Замовлення#]" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.OwnerId.Caption" Value="Owner" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.OwnerId.DisplayValue" Value="[#Системна змінна.Контакт поточного користувача#]" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.PressedButtonCode.Caption" Value="Code of the button that the user clicked" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.PrintForms.Caption" Value="Друковані форми" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.PrintForms.DisplayValue" Value="[#Друковані форми#]" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Recommendation.Caption" Value="Recommendation" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.RemindBefore.Caption" Value="Remind owner in advance" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.RemindBefore.DisplayValue" Value="0" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.RemindBeforePeriod.Caption" Value="Remind owner in advance (period)" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.RemindBeforePeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.RoleId.Caption" Value="Role" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ShowExecutionPage.Caption" Value="Show execution page automatically" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ShowExecutionPage.DisplayValue" Value="true" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ShowInScheduler.Caption" Value="Show in calendar" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.ShowInScheduler.DisplayValue" Value="false" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.StartIn.Caption" Value="Start executing in" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.StartIn.DisplayValue" Value="0" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.StartInPeriod.Caption" Value="Start executing in (period)" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.StartInPeriod.DisplayValue" Value="0" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Template.Caption" Value="Template" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Template.DisplayValue" Value="[#Lookup.90fa6d02-3e93-45d6-a72b-58dcffa411ae.21620f25-166f-42f1-8b4d-224a959040a3#]" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Title.Caption" Value="Title" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Title.DisplayValue" Value="Сторінка налаштувань друкованих форм" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Title.Value" Value="Print form settings form page" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Url.Caption" Value="Url" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.Url.DisplayValue" Value="&quot;[Module]/[Page]/add&quot;" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.UseCardProcessModule.Caption" Value="Use standard page generator" />
+			<Item Name="BaseElements.PreconfiguredPageUserTask1.Parameters.UseCardProcessModule.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Читаємо замовлення" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Function result (Date/Time)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Function result (Decimal)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Function result (Integer)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask2.Caption" Value="Отримуємо поштову скриньку відправника" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultDateTimeFunction.Caption" Value="Function result (Date/Time)" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultFloatFunction.Caption" Value="Function result (Decimal)" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultIntegerFunction.Caption" Value="Function result (Integer)" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask2.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask3.Caption" Value="Користувач системи відповідального" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultDateTimeFunction.Caption" Value="Function result (Date/Time)" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultFloatFunction.Caption" Value="Function result (Decimal)" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultIntegerFunction.Caption" Value="Function result (Integer)" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask3.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask4.Caption" Value="Рахуємо кількість продуктів" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultDateTimeFunction.Caption" Value="Function result (Date/Time)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultFloatFunction.Caption" Value="Function result (Decimal)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultIntegerFunction.Caption" Value="Function result (Integer)" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask4.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask5.Caption" Value="Рахуємо кількість продуктів з заповненною датою Старта" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ResultDateTimeFunction.Caption" Value="Function result (Date/Time)" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ResultFloatFunction.Caption" Value="Function result (Decimal)" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ResultIntegerFunction.Caption" Value="Function result (Integer)" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask5.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ReadDataUserTask6.Caption" Value="Читаэмо КА" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.AggregationColumnName.Caption" Value="Name of aggregate function column" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.CanReadUncommitedData.Caption" Value="Read uncommitted data" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ConsiderTimeInFilter.Caption" Value="Consider time in the filter" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.DataSourceFilters.Caption" Value="Data source of filters" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.EntityColumnMetaPathes.Caption" Value="Columns to read" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.FunctionType.Caption" Value="Aggregate function type" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.IgnoreDisplayValues.Caption" Value="Do not read displayed values of lookup columns" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.NumberOfRecords.Caption" Value="Number of records to read" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.OrderInfo.Caption" Value="Columns order" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ReadSomeTopRecords.Caption" Value="Read first" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ResultCompositeObjectList.Caption" Value="Collection of records" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ResultCount.Caption" Value="Number of records" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ResultDateTimeFunction.Caption" Value="Function result (Date/Time)" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ResultEntity.Caption" Value="First item of resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ResultEntityCollection.Caption" Value="Resulting collection" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ResultFloatFunction.Caption" Value="Function result (Decimal)" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ResultIntegerFunction.Caption" Value="Function result (Integer)" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ResultRowsCount.Caption" Value="Number of records read" />
+			<Item Name="BaseElements.ReadDataUserTask6.Parameters.ResultType.Caption" Value="Type of result" />
+			<Item Name="BaseElements.ScriptTask1.Caption" Value="Перевірка к-ті ДФ для налаштування" />
+			<Item Name="BaseElements.SubProcess1.Caption" Value="Popup notification 1" />
+			<Item Name="BaseElements.SubProcess1.Parameters.BtcTextMessage.Caption" Value="Text message" />
+			<Item Name="BaseElements.SubProcess1.Parameters.BtcTextMessage.DisplayValue" Value="Неможливо створити платіжні документи. Заповніть дати старту в замовленні." />
+			<Item Name="BaseElements.SubProcess1.Parameters.BtcTextMessage.Value" Value="Неможливо створити платіжні документи. Заповніть дати старту в замовленні." />
+			<Item Name="BaseElements.SubProcess1.Parameters.BtcUser.Caption" Value="User(administration object)" />
+			<Item Name="BaseElements.SubProcess1.Parameters.BtcUser.DisplayValue" Value="[#Системна змінна.Поточний користувач#]" />
+			<Item Name="BaseElements.SubProcess2.Caption" Value="Формування друкованих форм" />
+			<Item Name="BaseElements.SubProcess2.Parameters.CompletedIterationsCount.Caption" Value="Number of completed instances" />
+			<Item Name="BaseElements.SubProcess2.Parameters.InputRecordCollection.Caption" Value="Input record collection" />
+			<Item Name="BaseElements.SubProcess2.Parameters.InputRecordCollection.ContractId.Caption" Value="ContractId" />
+			<Item Name="BaseElements.SubProcess2.Parameters.InputRecordCollection.ContractId.DisplayValue" Value="[#ContractId#]" />
+			<Item Name="BaseElements.SubProcess2.Parameters.InputRecordCollection.DisplayValue" Value="[#ContractCollection#]" />
+			<Item Name="BaseElements.SubProcess2.Parameters.InputRecordCollection.Index.Caption" Value="Index" />
+			<Item Name="BaseElements.SubProcess2.Parameters.InputRecordCollection.Index.DisplayValue" Value="[#Index#]" />
+			<Item Name="BaseElements.SubProcess2.Parameters.InputRecordCollection.OrderId.Caption" Value="OrderId" />
+			<Item Name="BaseElements.SubProcess2.Parameters.InputRecordCollection.OrderId.DisplayValue" Value="[#OrderId#]" />
+			<Item Name="BaseElements.SubProcess2.Parameters.OutputRecordCollection.Caption" Value="Output record collection" />
+			<Item Name="BaseElements.SubProcess2.Parameters.OutputRecordCollection.ContractId.Caption" Value="ContractId" />
+			<Item Name="BaseElements.SubProcess2.Parameters.OutputRecordCollection.Index.Caption" Value="Index" />
+			<Item Name="BaseElements.SubProcess2.Parameters.OutputRecordCollection.OrderId.Caption" Value="OrderId" />
+			<Item Name="BaseElements.SubProcess2.Parameters.TerminatedIterationsCount.Caption" Value="Number of terminated instances" />
+			<Item Name="BaseElements.SubProcess2.Parameters.TotalIterationsCount.Caption" Value="Total number of instances" />
+			<Item Name="BaseElements.SubProcess3.Caption" Value="Оновити дані КА через YouControl" />
+			<Item Name="BaseElements.SubProcess3.Parameters.AccountId.Caption" Value="AccountId" />
+			<Item Name="BaseElements.SubProcess3.Parameters.AccountId.DisplayValue" Value="[#Читаємо замовлення.Перший елемент результуючої колекції.Контрагент#]" />
+			<Item Name="BaseElements.SubProcess4.Caption" Value="Повідомлення про необхідність додавання продуктів" />
+			<Item Name="BaseElements.SubProcess4.Parameters.BtcTextMessage.Caption" Value="Text message" />
+			<Item Name="BaseElements.SubProcess4.Parameters.BtcTextMessage.DisplayValue" Value="Неможливо сформувати платіжні документи. Додайте продукти в замовлення." />
+			<Item Name="BaseElements.SubProcess4.Parameters.BtcTextMessage.Value" Value="Неможливо сформувати платіжні документи. Додайте продукти в замовлення." />
+			<Item Name="BaseElements.SubProcess4.Parameters.BtcUser.Caption" Value="User(administration object)" />
+			<Item Name="BaseElements.SubProcess4.Parameters.BtcUser.DisplayValue" Value="[#Системна змінна.Поточний користувач#]" />
+			<Item Name="BaseElements.SubProcess5.Caption" Value="Не налаштована пошта" />
+			<Item Name="BaseElements.SubProcess5.Parameters.BtcTextMessage.Caption" Value="Text message" />
+			<Item Name="BaseElements.SubProcess5.Parameters.BtcTextMessage.DisplayValue" Value="Не налаштована синхронізація з поштовою стринькою для віправки Email-повідомлень." />
+			<Item Name="BaseElements.SubProcess5.Parameters.BtcTextMessage.Value" Value="Не налаштована синхронізація з поштовою стринькою для віправки Email-повідомлень." />
+			<Item Name="BaseElements.SubProcess5.Parameters.BtcUser.Caption" Value="User(administration object)" />
+			<Item Name="BaseElements.SubProcess5.Parameters.BtcUser.DisplayValue" Value="[#Системна змінна.Поточний користувач#]" />
+			<Item Name="BaseElements.SubProcess6.Caption" Value="Process of reload the order document detail" />
+			<Item Name="BaseElements.SubProcess6.Parameters.OrderId.Caption" Value="Order" />
+			<Item Name="BaseElements.SubProcess6.Parameters.OrderId.DisplayValue" Value="[#OrderId#]" />
+			<Item Name="BaseElements.SubProcess6.Parameters.OrderId.Sys_Description" Value="OrderId" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Злиття договорів по замовленню" />
+			<Item Name="BaseElements.UserTask1.Parameters.OrderId.Caption" Value="Order" />
+			<Item Name="BaseElements.UserTask1.Parameters.OrderId.DisplayValue" Value="[#Замовлення#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.Result.Caption" Value="Contracts" />
+			<Item Name="BaseElements.UserTask2.Caption" Value="Визначення друкованих форм для замовлення" />
+			<Item Name="BaseElements.UserTask2.Parameters.Contracts.Caption" Value="Contracts" />
+			<Item Name="BaseElements.UserTask2.Parameters.Contracts.DisplayValue" Value="[#Договори#]" />
+			<Item Name="BaseElements.UserTask2.Parameters.OrderId.Caption" Value="Order" />
+			<Item Name="BaseElements.UserTask2.Parameters.OrderId.DisplayValue" Value="[#Замовлення#]" />
+			<Item Name="BaseElements.UserTask2.Parameters.PrintForms.Caption" Value="Printing forms" />
+			<Item Name="BaseElements.UserTask3.Caption" Value="Підготувати документи замовлення друкованих форми 1" />
+			<Item Name="BaseElements.UserTask3.Parameters.Error.Caption" Value="Error" />
+			<Item Name="BaseElements.UserTask3.Parameters.FileExtensionId.Caption" Value="File extension" />
+			<Item Name="BaseElements.UserTask3.Parameters.FileExtensionId.DisplayValue" Value="!string.IsNullOrEmpty([#Відкрити сторінку налаштувань.Розширення файлу#]) ? new Guid(&quot;[#Відкрити сторінку налаштувань.Розширення файлу#]&quot;) : Guid.Empty" />
+			<Item Name="BaseElements.UserTask3.Parameters.OrderId.Caption" Value="Order" />
+			<Item Name="BaseElements.UserTask3.Parameters.OrderId.DisplayValue" Value="[#Замовлення#]" />
+			<Item Name="BaseElements.UserTask3.Parameters.PrintForms.Caption" Value="Printing forms" />
+			<Item Name="BaseElements.UserTask3.Parameters.PrintForms.DisplayValue" Value="[#Друковані форми#]" />
+			<Item Name="BaseElements.UserTask3.Parameters.Success.Caption" Value="Success" />
+			<Item Name="BaseElements.UserTask4.Caption" Value="Створити налаштування друкованих форм за замовчуванням в замовленні" />
+			<Item Name="BaseElements.UserTask4.Parameters.Error.Caption" Value="Error" />
+			<Item Name="BaseElements.UserTask4.Parameters.OrderId.Caption" Value="Order" />
+			<Item Name="BaseElements.UserTask4.Parameters.OrderId.DisplayValue" Value="[#Замовлення#]" />
+			<Item Name="BaseElements.UserTask4.Parameters.PrintForms.Caption" Value="Printing forms" />
+			<Item Name="BaseElements.UserTask4.Parameters.PrintForms.DisplayValue" Value="[#Друковані форми#]" />
+			<Item Name="BaseElements.UserTask4.Parameters.Success.Caption" Value="Success" />
+			<Item Name="Caption" Value="Сформувати Платіжні документи" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Заголовок екземпляра процесу" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Назва процесу#]" />
+			<Item Name="Parameters.ContractCollection.Caption" Value="ContractCollection" />
+			<Item Name="Parameters.ContractCollection.ContractId.Caption" Value="ContractId" />
+			<Item Name="Parameters.ContractCollection.DisplayValue" Value="[#Злиття договорів по замовленню.Contracts#]" />
+			<Item Name="Parameters.ContractCollection.Index.Caption" Value="Index" />
+			<Item Name="Parameters.FileExtension.Caption" Value="Розширення файлу" />
+			<Item Name="Parameters.HasPrintFormsForCustomization.Caption" Value="Є друковані форми для налаштування" />
+			<Item Name="Parameters.OrderId.Caption" Value="OrderId" />
+			<Item Name="Parameters.PrintForms.Caption" Value="Друковані форми" />
+			<Item Name="Parameters.PrintForms.DisplayValue" Value="[#Визначення друкованих форм для замовлення.Printing forms#]" />
+			<Item Name="Parameters.PrintForms.PrintFormId.Caption" Value="Друкована форма" />
+			<Item Name="Parameters.PrintForms.RecordId.Caption" Value="Ідентифікатор запису" />
+		</Items>
+	</Group>
+</Resources>

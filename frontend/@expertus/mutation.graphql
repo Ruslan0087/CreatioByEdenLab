@@ -1,0 +1,8 @@
+mutation updateQueueItemNextProcessingDate($id: UUID!, $nextProcessingDate: DateTime!) {
+    update_queue_item(
+        id: $id,
+        input: {
+            next_processing_date: $nextProcessingDate
+        }
+    )
+}

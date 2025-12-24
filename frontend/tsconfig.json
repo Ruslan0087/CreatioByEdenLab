@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "es2018",
+    "module": "commonjs",
+    "baseUrl": "./",
+    "noImplicitAny": false,
+    "strictNullChecks": true,
+    "extendedDiagnostics": true,
+    "composite": true,
+    "outDir": "./dist",
+    "inlineSourceMap": false,
+    "sourceMap": true,
+    "inlineSources": true,
+    "declarationMap": false,
+    "esModuleInterop": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "jsx": "react-jsx",
+    "resolveJsonModule": true
+  },
+  "exclude": ["./dist"],
+  "files": ["globals.d.ts"],
+  "include": [
+    "@expertus/**/*.ts",
+    "@expertus/**/*.json",
+    "@expertus/**/*.svg",
+    "./node_modules/@edenlabllc/sdk/interfaces",
+    "./node_modules/@edenlabllc/sdk/terrasoft.d.ts",
+    "./node_modules/@edenlabllc/sdk/db/types",
+    "./types.ts"
+  ]
+}

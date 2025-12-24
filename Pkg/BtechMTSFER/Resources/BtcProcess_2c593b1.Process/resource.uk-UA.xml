@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.AddRights.Caption" Value="Список прав на додавання" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.AddRights.DisplayValue" Value="[{Id:&quot;a3cc332b-bd9d-43d7-bac6-78ef43ee12de&quot;,Name:&quot;Співробітник&quot;,CanRead:true,CanEdit:true,CanDelete:false,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{c43515a3-87c4-40af-9f8d-5536fd22d2a7}].[Parameter:{2cf720c3-73a0-43de-92a1-97f74db057d6}].[EntityColumn:{f0736fa3-79d1-4760-ae69-96ec56993491}]#]&quot;,OperationRightLevel:&quot;1&quot;},{Id:&quot;47bc45b1-5e6f-4b5a-9a28-03dddec681ce&quot;,Name:&quot;Supervisor s s.410006e1-ca4e-4502-a9ec-e54d922d2c00&quot;,CanRead:true,CanEdit:true,CanDelete:true,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Value:&quot;[#Lookup.16be3651-8fe2-4159-8dd0-a803d4683dd3.410006e1-ca4e-4502-a9ec-e54d922d2c00#]&quot;,OperationRightLevel:&quot;1&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DataSourceFilters.Caption" Value="Об'єкт відповідає умовам" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DeleteRights.Caption" Value="Список прав на видалення" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.DeleteRights.DisplayValue" Value="[{Id:&quot;4c659d66-0d5f-4a6c-9f3f-3cbca883616d&quot;,ParameterName:&quot;Employee1&quot;,Name:&quot;Співробітник&quot;,CanRead:true,CanEdit:true,CanDelete:true,Source:&quot;3&quot;,Grantee:&quot;Employee&quot;,Value:&quot;[#[IsOwnerSchema:false].[IsSchema:false].[Element:{c43515a3-87c4-40af-9f8d-5536fd22d2a7}].[Parameter:{2cf720c3-73a0-43de-92a1-97f74db057d6}].[EntityColumn:{ebf6bb93-8aa6-4a01-900d-c6ea67affe21}]#]&quot;}]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee1.Caption" Value="Співробітник1" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee1.DisplayValue" Value="[#Читати активність.Перший елемент результуючої колекції.Створив#]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee2.Caption" Value="Співробітник2" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee2.DisplayValue" Value="[#Читати активність.Перший елемент результуючої колекції.Відповідальний#]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee3.Caption" Value="Співробітник3" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.Employee3.DisplayValue" Value="[#Довідник.Контакти.Supervisor s s.410006e1-ca4e-4502-a9ec-e54d922d2c00#]" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.EntitySchemaUId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.ChangeAdminRightsUserTask1.Parameters.EntitySchemaUId.DisplayValue" Value="c449d832-a4cc-4b01-b9d5-8a12c42a9f89" />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Читати активність" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Виконувати &quot;брудне читання&quot;" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Результат функції" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.StartSignal1.Caption" Value="Створення активності" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Унікальний ідентифікатор запису" />
+			<Item Name="Caption" Value="Зміна адреси для видань в Контакті (забрати права на активність)" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Заголовок екземпляра процесу" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Назва процесу#]" />
+		</Items>
+	</Group>
+</Resources>

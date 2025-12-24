@@ -1,0 +1,53 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "da342838-8610-45e2-a319-07ddc1cdfe44"
+        },
+        {
+          "SchemaColumnUId": "0ed6afd7-e32c-4c37-b56b-b7ad5fac5ab6",
+          "Value": "ec5828f6-b883-4ebc-afe3-c80792252adb",
+          "DisplayValue": "В роботі"
+        },
+        {
+          "SchemaColumnUId": "221254af-1f3e-4307-afae-07b0b4ea6fa8",
+          "Value": "cdd9a382-0c8a-4af6-baab-84babcb1641b",
+          "DisplayValue": "Високий"
+        },
+        {
+          "SchemaColumnUId": "621442f1-3fb1-4ea0-ba1d-7f00029c93b2",
+          "Value": "ef3d2b9a-d019-4c9f-b49f-722ab6e950b1",
+          "DisplayValue": "1 хвилина"
+        },
+        {
+          "SchemaColumnUId": "6cae06b4-b7bc-4c70-a5b3-f3d43c046206",
+          "Value": "Звернення по пропущеним дзвінкам"
+        },
+        {
+          "SchemaColumnUId": "786afe14-f0ad-425b-990a-a4dda251099f",
+          "Value": "2052cab0-319b-40da-babe-f5718d30b60e",
+          "DisplayValue": "Процес взяття звернення з черги"
+        },
+        {
+          "SchemaColumnUId": "942e7c5a-29da-4ea8-ad7c-17ebb1222459",
+          "Value": false
+        },
+        {
+          "SchemaColumnUId": "b4d49d9d-6e66-4713-bf29-50636fc8a992",
+          "Value": "{\"items\":{\"9d9fa7a4-e424-4f3a-81a8-4e5601af6126\":{\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"expressionType\":0,\"columnPath\":\"Group\"},\"rightExpressions\":[{\"expressionType\":2,\"parameter\":{\"dataValueType\":10,\"value\":\"9a4cf796-ac3f-4b2a-869d-c89d81b48233\"}}]},\"9a41f4c3-bf7e-4cc7-92bb-a41f5ff015f4\":{\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"expressionType\":0,\"columnPath\":\"Status\"},\"rightExpressions\":[{\"expressionType\":2,\"parameter\":{\"dataValueType\":10,\"value\":\"ae5f2f10-f46b-1410-fd9a-0050ba5d6c38\"}}]},\"77c98c58-bc15-44a1-907d-9409cfc99eb8\":{\"filterType\":5,\"comparisonType\":15,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"expressionType\":0,\"columnPath\":\"[Call:Case].Id\"},\"subFilters\":{\"items\":{\"4b446d69-7031-424a-a9fe-e7b01866b4ca\":{\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"expressionType\":0,\"columnPath\":\"BtcCallStatus\"},\"rightExpressions\":[{\"expressionType\":2,\"parameter\":{\"dataValueType\":10,\"value\":\"b5b9d205-ce3d-4e46-8e52-bfe20880e63b\"}}]}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"Call\"}}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"Case\"}"
+        },
+        {
+          "SchemaColumnUId": "c303a54e-e7fc-4836-854f-82757798e1d5",
+          "Value": "117d32f9-8275-4534-8411-1c66115ce9cd",
+          "DisplayValue": "Звернення"
+        },
+        {
+          "SchemaColumnUId": "d3081b72-5be4-42aa-8416-d3b9a39b7395",
+          "Value": "{\"className\":\"Terrasoft.FilterGroup\",\"items\":{\"9d9fa7a4-e424-4f3a-81a8-4e5601af6126\":{\"className\":\"Terrasoft.InFilter\",\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"Group\"},\"isAggregative\":false,\"key\":\"9d9fa7a4-e424-4f3a-81a8-4e5601af6126\",\"dataValueType\":10,\"leftExpressionCaption\":\"Група відповідальних\",\"referenceSchemaName\":\"SysAdminUnit\",\"rightExpressions\":[{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Клієнтський сервіс. Тех. підтримка\",\"Id\":\"9a4cf796-ac3f-4b2a-869d-c89d81b48233\",\"value\":\"9a4cf796-ac3f-4b2a-869d-c89d81b48233\",\"displayValue\":\"Клієнтський сервіс. Тех. підтримка\"}}}]},\"9a41f4c3-bf7e-4cc7-92bb-a41f5ff015f4\":{\"className\":\"Terrasoft.InFilter\",\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"Status\"},\"isAggregative\":false,\"key\":\"9a41f4c3-bf7e-4cc7-92bb-a41f5ff015f4\",\"dataValueType\":10,\"leftExpressionCaption\":\"Стан\",\"referenceSchemaName\":\"CaseStatus\",\"rightExpressions\":[{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Нове\",\"IsFinal\":false,\"Id\":\"ae5f2f10-f46b-1410-fd9a-0050ba5d6c38\",\"Image\":\"\",\"StatusColor\":\"#0058EF\",\"value\":\"ae5f2f10-f46b-1410-fd9a-0050ba5d6c38\",\"displayValue\":\"Нове\"}}}]},\"77c98c58-bc15-44a1-907d-9409cfc99eb8\":{\"className\":\"Terrasoft.ExistsFilter\",\"filterType\":5,\"comparisonType\":15,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"[Call:Case].Id\"},\"isAggregative\":true,\"key\":\"77c98c58-bc15-44a1-907d-9409cfc99eb8\",\"dataValueType\":0,\"leftExpressionCaption\":\"Дзвінки (по колонці Звернення)\",\"subFilters\":{\"className\":\"Terrasoft.FilterGroup\",\"items\":{\"4b446d69-7031-424a-a9fe-e7b01866b4ca\":{\"className\":\"Terrasoft.InFilter\",\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"BtcCallStatus\"},\"isAggregative\":false,\"key\":\"4b446d69-7031-424a-a9fe-e7b01866b4ca\",\"dataValueType\":10,\"leftExpressionCaption\":\"Статус дзвінка\",\"referenceSchemaName\":\"BtcCallStatuses\",\"rightExpressions\":[{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Пропущений\",\"Id\":\"b5b9d205-ce3d-4e46-8e52-bfe20880e63b\",\"value\":\"b5b9d205-ce3d-4e46-8e52-bfe20880e63b\",\"displayValue\":\"Пропущений\"}}}]}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"Call\",\"key\":\"9759306b-2a87-4bff-8576-12b6b01f75d3\"}}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"Case\",\"key\":\"\"}"
+        }
+      ]
+    }
+  ]
+}

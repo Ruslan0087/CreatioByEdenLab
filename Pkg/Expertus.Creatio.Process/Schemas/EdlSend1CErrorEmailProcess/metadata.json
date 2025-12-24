@@ -1,0 +1,1631 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ProcessSchemaManager",
+      "UId": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+      "A2": "EdlSend1CErrorEmailProcess",
+      "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "bde06c31-0b47-68b1-a820-c9332073e1c1",
+      "B8": "8.0.9.1582",
+      "FJ1": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "8e6948d5-154a-4a46-8ce3-7dd2994cba59",
+          "A2": "OrderId",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+          "L8": {
+            "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+          }
+        }
+      ],
+      "IJ1": true,
+      "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+      "IJ10": true,
+      "BK15": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "c88fe78b-c2a6-4f16-b49f-0b0e0649cff0",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{c5ff3403-f65e-4686-9c87-30c6f4a7183d}]",
+          "GT3": "c5ff3403-f65e-4686-9c87-30c6f4a7183d",
+          "GT5": "5d9ac9a7-7782-49ce-8990-dcb1c73832b0",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "{\"className\":\"Terrasoft.FilterGroup\",\"serializedFilterEditData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"8b1609dc-9833-49c2-ad63-8a83ef8de8f5\\\":{\\\"className\\\":\\\"Terrasoft.ExistsFilter\\\",\\\"filterType\\\":5,\\\"comparisonType\\\":15,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"[SysUserInRole:SysUser].Id\\\"},\\\"isAggregative\\\":true,\\\"key\\\":\\\"8b1609dc-9833-49c2-ad63-8a83ef8de8f5\\\",\\\"dataValueType\\\":0,\\\"leftExpressionCaption\\\":\\\"Входження користувача в ролі (по колонці Користувач)\\\",\\\"subFilters\\\":{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"2bdfb44f-0058-4c41-998f-2e1322079131\\\":{\\\"className\\\":\\\"Terrasoft.InFilter\\\",\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"SysRole\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"2bdfb44f-0058-4c41-998f-2e1322079131\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Роль\\\",\\\"referenceSchemaName\\\":\\\"SysAdminUnit\\\",\\\"rightExpressions\\\":[{\\\"className\\\":\\\"Terrasoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"Terrasoft.Parameter\\\",\\\"dataValueType\\\":10,\\\"value\\\":{\\\"Contact.Name\\\":\\\"\\\",\\\"Name\\\":\\\"System administrators\\\",\\\"Id\\\":\\\"83a43ebc-f36b-1410-298d-001e8c82bcad\\\",\\\"value\\\":\\\"83a43ebc-f36b-1410-298d-001e8c82bcad\\\",\\\"displayValue\\\":\\\"System administrators\\\"}}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SysUserInRole\\\",\\\"key\\\":\\\"e455922f-bc63-4ffe-9b9d-0108f2e676db\\\"}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SysAdminUnit\\\",\\\"key\\\":\\\"\\\"}\",\"dataSourceFilters\":\"{\\\"items\\\":{\\\"8b1609dc-9833-49c2-ad63-8a83ef8de8f5\\\":{\\\"filterType\\\":5,\\\"comparisonType\\\":15,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"[SysUserInRole:SysUser].Id\\\"},\\\"subFilters\\\":{\\\"items\\\":{\\\"2bdfb44f-0058-4c41-998f-2e1322079131\\\":{\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"SysRole\\\"},\\\"rightExpressions\\\":[{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":10,\\\"value\\\":\\\"83a43ebc-f36b-1410-298d-001e8c82bcad\\\"}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SysUserInRole\\\"}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SysAdminUnit\\\"}\"}",
+            "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "1d27657f-c06d-4cef-8b57-bcc41e698433",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{a7b83e15-60f0-470f-aa2b-57a6fa8dfc31}]",
+          "GT3": "a7b83e15-60f0-470f-aa2b-57a6fa8dfc31",
+          "GT5": "643e4d6d-7ec8-49f0-842a-066a996fbe8b",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "2",
+            "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "0edf0076-9f70-4c49-b0d7-4a6f7ff1dbd1",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{36c5a74c-a346-4995-8877-9dac0d036302}]",
+          "GT3": "36c5a74c-a346-4995-8877-9dac0d036302",
+          "GT5": "29115add-7520-4ad4-8371-d91f537ac913",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "true"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "48328e22-8082-4b5d-a754-efa8b6c434f5",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{1408f074-40df-4023-9762-e9b8c7d6d6ef}]",
+          "GT3": "1408f074-40df-4023-9762-e9b8c7d6d6ef",
+          "GT5": "f29e5660-c5ef-4d84-8331-9046c3093519",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "50"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "48dc6528-3789-4693-9e5f-6fc8b3360b39",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{a40c30ce-ec56-4839-80a0-97ce548a8837}]",
+          "GT3": "a40c30ce-ec56-4839-80a0-97ce548a8837",
+          "GT5": "94ba9876-18c1-4a68-bcef-08f7e7f0e25c",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "0"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "473286b0-2ab1-4177-953b-de78c17e5557",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{bc8e375f-61fb-4306-8400-5275411f8c8f}]",
+          "GT3": "bc8e375f-61fb-4306-8400-5275411f8c8f",
+          "GT5": "cb5d6d26-7e81-4cbe-8730-8b7169000d14",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "6ea200b5-860f-4798-9292-685a5c42e008",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{c2d23619-b603-4b09-8caf-687ea67f8467}]",
+          "GT3": "c2d23619-b603-4b09-8caf-687ea67f8467",
+          "GT5": "473e79e2-727e-40a7-8829-7eefc576b403",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "e35733bb-82c1-4a03-b53a-4cf7722092c4",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{4d4a3045-c5d3-4d5e-adcf-009d6f40a282}]",
+          "GT3": "4d4a3045-c5d3-4d5e-adcf-009d6f40a282",
+          "GT5": "e2fced10-4842-423e-ada0-523bf7ea8ad3",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "9883fb08-448d-4f4d-9dea-01511dca63c0",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{d7952a6e-6712-4fca-b060-b94b599aadba}]",
+          "GT3": "d7952a6e-6712-4fca-b060-b94b599aadba",
+          "GT5": "2e63ea99-8125-4254-88bd-20d3610bd471",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "ac0567ce-9e7b-49ca-94a7-e989a29ef087",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{40738b12-2985-46c6-9880-017ec10e04b6}]",
+          "GT3": "40738b12-2985-46c6-9880-017ec10e04b6",
+          "GT5": "a3660fce-a8f9-4a68-a3c1-b4f2f7983635",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "9a807a8f-61c4-4df1-982b-6259bf3df4a4",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{0d19cf2c-e24f-473e-a94c-06759d6a5dc0}]",
+          "GT3": "0d19cf2c-e24f-473e-a94c-06759d6a5dc0",
+          "GT5": "9a594933-75da-4304-b6a3-5945dba159e3",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "7230cecb-4227-430a-b8d0-78f56f373935",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{c84a17f0-7d59-49ae-96fc-9d67ad45932e}]",
+          "GT3": "c84a17f0-7d59-49ae-96fc-9d67ad45932e",
+          "GT5": "11fb235f-c06a-4111-84cd-a5dbf9a440d5",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "7311c527-c0ba-49d7-b29c-3c44dcd679dd",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{5a2fb034-bcd5-4a8c-9b55-5d871d99713a}]",
+          "GT3": "5a2fb034-bcd5-4a8c-9b55-5d871d99713a",
+          "GT5": "78252e95-b759-416a-9c48-c128fbdf59ef",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "23844b45-ddd6-468a-b7ff-fa877beb15b2",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{eaa58373-cd6a-4fbd-a0dc-4536165f22d1}]",
+          "GT3": "eaa58373-cd6a-4fbd-a0dc-4536165f22d1",
+          "GT5": "2f797429-6f43-4594-96bb-62fbc7b7deec",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "true",
+            "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "17ae17d8-f7e4-4f11-95d9-c28a3942abd6",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{0ded48ec-3fd1-434e-a67f-b191ca5bcc86}]",
+          "GT3": "0ded48ec-3fd1-434e-a67f-b191ca5bcc86",
+          "GT5": "be4a0d16-6a15-41cf-ac44-a8b757565428",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "c0d901b2-6c37-4849-bc5d-fa19e3fb9a7b",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{b1068c41-1a0b-4d0c-a617-3da2ac7a9d3c}]",
+          "GT3": "b1068c41-1a0b-4d0c-a617-3da2ac7a9d3c",
+          "GT5": "cc12005f-f434-4a40-b9d0-dc8f81755545",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "94dbac0c-0e77-41d4-89cf-326da0a91dff",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{5e22faae-350c-4b8e-b606-853f8c04824f}]",
+          "GT3": "5e22faae-350c-4b8e-b606-853f8c04824f",
+          "GT5": "6dada847-859b-4e0a-9297-b3c9572530b6",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "8045c49f-0d91-4795-8e6c-7035bfd55707",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{a5e712f9-d6f5-4a8b-8d73-a39c7ae2c0cf}]",
+          "GT3": "a5e712f9-d6f5-4a8b-8d73-a39c7ae2c0cf",
+          "GT5": "555901ef-f707-4803-a887-1bc07e882096",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "d1575dee-b10b-450a-98b8-daf6fcac75e5",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{83102ca5-f620-4c2d-b0d4-413290a92f62}]",
+          "GT3": "83102ca5-f620-4c2d-b0d4-413290a92f62",
+          "GT5": "978b550e-1b81-448a-8700-9c9190c3a2a4",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 3,
+            "GS2": "true",
+            "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+            "GS8": "false"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "8fcac773-cecb-4d32-8c5b-018837e3c8a5",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{e807383c-44de-4459-8115-5daaab9ad0a3}]",
+          "GT3": "e807383c-44de-4459-8115-5daaab9ad0a3",
+          "GT5": "5d9ac9a7-7782-49ce-8990-dcb1c73832b0",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "{\"className\":\"Terrasoft.FilterGroup\",\"serializedFilterEditData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"6e00e88e-5262-4644-a97a-1f2436799718\\\":{\\\"className\\\":\\\"Terrasoft.CompareFilter\\\",\\\"filterType\\\":1,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Id\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"6e00e88e-5262-4644-a97a-1f2436799718\\\",\\\"dataValueType\\\":0,\\\"leftExpressionCaption\\\":\\\"Id\\\",\\\"rightExpression\\\":{\\\"className\\\":\\\"Terrasoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"Terrasoft.Parameter\\\",\\\"dataValueType\\\":26,\\\"value\\\":{\\\"value\\\":\\\"[IsOwnerSchema:false].[IsSchema:false].[Element:{d7df5bef-5fdd-4522-88d3-69554962e1ce}].[Parameter:{d5bbef91-e3b6-4fd9-80dd-9c3781105c1d}]\\\",\\\"displayValue\\\":\\\"Запис в розділі \\\\\\\"Черга помилок 1С\\\\\\\" зі статусом \\\\\\\"Помилка\\\\\\\".Унікальний ідентифікатор запису\\\"}}}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"BtcErrorQueue1C\\\",\\\"key\\\":\\\"\\\"}\",\"dataSourceFilters\":\"{\\\"items\\\":{\\\"6e00e88e-5262-4644-a97a-1f2436799718\\\":{\\\"filterType\\\":1,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Id\\\"},\\\"rightExpression\\\":{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":26,\\\"value\\\":{\\\"value\\\":\\\"[IsOwnerSchema:false].[IsSchema:false].[Element:{d7df5bef-5fdd-4522-88d3-69554962e1ce}].[Parameter:{d5bbef91-e3b6-4fd9-80dd-9c3781105c1d}]\\\"}}}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"BtcErrorQueue1C\\\"}\"}"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "bd0f40b2-ba15-4bfa-9e36-ac604869fc12",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{d8d35ebb-7e04-412a-9dbf-e9706c3b78df}]",
+          "GT3": "d8d35ebb-7e04-412a-9dbf-e9706c3b78df",
+          "GT5": "643e4d6d-7ec8-49f0-842a-066a996fbe8b",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "0",
+            "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "05ea0b0a-f41f-44a2-a96a-b20832b28f67",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{0a9b1c88-c345-43e0-bcd6-1ce25237c6a3}]",
+          "GT3": "0a9b1c88-c345-43e0-bcd6-1ce25237c6a3",
+          "GT5": "29115add-7520-4ad4-8371-d91f537ac913",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "true"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "bcf07bcd-a478-4379-838a-4c181668b20b",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{40fa93a3-f655-4555-9da9-b82c297a5e49}]",
+          "GT3": "40fa93a3-f655-4555-9da9-b82c297a5e49",
+          "GT5": "f29e5660-c5ef-4d84-8331-9046c3093519",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "50"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "6b16fb35-11c7-4cb5-bb83-4c49bd864987",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{ad0cca67-e643-4a8d-ab51-1ffc8107da16}]",
+          "GT3": "ad0cca67-e643-4a8d-ab51-1ffc8107da16",
+          "GT5": "94ba9876-18c1-4a68-bcef-08f7e7f0e25c",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "0"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "a51e6b22-ad41-40e0-adc5-a4b690ac81f9",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{e0614322-5c97-4a19-8c07-fea78f950eb3}]",
+          "GT3": "e0614322-5c97-4a19-8c07-fea78f950eb3",
+          "GT5": "cb5d6d26-7e81-4cbe-8730-8b7169000d14",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "7561c1d5-fe59-4ef7-b99d-51a3ce1c5af4",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{27c8591b-4035-42c2-8260-a2a208dc4107}]",
+          "GT3": "27c8591b-4035-42c2-8260-a2a208dc4107",
+          "GT5": "473e79e2-727e-40a7-8829-7eefc576b403",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "ce22e300-e2db-4916-9332-8610c8325896",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{a8493944-b46a-4cf1-9f6f-31cc3bed30bc}]",
+          "GT3": "a8493944-b46a-4cf1-9f6f-31cc3bed30bc",
+          "GT5": "e2fced10-4842-423e-ada0-523bf7ea8ad3",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "e44142f7-ab94-4459-8401-045e9b9ae08b",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{5af003a9-09f0-407b-89c5-df9d51eb2831}]",
+          "GT3": "5af003a9-09f0-407b-89c5-df9d51eb2831",
+          "GT5": "2e63ea99-8125-4254-88bd-20d3610bd471",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "e229df52-2f34-4417-adcc-07e44ce33d02",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{abe5ff53-f0da-4afb-b584-d596d7c771b4}]",
+          "GT3": "abe5ff53-f0da-4afb-b584-d596d7c771b4",
+          "GT5": "a3660fce-a8f9-4a68-a3c1-b4f2f7983635",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "f060cb01-d6f1-4ea9-a21e-93a8e378bb1f",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{15bbedc1-26db-409a-8c60-c764325914bb}]",
+          "GT3": "15bbedc1-26db-409a-8c60-c764325914bb",
+          "GT5": "9a594933-75da-4304-b6a3-5945dba159e3",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "81b1edd0-3346-4bc9-a755-0a8763748b01",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{dfad62d3-a05c-40c5-b2f1-31bc87ce4897}]",
+          "GT3": "dfad62d3-a05c-40c5-b2f1-31bc87ce4897",
+          "GT5": "11fb235f-c06a-4111-84cd-a5dbf9a440d5",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "4e1b846d-0ba7-435f-9a25-47193fefbe43",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{a10e74d4-4e24-4ec1-a8aa-695ca279672b}]",
+          "GT3": "a10e74d4-4e24-4ec1-a8aa-695ca279672b",
+          "GT5": "78252e95-b759-416a-9c48-c128fbdf59ef",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "d838f01f-1119-4a58-89cc-b411c5f41b5b",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{3471cdd3-1de1-42e0-81e9-17ceca691938}]",
+          "GT3": "3471cdd3-1de1-42e0-81e9-17ceca691938",
+          "GT5": "2f797429-6f43-4594-96bb-62fbc7b7deec",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "true",
+            "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "606e1ad2-d61f-4abc-a9ee-343a3d304d5f",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{1c07c35c-5375-4e80-802d-5ef2ecc69f73}]",
+          "GT3": "1c07c35c-5375-4e80-802d-5ef2ecc69f73",
+          "GT5": "be4a0d16-6a15-41cf-ac44-a8b757565428",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "300f9f69-497a-40bc-b076-ef596bb12ae1",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{1a872512-940a-4bb0-b78d-f35b60faaf28}]",
+          "GT3": "1a872512-940a-4bb0-b78d-f35b60faaf28",
+          "GT5": "cc12005f-f434-4a40-b9d0-dc8f81755545",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "df58b61d-ed25-42b3-8176-d83309de7c30",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{a003bd0c-8675-4ee3-bb41-e618c056c9c6}]",
+          "GT3": "a003bd0c-8675-4ee3-bb41-e618c056c9c6",
+          "GT5": "6dada847-859b-4e0a-9297-b3c9572530b6",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "6ccff5e0-5a50-4aa8-880c-4524d9906bcf",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{abe99ce1-0f59-4afe-a4b9-61eabab2cae4}]",
+          "GT3": "abe99ce1-0f59-4afe-a4b9-61eabab2cae4",
+          "GT5": "555901ef-f707-4803-a887-1bc07e882096",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "1c2a5d62-6b3f-4f94-a17e-1e88b3b7b99c",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{fe4c8b43-fc6c-4a6f-b306-3a5c65c97f3a}]",
+          "GT3": "fe4c8b43-fc6c-4a6f-b306-3a5c65c97f3a",
+          "GT5": "978b550e-1b81-448a-8700-9c9190c3a2a4",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 3,
+            "GS2": "true",
+            "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+            "GS8": "false"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "b5641b63-b530-421f-aee2-159b11747166",
+          "A2": "SubProcess1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{a3c9f3ff-afc7-4189-a1a1-29331e19bdcb}].[Parameter:{b284f5e3-f61f-49e4-a57c-d36d900047b7}]",
+          "GT3": "b284f5e3-f61f-49e4-a57c-d36d900047b7",
+          "GT5": "c45bc988-bf2e-4093-946b-bc7bbc40540d",
+          "GT4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+          "GT1": {
+            "GS5": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "2ff20a59-cec0-4c6c-aa88-e950ea0ae272",
+          "A2": "SubProcess1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{a3c9f3ff-afc7-4189-a1a1-29331e19bdcb}].[Parameter:{06c51a74-1b72-44ed-8ae7-de3ce2d4f251}]",
+          "GT3": "06c51a74-1b72-44ed-8ae7-de3ce2d4f251",
+          "GT5": "b2984daf-72f8-4a23-9f97-d29bb7bb3c24",
+          "GT4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+          "GT1": {
+            "GS5": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "33a3515d-77de-4085-9f29-ce675316a39d",
+          "A2": "SubProcess1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{a3c9f3ff-afc7-4189-a1a1-29331e19bdcb}].[Parameter:{3efc745d-98e4-4408-90f7-58364846ba5d}]",
+          "GT3": "3efc745d-98e4-4408-90f7-58364846ba5d",
+          "GT5": "41377e4f-bff5-4656-a25c-884dee91f6e5",
+          "GT4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+          "GT1": {
+            "GS2": "",
+            "GS5": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "c5b5ec80-517c-452b-8fba-7303f6b8c7fc",
+          "A2": "SubProcess1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{a3c9f3ff-afc7-4189-a1a1-29331e19bdcb}].[Parameter:{880f4c78-40ce-49d4-a5c7-605bd45fc2f1}]",
+          "GT3": "880f4c78-40ce-49d4-a5c7-605bd45fc2f1",
+          "GT5": "535fabf3-9eb8-4e62-aeba-72a1d8671169",
+          "GT4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+          "GT1": {
+            "GS5": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "0f8cac1e-4afc-4480-bfc8-a021a0932c2b",
+          "A2": "SubProcess1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "GT2": "[Element:{a3c9f3ff-afc7-4189-a1a1-29331e19bdcb}].[Parameter:{85b8d8dc-244a-4e04-9a77-3363d8b4d4a1}]",
+          "GT3": "85b8d8dc-244a-4e04-9a77-3363d8b4d4a1",
+          "GT5": "8a4f3c0b-bf8b-4e52-af03-87c6084fb343",
+          "GT4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+          "GT1": {
+            "GS2": "",
+            "GS5": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa"
+          }
+        }
+      ],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+        "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "BK1": "FFFFFFFF",
+      "BK2": "FFBBBBBB",
+      "BK3": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaLaneSet",
+          "UId": "b1351844-1041-418a-b79d-a15f3267b501",
+          "A2": "LaneSet1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "BM1": 0,
+          "BM4": [
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+              "UId": "3aec6022-bd0a-457c-bcbe-3fd91427cb8d",
+              "A2": "Lane1",
+              "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+              "IL2": "b1351844-1041-418a-b79d-a15f3267b501",
+              "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+              "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "CD1": [],
+              "CD2": [],
+              "CD4": "b1351844-1041-418a-b79d-a15f3267b501",
+              "CD7": []
+            }
+          ]
+        }
+      ],
+      "BK5": [],
+      "BK4": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaTerminateEvent",
+          "UId": "07745212-71d9-4195-bb9e-d00fde21e9f9",
+          "A2": "TerminateEvent1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "3aec6022-bd0a-457c-bcbe-3fd91427cb8d",
+          "BL3": "814;184",
+          "BL7": "1bd93619-0574-454e-bb4e-cf53b9eb9470",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaStartSignalEvent",
+          "UId": "d7df5bef-5fdd-4522-88d3-69554962e1ce",
+          "A2": "StartSignal1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "3aec6022-bd0a-457c-bcbe-3fd91427cb8d",
+          "BL3": "50;184",
+          "BL7": "1129e72f-0e8c-445a-b2ea-463517e86395",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": [
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "d5bbef91-e3b6-4fd9-80dd-9c3781105c1d",
+              "A2": "RecordId",
+              "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "IL2": "d7df5bef-5fdd-4522-88d3-69554962e1ce",
+              "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+              "L8": {
+                "GS1": 1,
+                "GS2": ""
+              }
+            }
+          ],
+          "FC2": "1419e7a5-ba4b-43c7-aa73-2825c7ca935a",
+          "ED1": false,
+          "DZ1": "null",
+          "DZ2": false,
+          "DZ3": true,
+          "DZ5": 1,
+          "DZ8": true,
+          "DZ12": "{\"$type\":\"System.Collections.ObjectModel.Collection`1[[System.String, mscorlib]], mscorlib\",\"$values\":[]}",
+          "DZ13": "{\"className\":\"Terrasoft.FilterGroup\",\"serializedFilterEditData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"5b6da7d9-43bb-49bb-a552-1b83ac08c3a6\\\":{\\\"className\\\":\\\"Terrasoft.InFilter\\\",\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"BtcStatus\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"5b6da7d9-43bb-49bb-a552-1b83ac08c3a6\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Статус\\\",\\\"referenceSchemaName\\\":\\\"BtcSendingTo1CStatus\\\",\\\"rightExpressions\\\":[{\\\"className\\\":\\\"Terrasoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"Terrasoft.Parameter\\\",\\\"dataValueType\\\":10,\\\"value\\\":{\\\"Name\\\":\\\"Помилка\\\",\\\"Id\\\":\\\"85fe15f4-6fa4-432d-8b01-db6289092882\\\",\\\"value\\\":\\\"85fe15f4-6fa4-432d-8b01-db6289092882\\\",\\\"displayValue\\\":\\\"Помилка\\\"}}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"BtcErrorQueue1C\\\",\\\"key\\\":\\\"\\\"}\",\"dataSourceFilters\":\"{\\\"items\\\":{\\\"5b6da7d9-43bb-49bb-a552-1b83ac08c3a6\\\":{\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"BtcStatus\\\"},\\\"rightExpressions\\\":[{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":10,\\\"value\\\":\\\"85fe15f4-6fa4-432d-8b01-db6289092882\\\"}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"BtcErrorQueue1C\\\"}\"}"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSubProcess",
+          "UId": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+          "A2": "SubProcess1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "3aec6022-bd0a-457c-bcbe-3fd91427cb8d",
+          "BL3": "654;172",
+          "BL7": "49eafdbb-a89e-4bdf-a29d-7f17b1670a45",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "BN2": "69;55",
+          "BO2": true,
+          "BO3": true,
+          "BP6": {
+            "JE2": "f88144b7-5bb3-4a22-b75b-c4f167f7d77e",
+            "JE3": "480a3974-f10d-4407-b33b-661194789ba7",
+            "JE5": "00198f35-3777-4b3f-8bf1-0b959106253e",
+            "JE6": "7d02e03d-add8-41c4-b2fa-a619c5d62561",
+            "JE7": "e43526e2-01e9-4a18-ad65-0d5c98056b9b",
+            "JE4": 1
+          },
+          "BP2": [
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "f88144b7-5bb3-4a22-b75b-c4f167f7d77e",
+              "A2": "InputRecordCollection",
+              "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+              "L1": "651ec16f-d140-46db-b9e2-825c985a8ac2",
+              "L8": {
+                "GS1": 3,
+                "GS2": "[#[IsOwnerSchema:false].[IsSchema:false].[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{a5e712f9-d6f5-4a8b-8d73-a39c7ae2c0cf}]#]",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              },
+              "L12": 0,
+              "L18": [
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "b284f5e3-f61f-49e4-a57c-d36d900047b7",
+                  "A2": "OrderId",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+                  "L8": {
+                    "GS1": 3,
+                    "GS2": "[#[IsOwnerSchema:false].[IsSchema:false].[Parameter:{8e6948d5-154a-4a46-8ce3-7dd2994cba59}]#]",
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                },
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "06c51a74-1b72-44ed-8ae7-de3ce2d4f251",
+                  "A2": "SysAdminUnitId",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+                  "L8": {
+                    "GS1": 3,
+                    "GS2": "[#[IsOwnerSchema:false].[IsSchema:false].[Element:{19061d4a-6f1f-4651-8d6d-72e88e73856d}].[Parameter:{ae0e45ca-c495-4fe7-a39d-3ab7278e1617}]#]",
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                },
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "3efc745d-98e4-4408-90f7-58364846ba5d",
+                  "A2": "NotificationTitle",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "5ca35f10-a101-4c67-a96a-383da6afacfc",
+                  "L8": {
+                    "GS1": 3,
+                    "GS2": "[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{a8493944-b46a-4cf1-9f6f-31cc3bed30bc}].[EntityColumn:{e93e640b-e0c9-45a1-b701-77d0e6bd912e}]#]",
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                },
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "880f4c78-40ce-49d4-a5c7-605bd45fc2f1",
+                  "A2": "BtcErrorQueue1CId",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+                  "L8": {
+                    "GS1": 3,
+                    "GS2": "[#[IsOwnerSchema:false].[IsSchema:false].[Element:{d7df5bef-5fdd-4522-88d3-69554962e1ce}].[Parameter:{d5bbef91-e3b6-4fd9-80dd-9c3781105c1d}]#]",
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                },
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "85b8d8dc-244a-4e04-9a77-3363d8b4d4a1",
+                  "A2": "ErrorNotifi",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "5ca35f10-a101-4c67-a96a-383da6afacfc",
+                  "L8": {
+                    "GS1": 3,
+                    "GS2": "[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{a8493944-b46a-4cf1-9f6f-31cc3bed30bc}].[EntityColumn:{11b21eb4-3f86-4b38-9838-798678f4cfde}]#]",
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                }
+              ]
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "480a3974-f10d-4407-b33b-661194789ba7",
+              "A2": "OutputRecordCollection",
+              "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+              "L1": "651ec16f-d140-46db-b9e2-825c985a8ac2",
+              "L8": {},
+              "L12": 1,
+              "L18": [
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "fa8ecc97-0712-0de3-1647-b57c0478dc10",
+                  "A2": "OrderId",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+                  "L8": {
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                },
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "4ecf2300-ea7f-00ea-39dc-b82d76ac69f6",
+                  "A2": "SysAdminUnitId",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+                  "L8": {
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                },
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "76f64d29-69e9-000f-23cc-3e27dc3e21fa",
+                  "A2": "NotificationTitle",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "5ca35f10-a101-4c67-a96a-383da6afacfc",
+                  "L8": {
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                },
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "c005750c-b1c3-0dd3-16fc-064a40275956",
+                  "A2": "BtcErrorQueue1CId",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+                  "L8": {
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                },
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "cdb2e1a8-d547-0a03-294c-55724ccc4f06",
+                  "A2": "ErrorNotifi",
+                  "A3": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "A4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+                  "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+                  "L1": "5ca35f10-a101-4c67-a96a-383da6afacfc",
+                  "L8": {
+                    "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+                  }
+                }
+              ]
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "00198f35-3777-4b3f-8bf1-0b959106253e",
+              "A2": "CompletedIterationsCount",
+              "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {},
+              "L12": 1
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "7d02e03d-add8-41c4-b2fa-a619c5d62561",
+              "A2": "TerminatedIterationsCount",
+              "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {},
+              "L12": 1
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "e43526e2-01e9-4a18-ad65-0d5c98056b9b",
+              "A2": "TotalIterationsCount",
+              "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+              "IL2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {},
+              "L12": 1
+            }
+          ],
+          "CK4": "c4e48e5f-e0b3-48a6-be95-a376e10c5afa",
+          "CK2": [],
+          "CK3": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaUserTask",
+          "UId": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+          "A2": "ReadDataUserTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "3aec6022-bd0a-457c-bcbe-3fd91427cb8d",
+          "BL3": "340;172",
+          "BL7": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "BN2": "69;55",
+          "BO2": true,
+          "BO3": true,
+          "BP2": [
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "c5ff3403-f65e-4686-9c87-30c6f4a7183d",
+              "A2": "DataSourceFilters",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {
+                "GS1": 1,
+                "GS2": "{\"className\":\"Terrasoft.FilterGroup\",\"serializedFilterEditData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"8b1609dc-9833-49c2-ad63-8a83ef8de8f5\\\":{\\\"className\\\":\\\"Terrasoft.ExistsFilter\\\",\\\"filterType\\\":5,\\\"comparisonType\\\":15,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"[SysUserInRole:SysUser].Id\\\"},\\\"isAggregative\\\":true,\\\"key\\\":\\\"8b1609dc-9833-49c2-ad63-8a83ef8de8f5\\\",\\\"dataValueType\\\":0,\\\"leftExpressionCaption\\\":\\\"Входження користувача в ролі (по колонці Користувач)\\\",\\\"subFilters\\\":{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"2bdfb44f-0058-4c41-998f-2e1322079131\\\":{\\\"className\\\":\\\"Terrasoft.InFilter\\\",\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"SysRole\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"2bdfb44f-0058-4c41-998f-2e1322079131\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Роль\\\",\\\"referenceSchemaName\\\":\\\"SysAdminUnit\\\",\\\"rightExpressions\\\":[{\\\"className\\\":\\\"Terrasoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"Terrasoft.Parameter\\\",\\\"dataValueType\\\":10,\\\"value\\\":{\\\"Contact.Name\\\":\\\"\\\",\\\"Name\\\":\\\"System administrators\\\",\\\"Id\\\":\\\"83a43ebc-f36b-1410-298d-001e8c82bcad\\\",\\\"value\\\":\\\"83a43ebc-f36b-1410-298d-001e8c82bcad\\\",\\\"displayValue\\\":\\\"System administrators\\\"}}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SysUserInRole\\\",\\\"key\\\":\\\"e455922f-bc63-4ffe-9b9d-0108f2e676db\\\"}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SysAdminUnit\\\",\\\"key\\\":\\\"\\\"}\",\"dataSourceFilters\":\"{\\\"items\\\":{\\\"8b1609dc-9833-49c2-ad63-8a83ef8de8f5\\\":{\\\"filterType\\\":5,\\\"comparisonType\\\":15,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"[SysUserInRole:SysUser].Id\\\"},\\\"subFilters\\\":{\\\"items\\\":{\\\"2bdfb44f-0058-4c41-998f-2e1322079131\\\":{\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"SysRole\\\"},\\\"rightExpressions\\\":[{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":10,\\\"value\\\":\\\"83a43ebc-f36b-1410-298d-001e8c82bcad\\\"}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SysUserInRole\\\"}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SysAdminUnit\\\"}\"}",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "a7b83e15-60f0-470f-aa2b-57a6fa8dfc31",
+              "A2": "ResultType",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {
+                "GS1": 1,
+                "GS2": "2",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "36c5a74c-a346-4995-8877-9dac0d036302",
+              "A2": "ReadSomeTopRecords",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 1,
+                "GS2": "true",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "1408f074-40df-4023-9762-e9b8c7d6d6ef",
+              "A2": "NumberOfRecords",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {
+                "GS1": 1,
+                "GS2": "50",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "a40c30ce-ec56-4839-80a0-97ce548a8837",
+              "A2": "FunctionType",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {
+                "GS1": 1,
+                "GS2": "0",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "bc8e375f-61fb-4306-8400-5275411f8c8f",
+              "A2": "AggregationColumnName",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "c2d23619-b603-4b09-8caf-687ea67f8467",
+              "A2": "OrderInfo",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "4d4a3045-c5d3-4d5e-adcf-009d6f40a282",
+              "A2": "ResultEntity",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "ebd85d37-0abf-4bbf-bb32-97dc3dffcc8c",
+              "L8": {
+                "GS1": 1,
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              },
+              "L9": "84f44b9a-4bc3-4cbf-a1a8-cec02c1c029c"
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "d7952a6e-6712-4fca-b060-b94b599aadba",
+              "A2": "ResultCount",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "40738b12-2985-46c6-9880-017ec10e04b6",
+              "A2": "ResultIntegerFunction",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "0d19cf2c-e24f-473e-a94c-06759d6a5dc0",
+              "A2": "ResultFloatFunction",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "ff22e049-4d16-46ee-a529-92d8808932dc",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "c84a17f0-7d59-49ae-96fc-9d67ad45932e",
+              "A2": "ResultDateTimeFunction",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "d21e9ef4-c064-4012-b286-fa1a8171da44",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "5a2fb034-bcd5-4a8c-9b55-5d871d99713a",
+              "A2": "ResultRowsCount",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "eaa58373-cd6a-4fbd-a0dc-4536165f22d1",
+              "A2": "CanReadUncommitedData",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 1,
+                "GS2": "true",
+                "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "0ded48ec-3fd1-434e-a67f-b191ca5bcc86",
+              "A2": "ResultEntityCollection",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "51fb23ba-3eb2-11e2-b7d5-b0c76188709b",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "b1068c41-1a0b-4d0c-a617-3da2ac7a9d3c",
+              "A2": "EntityColumnMetaPathes",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {
+                "GS1": 1,
+                "GS2": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "5e22faae-350c-4b8e-b606-853f8c04824f",
+              "A2": "IgnoreDisplayValues",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "a5e712f9-d6f5-4a8b-8d73-a39c7ae2c0cf",
+              "A2": "ResultCompositeObjectList",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "651ec16f-d140-46db-b9e2-825c985a8ac2",
+              "L8": {},
+              "L18": [
+                {
+                  "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+                  "UId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+                  "A2": "Id",
+                  "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+                  "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+                  "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+                  "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+                  "L8": {},
+                  "L17": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+                  "L12": 1
+                }
+              ]
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "83102ca5-f620-4c2d-b0d4-413290a92f62",
+              "A2": "ConsiderTimeInFilter",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 3,
+                "GS2": "true",
+                "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+                "GS8": "false"
+              }
+            }
+          ],
+          "CL2": "FFFFFFFF",
+          "J6": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaUserTask",
+          "UId": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+          "A2": "ReadDataUserTask2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "3aec6022-bd0a-457c-bcbe-3fd91427cb8d",
+          "BL3": "172;172",
+          "BL7": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "BN2": "69;55",
+          "BO2": true,
+          "BO3": true,
+          "BP2": [
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "e807383c-44de-4459-8115-5daaab9ad0a3",
+              "A2": "DataSourceFilters",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {
+                "GS1": 1,
+                "GS2": "{\"className\":\"Terrasoft.FilterGroup\",\"serializedFilterEditData\":\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{\\\"6e00e88e-5262-4644-a97a-1f2436799718\\\":{\\\"className\\\":\\\"Terrasoft.CompareFilter\\\",\\\"filterType\\\":1,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"Terrasoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Id\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"6e00e88e-5262-4644-a97a-1f2436799718\\\",\\\"dataValueType\\\":0,\\\"leftExpressionCaption\\\":\\\"Id\\\",\\\"rightExpression\\\":{\\\"className\\\":\\\"Terrasoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"Terrasoft.Parameter\\\",\\\"dataValueType\\\":26,\\\"value\\\":{\\\"value\\\":\\\"[IsOwnerSchema:false].[IsSchema:false].[Element:{d7df5bef-5fdd-4522-88d3-69554962e1ce}].[Parameter:{d5bbef91-e3b6-4fd9-80dd-9c3781105c1d}]\\\",\\\"displayValue\\\":\\\"Запис в розділі \\\\\\\"Черга помилок 1С\\\\\\\" зі статусом \\\\\\\"Помилка\\\\\\\".Унікальний ідентифікатор запису\\\"}}}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"BtcErrorQueue1C\\\",\\\"key\\\":\\\"\\\"}\",\"dataSourceFilters\":\"{\\\"items\\\":{\\\"6e00e88e-5262-4644-a97a-1f2436799718\\\":{\\\"filterType\\\":1,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Id\\\"},\\\"rightExpression\\\":{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":26,\\\"value\\\":{\\\"value\\\":\\\"[IsOwnerSchema:false].[IsSchema:false].[Element:{d7df5bef-5fdd-4522-88d3-69554962e1ce}].[Parameter:{d5bbef91-e3b6-4fd9-80dd-9c3781105c1d}]\\\"}}}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"BtcErrorQueue1C\\\"}\"}",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "d8d35ebb-7e04-412a-9dbf-e9706c3b78df",
+              "A2": "ResultType",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {
+                "GS1": 1,
+                "GS2": "0",
+                "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "0a9b1c88-c345-43e0-bcd6-1ce25237c6a3",
+              "A2": "ReadSomeTopRecords",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 1,
+                "GS2": "true",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "40fa93a3-f655-4555-9da9-b82c297a5e49",
+              "A2": "NumberOfRecords",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {
+                "GS1": 1,
+                "GS2": "50",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "ad0cca67-e643-4a8d-ab51-1ffc8107da16",
+              "A2": "FunctionType",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {
+                "GS1": 1,
+                "GS2": "0",
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "e0614322-5c97-4a19-8c07-fea78f950eb3",
+              "A2": "AggregationColumnName",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "27c8591b-4035-42c2-8260-a2a208dc4107",
+              "A2": "OrderInfo",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "a8493944-b46a-4cf1-9f6f-31cc3bed30bc",
+              "A2": "ResultEntity",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "ebd85d37-0abf-4bbf-bb32-97dc3dffcc8c",
+              "L8": {
+                "GS1": 1,
+                "GS5": "0f1f660c-6c4d-4ece-b703-888781e624fb"
+              },
+              "L9": "1419e7a5-ba4b-43c7-aa73-2825c7ca935a",
+              "L13": true,
+              "L16": "BtcErrorQueue1C"
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "5af003a9-09f0-407b-89c5-df9d51eb2831",
+              "A2": "ResultCount",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "abe5ff53-f0da-4afb-b584-d596d7c771b4",
+              "A2": "ResultIntegerFunction",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "15bbedc1-26db-409a-8c60-c764325914bb",
+              "A2": "ResultFloatFunction",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "ff22e049-4d16-46ee-a529-92d8808932dc",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "dfad62d3-a05c-40c5-b2f1-31bc87ce4897",
+              "A2": "ResultDateTimeFunction",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "d21e9ef4-c064-4012-b286-fa1a8171da44",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "a10e74d4-4e24-4ec1-a8aa-695ca279672b",
+              "A2": "ResultRowsCount",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "3471cdd3-1de1-42e0-81e9-17ceca691938",
+              "A2": "CanReadUncommitedData",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 1,
+                "GS2": "true",
+                "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f"
+              }
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "1c07c35c-5375-4e80-802d-5ef2ecc69f73",
+              "A2": "ResultEntityCollection",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "51fb23ba-3eb2-11e2-b7d5-b0c76188709b",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "1a872512-940a-4bb0-b78d-f35b60faaf28",
+              "A2": "EntityColumnMetaPathes",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "a003bd0c-8675-4ee3-bb41-e618c056c9c6",
+              "A2": "IgnoreDisplayValues",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "abe99ce1-0f59-4afe-a4b9-61eabab2cae4",
+              "A2": "ResultCompositeObjectList",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "651ec16f-d140-46db-b9e2-825c985a8ac2",
+              "L8": {}
+            },
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+              "UId": "fe4c8b43-fc6c-4a6f-b306-3a5c65c97f3a",
+              "A2": "ConsiderTimeInFilter",
+              "A3": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "A4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+              "IL2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 3,
+                "GS2": "true",
+                "GS5": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+                "GS8": "false"
+              }
+            }
+          ],
+          "CL2": "FFFFFFFF",
+          "J6": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaExclusiveGateway",
+          "UId": "71da6e8c-ab36-4242-8d44-d22c9bbca838",
+          "A2": "ExclusiveGateway1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "3aec6022-bd0a-457c-bcbe-3fd91427cb8d",
+          "BL3": "479;172",
+          "BL7": "bd9f7570-6c97-4f16-90e5-663a190c6c7c",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "BN2": "55;55",
+          "BO3": true,
+          "HH2": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaFormulaTask",
+          "UId": "fce5131d-cb52-4b9c-811c-75c2bec43761",
+          "A2": "FormulaTask1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "3aec6022-bd0a-457c-bcbe-3fd91427cb8d",
+          "BL3": "567;309",
+          "BL7": "d334d28f-b11a-477e-9ff0-0a95fa73d53b",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "BN2": "69;55",
+          "BO3": true,
+          "BP2": [],
+          "CL2": "FFFFFFFF",
+          "CH1": "new Guid([#[IsOwnerSchema:false].[IsSchema:false].[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{a8493944-b46a-4cf1-9f6f-31cc3bed30bc}].[EntityColumn:{5f0da82b-cf74-472f-9ef5-dc2a065d3af1}]#])",
+          "HS1": "8e6948d5-154a-4a46-8ce3-7dd2994cba59"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "8306f8b0-b7a4-41c0-944b-bdcd66ce8614",
+          "A2": "SequenceFlow1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "CI1": "d7df5bef-5fdd-4522-88d3-69554962e1ce",
+          "CI2": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "81;200",
+          "CI12": "172;200"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "053c82c9-9c63-4d27-ab8e-faa8a9c690f0",
+          "A2": "SequenceFlow2",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "CI1": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+          "CI2": "07745212-71d9-4195-bb9e-d00fde21e9f9",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "723;200",
+          "CI12": "814;200"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "01ca5b01-ddc6-4362-b015-97da26c275e0",
+          "A2": "SequenceFlow3",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "CI1": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+          "CI2": "71da6e8c-ab36-4242-8d44-d22c9bbca838",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "409;200",
+          "CI12": "479;200"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "78f639b2-2435-4816-8540-4646918ab679",
+          "A2": "SequenceFlow4",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "CI1": "8b2cdc62-13fc-4780-9f2a-47df54195b51",
+          "CI2": "19061d4a-6f1f-4651-8d6d-72e88e73856d",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "241;200",
+          "CI12": "340;200"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaConditionalFlow",
+          "UId": "5b0e33b0-1dfe-4387-bd35-b49c1aae0041",
+          "A2": "ConditionalSequenceFlow1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "dac675d4-ea84-4e44-9056-38bf918618e9",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "CI1": "71da6e8c-ab36-4242-8d44-d22c9bbca838",
+          "CI2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+          "CI3": "[#[IsOwnerSchema:false].[IsSchema:false].[Element:{8b2cdc62-13fc-4780-9f2a-47df54195b51}].[Parameter:{a8493944-b46a-4cf1-9f6f-31cc3bed30bc}].[EntityColumn:{d465dd86-f471-4fca-8e23-90a337c20d08}]#]!=\"Order\"",
+          "CI4": 2,
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "534;200",
+          "CI12": "654;200",
+          "GV2": "{\"$type\":\"System.Collections.Generic.Dictionary`2[[System.Guid, mscorlib],[System.Collections.ObjectModel.Collection`1[[System.Guid, mscorlib]], mscorlib]], mscorlib\"}",
+          "GV3": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "7cfcbc8b-4597-40eb-afb1-5d95ea4806d3",
+          "A2": "DefaultSequenceFlow1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "573ed909-e069-4161-b193-ae8dd9437c68",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "CI1": "71da6e8c-ab36-4242-8d44-d22c9bbca838",
+          "CI2": "fce5131d-cb52-4b9c-811c-75c2bec43761",
+          "CI3": "null",
+          "CI4": 1,
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI7": "0;-1",
+          "CI8": "-1;0",
+          "CI11": "507;227",
+          "CI12": "565;337",
+          "CI10": {
+            "Item0": "507;337"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "0dd95e85-dcae-499d-a672-68ca56374ebb",
+          "A2": "SequenceFlow5",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "CI1": "fce5131d-cb52-4b9c-811c-75c2bec43761",
+          "CI2": "a3c9f3ff-afc7-4189-a1a1-29331e19bdcb",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI7": "1;0",
+          "CI8": "0;-1",
+          "CI11": "636;337",
+          "CI12": "689;227",
+          "CI10": {
+            "Item0": "689;337"
+          }
+        }
+      ],
+      "BK9": [],
+      "BK18": "Business Process",
+      "BK29": true,
+      "BK30": true,
+      "BK34": "uk-UA",
+      "Labels": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaLabel",
+          "UId": "93988feb-d6bf-4412-c567-a84e2303fa88",
+          "A2": "ConditionalSequenceFlow1_label1",
+          "A3": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "A4": "0f1f660c-6c4d-4ece-b703-888781e624fb",
+          "ParentUId": "5b0e33b0-1dfe-4387-bd35-b49c1aae0041",
+          "X": 70
+        }
+      ],
+      "BK24": []
+    }
+  }
+}

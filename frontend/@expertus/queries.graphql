@@ -1,0 +1,226 @@
+query getEmailCampaignTemplate($id: UUID!) {
+  edl_email_campaign_template(id: $id) {
+    channel {
+      id
+      name
+    }
+  }
+}
+
+query getContactDirections($contactId: UUID!) {
+  edl_direction_in_contact(
+    where: {
+      contact_id: {eq: $contactId}
+    }
+  )
+  {
+    direction_id,
+    has_access_to_direction_base
+  }
+}
+
+query getBtcBankName($btcCode: String) {
+  btc_bank(
+    where: {
+      btc_code: {eq: $btcCode}
+    }
+  )
+  {
+    name
+  }
+}
+
+query getCampaignParameters($email_campaignId: UUID!) {
+  edl_campaign_parameter_in_mailing(
+    where: {
+      email_campaign_id: {eq: $email_campaignId}
+    }
+  )
+  {
+    id,
+    mailing_id
+  }
+}
+
+query getActivityCallData($activityId: UUID!) {
+    call(
+        where: {
+            activity_id: {eq: $activityId}
+        }
+    )
+    {
+        caller_id,
+        edl_call_center_number
+    }
+}
+
+query getCaseCallerCallNumber($caseId: UUID!) {
+    call(
+        where: {
+            case_id: {eq: $caseId}
+        }
+    )
+    {
+        caller_id
+    }
+}
+
+query getFileExtensionById($id: UUID!) {
+    file_extension(id: $id,) {
+        id,
+        name
+    }
+}
+
+query getActivityClientData($id: UUID!) {
+    activity(id: $id) {
+        contact {
+            id,
+            name
+        },
+        account {
+            id,
+            name
+        }
+    }
+}
+
+query getOrderAccountBudgetary($id: UUID!) {
+    order(id: $id) {
+        account
+        {
+            btc_budget
+        }
+    }
+}
+
+query getPrintFormSettingRuleByBudgetary($isBudgetary: Boolean) {
+    print_form_setting_rule (
+        where: {
+            is_budgetary: {eq: $isBudgetary}
+        }
+    )
+    {
+        print_form_setting_id
+        is_visible,
+        boolean_default_value,
+        lookup_default_value
+    }
+}
+
+query getAccountTaxFormById($id: UUID!) {
+    account_tax_form(id: $id,) {
+        id,
+        name
+    }
+}
+
+query getStateProductAndServiceClassifierById($id: UUID!) {
+    state_product_and_service_classifier(id: $id) {
+        id,
+        name
+    }
+}
+
+query getPrintFormSettingById($id: UUID!) {
+    print_form_setting(id: $id) {
+        id,
+        name
+    }
+}
+
+query getSysModuleReportById($id: UUID!) {
+    sys_module_report(id: $id) {
+        id,
+        caption
+    }
+}
+
+query getLeadClientData($id: UUID!) {
+    lead(id: $id) {
+        qualified_contact {
+            id,
+            name
+        },
+        qualified_account {
+            id,
+            name
+        }
+    }
+}
+
+query getContactAccount($id: UUID!) {
+    contact(id: $id) {
+        account {
+            id,
+            name
+        }
+    }
+}
+
+query getQueueItemByProcessId($processId: UUID!) {
+    queue_item(
+        where: {
+            sys_process_data_id: {eq: $processId}
+        }
+    )
+    {
+        id,
+        caption
+    }
+}
+
+query getLeadCallData($leadId: UUID!) {
+    call(
+        where: {
+            lead_id: {eq: $leadId}
+        }
+    )
+    {
+        edl_call_center_number
+    }
+}
+
+query getOrderData($id: UUID!) {
+    order(id: $id) {
+        btc_date_from,
+        created_on
+    }
+}
+
+query getOrderProductLatestStartDate($orderId: UUID!) {
+    order_product(
+        where: {
+            order_id: {eq: $orderId}
+        },
+        order: {
+            btc_date_start: DESC
+        }
+    )
+    {
+        btc_date_start
+    }
+}
+
+query getVatFromOrderProduct($orderId: UUID!, $productTypeId: UUID!) {
+  order_product(
+    where: {
+      order_id: {eq: $orderId},
+      btc_product_type_id: {neq: $productTypeId}
+    }
+  )
+  {
+    btc_vat_id
+  }
+}
+
+query getOrderOrganization($orderId: UUID!) {
+  order(
+    where: {
+      id: {eq: $orderId}
+    }
+  )
+  {
+    btc_organization_id
+  }
+}

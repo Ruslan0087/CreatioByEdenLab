@@ -1,0 +1,130 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "cbdcfae5-7da2-4ea0-9d18-fe4c684c5f42",
+      "A2": "EdlEmailCampaign_FormPageBusinessRule",
+      "A5": "ffb0d601-53a1-48e6-bf0a-3dbb3f70eae9",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "01e5190b-0c98-a9f5-ad62-5cd7beed985f",
+      "B8": "8.0.9.1582",
+      "AD1": "50362202-7a7d-4bc9-8138-fc6551554c1b",
+      "AD2": "ClientUnitSchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "759733cd-b06e-381d-d856-c80c7d64a3c3",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "5d8dad4b-de99-0d6d-ab02-ea3803524a86",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "cce8b7fc-6002-cbfe-43e5-4e31405ccd84",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "c8c11eb6-d877-0c0c-55dd-cc2216982062",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "55f5afe1-450c-1225-646a-c6a3491e3da9",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "EsputnikAccount"
+                      },
+                      "BCO3": 1
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionShowElement",
+                    "UId": "bd2a5eb3-05ea-09d8-2f88-9bbd9c94350e",
+                    "BRA4": "EsputnikTemplate"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "dadfa328-25ea-c83a-cf64-2d523b05b7e5",
+                "BRT1": "null",
+                "BRT3": "null",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "c956ac7a-dcec-0d0c-4df9-17bcb75f2dc9",
+                "BRT1": "EsputnikAccount",
+                "BRT3": "null"
+              }
+            ],
+            "BR3": "BusinessRule_6665ff9"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "3ff0b1de-6b34-9b25-ab17-3f5b33f13f97",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "a091a881-4763-18ca-0a9b-b862987785a6",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "ee6c5846-e031-94f4-451e-5d607bea1f1e",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "272f0098-1ccf-edf1-e81e-9c272c066335",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "cfc48291-dd61-ae8e-8541-2fe26795da18",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "WithCampaignParameter",
+                        "BRX2": "null"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "0181f3b4-4412-21aa-a0c1-6cf64da3421a",
+                        "BRE1": "Boolean",
+                        "BVE1": true
+                      },
+                      "BCO3": 2
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionShowElement",
+                    "UId": "a5a68404-4a5b-a19e-f2d6-8a5810148ca9",
+                    "BRA4": "CampaignParametersGridContainer"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "067b91e8-74de-5ba7-13f0-c3bbe39e12b8",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "1e8e5a45-e475-9746-7902-f27f4460fa69",
+                "BRT1": "WithCampaignParameter"
+              }
+            ],
+            "BR3": "BusinessRule_c600e47"
+          }
+        ]
+      }
+    }
+  }
+}

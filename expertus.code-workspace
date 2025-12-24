@@ -1,0 +1,25 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "eslint.format.enable": true,
+        "files.autoSave": "onFocusChange",
+        "editor.codeActionsOnSave": {
+            "source.fixAll.eslint": "explicit"
+        },
+        "graphql-config.load.legacy": true,
+        "graphql-config.load.rootDir": "./frontend/",
+        "files.exclude": {
+            "**/.idea/**": true,
+            "**/*.csproj": true,
+            "**/*.dll": true,
+            "**/*.sln": true,
+            "**/*.user": true,
+            "**/bin/**": true,
+            "**/obj/**": true
+        }
+    }
+}

@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/Expertus.Creatio/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/Expertus.Creatio/Data/**" />
+		<Compile Remove="$(PkgPath)/Expertus.Creatio/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/Expertus.Creatio/Schemas\**" />
+		<Compile Remove="$(PkgPath)/Expertus.Creatio/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio/Resources/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio/Assemblies/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio/Data/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio/SqlScripts/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio/Schemas/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio/Resources/**" />
+  </ItemGroup>
+</Project>

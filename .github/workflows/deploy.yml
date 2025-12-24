@@ -1,0 +1,93 @@
+name: 'Deploy'
+run-name: "Deploy packages ${{ github.run_number }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_run_id:
+        description: 'Build run ID'
+        required: false
+      artifact_name:
+        description: 'Artifact name'
+        required: false
+
+jobs:
+  deploy:
+    runs-on: [self-hosted, windows, X64]
+
+    env:
+      WORKFLOW_BUILD_NAME: 'build.yml'
+      CLIO_ENV: 'expertus_dev'
+      WEB_APP_PATH: 'C:\WebApp\expertus\dev'
+
+    steps:
+      - name: Setup Build run ID
+        if: ${{ github.event.inputs.build_run_id != '' && github.event.inputs.artifact_name == '' }}
+        run: |
+          echo "RUN_ID=${{ github.event.inputs.build_run_id }}" >> $env:GITHUB_ENV
+
+      - name: Search run ID by artifact name
+        if: ${{ github.event.inputs.build_run_id == '' && github.event.inputs.artifact_name != '' }}
+        run: |
+          $artifactsUri = "https://api.github.com/repos/${{ github.repository }}/actions/artifacts"
+          $artifactsResponse = Invoke-RestMethod -Uri $artifactsUri -Headers @{Authorization = "Bearer ${{ secrets.GITHUB_TOKEN }}"}
+          $targetArtifact = $artifactsResponse.artifacts | Where-Object { $_.name -eq "${{ github.event.inputs.artifact_name }}" }
+          if ($targetArtifact) {
+            $runId = $targetArtifact.workflow_run.id
+            echo "RUN_ID=$runId" >> $env:GITHUB_ENV
+          } else {
+            Write-Host "Artifact with name ${{ github.event.inputs.artifact_name }} not found."
+            exit 1
+          }
+
+      - name: Get last successful run
+        if: ${{ github.event.inputs.build_run_id == '' && github.event.inputs.artifact_name == '' }}
+        run: |
+          $uri = "https://api.github.com/repos/${{ github.repository }}/actions/workflows/${{ env.WORKFLOW_BUILD_NAME }}/runs?status=success&page=1&per_page=1"
+          $response = Invoke-RestMethod -Uri $uri -Headers @{Authorization = "Bearer ${{ secrets.GITHUB_TOKEN }}"}
+          $lastRunId = $response.workflow_runs[0].id
+          echo "RUN_ID=$lastRunId" >> $env:GITHUB_ENV
+
+      - name: Get artifacts from run
+        run: |
+          $artifactsUri = "https://api.github.com/repos/${{ github.repository }}/actions/runs/${{ env.RUN_ID }}/artifacts"
+          $artifactsResponse = Invoke-RestMethod -Uri $artifactsUri -Headers @{Authorization = "Bearer ${{ secrets.GITHUB_TOKEN }}"}
+          $firstArtifact = $artifactsResponse.artifacts[0]
+          $artifactName = $firstArtifact.name
+          $artifactUrl = $firstArtifact.archive_download_url
+          echo "ARTIFACT_NAME=$artifactName" >> $env:GITHUB_ENV
+          echo "ARTIFACT_URL=$artifactUrl" >> $env:GITHUB_ENV
+
+      - name: Add summary
+        run: |
+          $runUri = "https://github.com/${{ github.repository }}/actions/runs/${{ env.RUN_ID }}"
+          $summary = @"
+          # Summary
+          Package artifact: [${{ env.ARTIFACT_NAME }}]($runUri)
+          "@
+          Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Append -InputObject $summary
+
+      - name: Download artifacts
+        run: |
+          Get-ChildItem -Path ${{ github.workspace }} | Remove-Item -Recurse -Force
+          $fullPackagePath = "${{ github.workspace }}/${{ env.ARTIFACT_NAME }}.zip"
+          Invoke-WebRequest -Uri ${{ env.ARTIFACT_URL }} -Headers @{Authorization = "Bearer ${{ secrets.GITHUB_TOKEN }}"} -OutFile $fullPackagePath
+
+      - name: Extract artifact
+        run: |
+          $packageFolder = "${{ github.workspace }}/Packages"
+          Expand-Archive -Path "${{ github.workspace }}/${{ env.ARTIFACT_NAME }}.zip" -DestinationPath $packageFolder
+
+      - name: Install packages
+        run: |
+          $workspaceConsolePath = "${{ env.WEB_APP_PATH }}\Terrasoft.WebApp\DesktopBin\WorkspaceConsole"
+          Invoke-Expression "& `"$workspaceConsolePath\Terrasoft.Tools.WorkspaceConsole.exe`" -operation=InstallFromRepository -workspaceName='Default' -webApplicationPath=`"${{ env.WEB_APP_PATH }}`" -confRuntimeParentDirectory=`"${{ env.WEB_APP_PATH }}\Terrasoft.WebApp`" -sourcePath=`"${{ github.workspace }}\Packages`" -destinationPath=`"${{ github.workspace }}\Temp`" -packageName=`"${{ vars.PACKAGE_NAME }}`" -updateDBStructure=true -installPackageSqlScript=true -installPackageData=true -continueIfError=false -logPath=`"${{ github.workspace }}\Log`" -autoExit=true"
+
+      - name: Build configuration
+        run: |
+          $workspaceConsolePath = "${{ env.WEB_APP_PATH }}\Terrasoft.WebApp\DesktopBin\WorkspaceConsole"
+          Invoke-Expression "& `"$workspaceConsolePath\Terrasoft.Tools.WorkspaceConsole.exe`" -operation=BuildConfiguration -workspaceName='Default' -webApplicationPath=`"${{ env.WEB_APP_PATH }}`" -confRuntimeParentDirectory=`"${{ env.WEB_APP_PATH }}\Terrasoft.WebApp`" -destinationPath=`"${{ env.WEB_APP_PATH }}\Terrasoft.WebApp`" -logPath=`"${{ github.workspace }}\Log`" -force=false -autoExit=true";
+
+      - name: Restart application
+        run: |
+          clio restart-web-app ${{ env.CLIO_ENV }}

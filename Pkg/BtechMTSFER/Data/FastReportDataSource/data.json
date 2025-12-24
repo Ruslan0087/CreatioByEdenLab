@@ -1,0 +1,888 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "02e55132-8f94-528f-3ac2-04304ecf806e"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "6a1f6fda-0844-b58c-a74b-a00e2fe83a52",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSpecificationDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "0a53d6c7-631a-37d3-86c9-291f85022866"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "a334dc52-7f10-f49e-5ef5-2d28fc4df0a4",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "102fea89-5354-238d-1861-b946f3deab15"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "ca6c9fd0-7926-f0d8-27d2-d31936774d15",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n   \"ProviderName\":\"BtcInvoiceDataProvider\",\n   \"Schemas\":{\n      \"OrderData\":{\n         \"BtcDateGaranty\":{\n            \"DataValueType\":8\n         },\n         \"Number\":{\n            \"DataValueType\":1\n         },\n         \"Amount\":{\n            \"DataValueType\":1\n         },\n         \"AmountToStr\":{\n            \"DataValueType\":1\n         },\n         \"AccountEDRPOU\":{\n            \"DataValueType\":1\n         },\n         \"AccountName\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationName\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationAddress\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationEDRPOU\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationMFO\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationIPN\":{\n            \"DataValueType\":1\n         },\n         \"AccountInvoiceNumber\":{\n            \"DataValueType\":1\n         },\n         \"AccountBank\":{\n            \"DataValueType\":1\n         },\n         \"AccountMFO\":{\n            \"DataValueType\":1\n         },\n         \"AccountTaxationSystem\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationInvoisNumber\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationBank\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationSignatoryPlant\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationSignatory\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationPayerName\":{\n            \"DataValueType\":1\n         },\n         \"BtcVATSum\":{\n            \"DataValueType\":1\n         },\n         \"BtcDateFrom\":{\n            \"DataValueType\":8\n         }\n      },\n      \"OrderProductData\":{\n         \"BtcNumber\":{\n            \"DataValueType\":4\n         },\n         \"Product\":{\n            \"DataValueType\":1\n         },\n         \"Unit\":{\n            \"DataValueType\":1\n         },\n         \"Quantity\":{\n            \"DataValueType\":5\n         },\n         \"Amount\":{\n            \"DataValueType\":1\n         },\n         \"BtcVAT\":{\n            \"DataValueType\":1\n         },\n         \"OrderId\":{\n            \"DataValueType\":10,\n            \"ReferenceSchemaName\":\"Order\",\n            \"ReferenceColumnName\":\"Id\"\n         }\n      },\n\t  \"MacrosData\":{\n\t\t  \"VAT\":{\n            \"DataValueType\":1\n         },\n\t\t \"Explanation\":{\n            \"DataValueType\":1\n         }\n\t  }\n   }\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "23a73c89-4c02-ba86-9e01-587ea02d1c12"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "b77b95ba-dd62-dcd6-93f5-cad9896667c3",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcInvoiceDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t        \"BtcDateGaranty\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationMFO\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountMFO\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountTaxationSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"BtcDateStart\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n                                \"BtcDateFinish\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n                                \"BtcPeriod\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n                                \"BtcInterval\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t},\n                       \"MacrosData\":{\n\t\t             \"VAT\":{\n                                  \"DataValueType\":1\n                               },\n\t\t             \"Explanation\":{\n                                  \"DataValueType\":1\n                               }\n\t                }\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "23edcc2b-2c33-ae46-284a-b225b59bba8f"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "ba8fe8ab-67bd-e621-ab7a-b63a1cdaf3bb",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "240e382c-978b-9719-bb84-03889a50172c"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "c4b5055e-f659-a443-6845-063c0cf5aa59",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "25d67aaa-eeab-dfbb-70eb-913398b82354"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "ad73072b-13ef-fa88-9aa1-059fb7787af6",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcConsignmentDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "2c4447bc-3c68-90f0-d3a4-ceaea4bc0df4"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "11b8e0c7-60d4-a104-4938-797a2a92b1ca",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "2cedf04a-a743-439a-b628-f37aecea2bbb"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "c4901c9f-3242-4b5e-9662-3c1970cd4505",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\r\n\t\"ProviderName\": \"ContactDataEntryComplianceDataSourceDataProvider\",\r\n\t\"Schemas\": {\r\n\t\t\"CompletnessData\": {\r\n\t\t\t\"ColumnName\": {\"DataValueType\": 1},\r\n\t\t\t\"PercentageFilledIn\": {\"DataValueType\": 4},\r\n\t\t\t\"FilledIn\": {\"DataValueType\": 4},\r\n\t\t\t\"NotFilledIn\": {\"DataValueType\": 4}\r\n\t\t},\r\n\t\t\"NumberOfRecordsData\": {\r\n\t\t\t\"Count\": {\"DataValueType\": 4}\r\n\t\t},\r\n\t\t\"LocalizableStrings\": {\r\n\t\t\t\"ReportTitle\": {\"DataValueType\": 1},\r\n\t\t\t\"QuantityOfRecordsLabel\": {\"DataValueType\": 1},\r\n\t\t\t\"ColumnLabel\": {\"DataValueType\": 1},\r\n\t\t\t\"FilledInPercentageLabel\": {\"DataValueType\": 1},\r\n\t\t\t\"FilledInLabel\": {\"DataValueType\": 1},\r\n\t\t\t\"NotFilledInLabel\": {\"DataValueType\": 1}\r\n\t\t}\r\n\t}\r\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "2ed53402-bf75-f6b2-6c30-a8a133301c42"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "c0c2b7ca-7ff8-49e6-3bd8-7b3b6284f09e",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSpecificationDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"Period\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "38799fa4-6a5b-1d6b-15aa-f3f07e9e08c9"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "1a1faeb9-c15d-b200-827d-7ff0b1b36fbf",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "3d03c66b-0e36-20d8-2875-49c3dfc547fc"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "41c08cc7-f78b-2bb1-ee2b-1f472a4704b4",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "3eddcf27-57bd-7475-1ea1-cc4ed228eef5"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "7b657286-71a7-cab1-c341-4b6824ec0a65",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "4513694f-3726-7e40-66b3-2096802528dd"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "c27ec206-98ff-1242-f41f-f5fa9170b90a",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "4a452fad-4c17-6df3-1ccc-2b4d8b8be868"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "340a0d3e-ac50-931b-45f8-13cb96f1cbf0",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"SummWithoutPDVStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"SummWithoutPDV\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"PaymentDatePostoplata\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n                                \"BtcDateStart\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "500605d7-f6a5-87cb-3a29-9d6c9537ed53"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "13799cdd-1b6b-9eb5-e1a8-fbdcd4e79293",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "545b41a8-8582-86f1-b157-f699d64ce91a"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "97a76023-1a70-f0c8-f967-bd4a694bb16e",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PaymentInInstallmentsAmount1Str\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2Str\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3Str\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "62e006d7-e35d-b2e9-b8ac-a12273094a50"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "24834613-8ea5-c408-bef3-ba7a1db2c8d3",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "6338d73c-1add-639b-2f0d-4dfce3d74716"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "73857c40-3093-6487-aa3d-b57045dc48a8",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "6f4b3d56-58d8-5a07-1489-585a6f5b5fdd"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "bb83542a-75c9-9b29-c9d1-2e73ab2751b2",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcInvoiceDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t        \"BtcDateGaranty\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxationSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationMFO\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountMFO\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountTaxationSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n                                \"BtcDateStart\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n                                \"BtcDateFinish\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n                                \"BtcPeriod\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n                                \"BtcInterval\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "7c19bb29-99a6-9700-8e54-c9970744e165"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "bc54186e-8401-aac6-8bd8-660fa4011d55",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "862e3deb-cedc-f051-3c2e-7d187079a695"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "b4d5999b-5a98-69ba-1324-9aa6e5a1f74b",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcInvoiceDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t        \"BtcDateGaranty\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationMFO\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountMFO\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountTaxationSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"BtcPeriod\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "8ee1790d-bd86-14ba-c3f8-3aee0c0d5ac6"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "db81af6f-6f3e-a068-ac82-d02844949da5",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"Organization_RegistrationDate\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"Organization_RegistrationNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"MaxInterval\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"BtcDateFinish\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"BtcDateStart\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"URL\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"Interval\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "ac67e77d-9337-ad3b-1584-98f5e3e3570a"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "ebbec612-119b-d177-3fba-9de1f5424a2c",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcConsignmentDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"Period\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "b04998b8-1df6-4e19-430f-f0ac01d379f7"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "af920240-f243-c20f-af16-b3f350b92136",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "b51550e0-344d-7b87-e300-b07f1e561880"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "22a3c7f0-1b02-63cc-c7b5-e370ae71d745",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcInvoiceDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t        \"BtcDateGaranty\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationMFO\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountMFO\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountTaxationSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n                                \"BtcDateStart\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n                                \"BtcDateFinish\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n                                \"BtcPeriod\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n                                \"BtcInterval\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "ca1eb080-bd9e-103a-6727-b5efd65d0782"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "10e8d1ec-a91e-255f-aac9-6332aa96843c",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcCalculationDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t\t\"TotalAmount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Profitability\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"NumberOfParticipants\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "d0fb6cbb-fc58-b5c5-0540-8d7a09137124"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "38dba218-dcfc-fe09-967c-7faf93daf8e7",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PaymentInInstallmentsAmount1Str\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2Str\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3Str\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Period\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "dd0cc5d2-c282-90bd-9897-d56e04bd8674"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "66f62758-745c-a810-adf7-145e83c3fd81",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n   \"ProviderName\":\"BtcSubscriptionContractDataProvider\",\n   \"Schemas\":{\n      \"ContractData\":{\n         \"Number\":{\n            \"DataValueType\":1\n         },\n         \"Date\":{\n            \"DataValueType\":8\n         },\n         \"OrganizationFullName\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationInPerson\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationActsOnBasis\":{\n            \"DataValueType\":1\n         },\n         \"AccountFullName\":{\n            \"DataValueType\":1\n         },\n         \"AmountContract\":{\n            \"DataValueType\":1\n         },\n         \"AmountContractToStr\":{\n            \"DataValueType\":1\n         },\n         \"ContractValidDate\":{\n            \"DataValueType\":8\n         },\n         \"OrganizationAddress\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationEDRPOU\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationIPN\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationInvoiceNumber\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationBank\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationPhone\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationEmail\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationSignatoryPlant\":{\n            \"DataValueType\":1\n         },\n         \"OrganizationSignatory\":{\n            \"DataValueType\":1\n         },\n         \"AccountName\":{\n            \"DataValueType\":1\n         },\n         \"Account_FullName\":{\n            \"DataValueType\":1\n         },\n         \"Account_LegalAddress\":{\n            \"DataValueType\":1\n         },\n         \"Account_FaithfulEDRPOU\":{\n            \"DataValueType\":1\n         },\n         \"Account_PIN\":{\n            \"DataValueType\":1\n         },\n         \"SupplierBillingInfo_Bank\":{\n            \"DataValueType\":1\n         },\n         \"SupplierBillingInfo_AccountNumber\":{\n            \"DataValueType\":1\n         },\n         \"Account_PrimaryEmail\":{\n            \"DataValueType\":1\n         },\n         \"Account_PrimaryPhone\":{\n            \"DataValueType\":1\n         },\n         \"LastAccountBillingInfo_Position\":{\n            \"DataValueType\":1\n         },\n         \"LastAccountBillingInfo_Signatory\":{\n            \"DataValueType\":1\n         },\n         \"LastAccountBillingInfo_InPerson\":{\n            \"DataValueType\":1\n         },\n         \"LastAccountBillingInfo_ActsOnTheBasis\":{\n            \"DataValueType\":1\n         }\n      },\n      \"OrderProductData\":{\n         \"BtcNumber\":{\n            \"DataValueType\":4\n         },\n         \"Product\":{\n            \"DataValueType\":1\n         },\n         \"Period\":{\n            \"DataValueType\":1\n         },\n         \"Unit\":{\n            \"DataValueType\":1\n         },\n         \"Quantity\":{\n            \"DataValueType\":5\n         },\n         \"Amount\":{\n            \"DataValueType\":1\n         },\n         \"BtcVAT\":{\n            \"DataValueType\":1\n         },\n         \"Interval\":{\n            \"DataValueType\":4\n         },\n         \"OrderId\":{\n            \"DataValueType\":10,\n            \"ReferenceSchemaName\":\"Order\",\n            \"ReferenceColumnName\":\"Id\"\n         }\n      }\n   }\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "ea166aac-dc73-c79f-bd23-a205da3c576f"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "f88a124e-da8f-af87-8461-42e2c94e89bd",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"SummWithoutPDVStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"SummWithoutPDV\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t    \"PaymentDatePostoplata\": {\n\t\t\t\t    \"DataValueType\": 8\n\t\t\t    },\n\t\t\t    \"DatePaymentInInstallments1\": {\n\t\t\t\t    \"DataValueType\": 8\n\t\t\t    },\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t    \"DatePaymentInInstallments1\": {\n\t\t\t\t    \"DataValueType\": 8\n\t\t\t    },\n\t\t\t    \"DatePaymentInInstallments2\": {\n\t\t\t\t    \"DataValueType\": 8\n\t\t\t    },\n\t\t\t    \"DatePaymentInInstallments3\": {\n\t\t\t\t    \"DataValueType\": 8\n\t\t\t    },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t    \"Date\": {\n\t\t\t\t    \"DataValueType\": 8\n\t\t\t    },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"BtcDateFinish\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"BtcDateStart\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Period\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Interval\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Account_FullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Account_LegalAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Account_FaithfulEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Account_IPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"SupplierBillingInfo_Bank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"SupplierBillingInfo_AccountNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Account_PrimaryEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Account_PrimaryPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"SupplierBillingInfo_Position\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"SupplierBillingInfo_Signatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"SupplierBillingInfo_InPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"SupplierBillingInfo_ActsOnTheBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "ea37cb92-874f-fc83-0834-130d8b2f7fe2"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "f2998595-87ce-1ccb-e919-0da01929ac00",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "f15cf7e3-1014-023a-6e98-9d7dce619f09"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "7ff51d49-8b4a-0f6c-5510-5413a1e94091",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcSubscriptionContractDataProvider\",\n\t\"Schemas\": {\n\t\t\"ContractData\": {\n\t\t\t\t\"SummWithoutPDVStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"SummWithoutPDV\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"PaymentDatePostoplata\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"PDVSummToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PDVSumm\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount1\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount2\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"PaymentInInstallmentsAmount3\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"DatePaymentInInstallments1\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments2\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t        \"DatePaymentInInstallments3\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"Date\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        },\n\t\t\t\t\"OrganizationFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInPerson\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationActsOnBasis\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationTaxSystem\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountFullName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContract\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountContractToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"ContractValidDate\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoiceNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AccountName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t}\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"BtcDateStart\": {\n\t\t\t\t\t\"DataValueType\": 8\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "f3518477-4db3-4b24-b332-9bcfe16df13c"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "0585c61c-c693-8144-0a08-8a4219b3a172",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"ContactAnniversariesReportDataProvider\",\n\t\"Schemas\": {\n\t\t\"Contact\": {\n\t\t\t\"Id\": {\n\t\t\t\t\"DataValueType\": 0\n\t\t\t},\n\t\t\t\"Name\": {\n\t\t\t\t\"DataValueType\": 1\n\t\t\t},\n\t\t\t\"Phone\": {\n\t\t\t\t\"DataValueType\": 1\n\t\t\t},\n\t\t\t\"HomePhone\": {\n\t\t\t\t\"DataValueType\": 1\n\t\t\t},\n\t\t\t\"MobilePhone\": {\n\t\t\t\t\"DataValueType\": 1\n\t\t\t},\n\t\t\t\"OwnerName\": {\n\t\t\t\t\"DataValueType\": 1\n\t\t\t}\n\t\t},\n\t\t\"ContactAnniversary\": {\n\t\t\t\"ContactId\": {\n\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\"ReferenceSchemaName\": \"Contact\",\n\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t},\n\t\t\t\"TypeName\": {\n\t\t\t\t\"DataValueType\": 1\n\t\t\t},\n\t\t\t\"Date\": {\n\t\t\t\t\"DataValueType\": 8\n\t\t\t}\n\t\t},\n\t\t\"LocalizableStrings\": {\n\t\t\t\"ContactTitle\": {\"DataValueType\": 1},\n\t\t\t\"ContactNameLabel\": {\"DataValueType\": 1},\n\t\t\t\"ContactOwnerLabel\": {\"DataValueType\": 1},\n\t\t\t\"ContactBusinessPhoneLabel\": {\"DataValueType\": 1},\n\t\t\t\"ContactMobilePhoneLabel\": {\"DataValueType\": 1},\n\t\t\t\"ContactHomePhoneLabel\": {\"DataValueType\": 1},\n\t\t\t\"NoteworthyEventsTitle\": {\"DataValueType\": 1},\n\t\t\t\"NoteworthyEventsDateLabel\": {\"DataValueType\": 1},\n\t\t\t\"NoteworthyEventsTypeLabel\": {\"DataValueType\": 1}\n\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "fc5345aa-d8ae-1ba6-a3ab-897569fca464"
+        },
+        {
+          "SchemaColumnUId": "187bdef6-1563-4316-b4cd-989a554e0a9e",
+          "Value": "a3dcdd77-152e-4602-a711-69a434181818",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "2e44c9ed-75ba-4c64-aa66-9830669a10ea",
+          "Value": "483e7f9a-b3f2-2457-b9a4-3492225a01f3",
+          "DisplayValue": "null"
+        },
+        {
+          "SchemaColumnUId": "8280c0b2-8af4-45f1-8734-d547fc37d697",
+          "Value": "{\n\t\"ProviderName\": \"BtcCalculationDataProvider\",\n\t\"Schemas\": {\n\t\t\"OrderData\": {\n\t\t\t\t\"TotalAmount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Profitability\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"NumberOfParticipants\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Number\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"AmountToStr\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationAddress\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEDRPOU\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationIPN\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationInvoisNumber\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationBank\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPhone\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationEmail\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatoryPlant\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationSignatory\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrganizationPayerName\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVATSum\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t        \"BtcDateFrom\": {\n\t\t\t\t        \"DataValueType\": 8\n\t\t\t        }\n\t\t},\n\"OrderProductData\": {\n\t\t\t\t\"BtcNumber\": {\n\t\t\t\t\t\"DataValueType\": 4\n\t\t\t\t},\n\t\t\t\t\"Product\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Unit\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"Quantity\": {\n\t\t\t\t\t\"DataValueType\": 5\n\t\t\t\t},\n\t\t\t\t\"Amount\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"BtcVAT\": {\n\t\t\t\t\t\"DataValueType\": 1\n\t\t\t\t},\n\t\t\t\t\"OrderId\": {\n\t\t\t\t\t\"DataValueType\": 10,\n\t\t\t\t\t\"ReferenceSchemaName\": \"Order\",\n\t\t\t\t\t\"ReferenceColumnName\": \"Id\"\n\t\t\t\t}\n\t\t\t}\n\t}\n}"
+        },
+        {
+          "SchemaColumnUId": "bf9497a7-6276-49f1-b7c0-121e2f8cf2b7",
+          "Value": "Creatio"
+        }
+      ]
+    }
+  ]
+}

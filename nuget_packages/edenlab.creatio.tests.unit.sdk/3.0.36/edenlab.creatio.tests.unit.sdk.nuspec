@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Edenlab.Creatio.Tests.Unit.Sdk</id>
+    <version>3.0.36</version>
+    <authors>Edenlab.Creatio.Tests.Unit.Sdk</authors>
+    <description>Package Description</description>
+    <repository type="git" url="https://github.com/edenlabllc/enterprise-edenlab-core" commit="875a88d27ed235e556ff6bce7e856dd5019a9360" />
+    <dependencies>
+      <group targetFramework="net6.0">
+        <dependency id="AutoFixture" version="4.18.1" exclude="Build,Analyzers" />
+        <dependency id="Common.Logging" version="3.4.1" exclude="Build,Analyzers" />
+        <dependency id="Edenlab.Creatio.Abstractions" version="3.0.67" exclude="Build,Analyzers" />
+        <dependency id="FluentAssertions" version="7.0.0" exclude="Build,Analyzers" />
+        <dependency id="Moq" version="4.20.72" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0">
+        <dependency id="AutoFixture" version="4.18.1" exclude="Build,Analyzers" />
+        <dependency id="Common.Logging" version="3.4.1" exclude="Build,Analyzers" />
+        <dependency id="Edenlab.Creatio.Abstractions" version="3.0.67" exclude="Build,Analyzers" />
+        <dependency id="FluentAssertions" version="7.0.0" exclude="Build,Analyzers" />
+        <dependency id="Moq" version="4.20.72" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="AutoFixture" version="4.18.1" exclude="Build,Analyzers" />
+        <dependency id="Common.Logging" version="3.4.1" exclude="Build,Analyzers" />
+        <dependency id="Edenlab.Creatio.Abstractions" version="3.0.67" exclude="Build,Analyzers" />
+        <dependency id="FluentAssertions" version="7.0.0" exclude="Build,Analyzers" />
+        <dependency id="Moq" version="4.20.72" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

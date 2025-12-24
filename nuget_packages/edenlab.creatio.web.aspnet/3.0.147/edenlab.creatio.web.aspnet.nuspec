@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Edenlab.Creatio.Web.AspNet</id>
+    <version>3.0.147</version>
+    <authors>Edenlab.Creatio.Web.AspNet</authors>
+    <description>Package Description</description>
+    <repository type="git" url="https://github.com/edenlabllc/enterprise-edenlab-core" commit="a1f2787d261c3da2f1aa9b7189a63f65b44df49d" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.7.2">
+        <dependency id="Edenlab.Creatio.Web" version="3.0.158" exclude="Build,Analyzers" />
+        <dependency id="HotChocolate.Data" version="12.18.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNet.SignalR" version="2.4.3" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNet.WebApi" version="5.2.7" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="3.1.6" exclude="Build,Analyzers" />
+        <dependency id="PolySharp" version="1.15.0" exclude="Build,Analyzers" />
+        <dependency id="Swashbuckle" version="5.6.0" exclude="Build,Analyzers" />
+        <dependency id="Swashbuckle.Core" version="5.6.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkAssemblies>
+      <frameworkAssembly assemblyName="System.IO.Compression" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.IO" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Net.Http" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Runtime" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Runtime.InteropServices.RuntimeInformation" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Security.Cryptography.Algorithms" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Security.Cryptography.Encoding" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Security.Cryptography.Primitives" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Security.Cryptography.X509Certificates" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.ServiceModel.Activation" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Threading.ThreadPool" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Web" targetFramework=".NETFramework4.7.2" />
+      <frameworkAssembly assemblyName="System.Xml.ReaderWriter" targetFramework=".NETFramework4.7.2" />
+    </frameworkAssemblies>
+  </metadata>
+</package>

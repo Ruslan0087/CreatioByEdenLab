@@ -1,0 +1,20 @@
+DELETE FROM "SysEntitySchemaOperationRight"
+WHERE "SubjectSchemaUId" IN (
+    SELECT ss."UId"
+    FROM "SysEntitySchemaOperationRight" AS operationRight
+    INNER JOIN "SysSchema" AS ss ON ss."UId" = operationRight."SubjectSchemaUId"
+    WHERE ss."Name" = 'Order'
+);
+
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('5dbc3c06-fa3e-4c9b-858a-f0f56b9322d4', '83a43ebc-f36b-1410-298d-001e8c82bcad', true, true, true, true, 0, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('b8b8740c-8cd4-455e-89b2-404007673fe0', '74740805-8a28-454c-a9a1-18229289581f', true, true, true, true, 1, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('bf46ac6d-c17a-47a7-8156-ae3bd64362dc', '186ec548-3736-407a-b72b-9e7ff28612a7', true, true, true, true, 2, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('a1d64e9f-b622-421d-85a5-a73d76003a74', '63a3b41f-ff47-4404-8e43-981e381019f5', true, true, true, false, 3, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('369a077b-e848-4d86-8a8f-fe245259e9f8', '3f14b2ff-54e6-4e08-88a7-bd9b584a5a53', true, true, true, false, 4, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('a2dd65c7-3c27-4030-84b4-63fb01a81cb6', '31bdf1d2-a1a1-471f-926c-4ec996514ce3', true, true, true, false, 5, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('8789ab1c-8072-4ad4-9af4-efcc78bc33fe', '06b7e2e2-f8f3-44c1-bd9e-b229bdb53f9e', true, true, true, false, 6, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('e019ab28-9c2a-4710-b2ac-a14b66a985bd', '43d6256f-77cc-42e2-8f07-7c8cbea07d0b', true, false, false, false, 7, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('d8053bf9-4355-4dc2-820e-707374eefd25', '937e0c03-156f-44b7-9af7-a66434fb24f7', true, false, false, false, 8, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('ffafba64-e5b4-4ea1-b45a-427b4b26db2a', 'b7da87a9-71e0-4043-bc61-b406d71090b0', true, false, false, false, 9, '80294582-06b5-4faa-a85f-3323e5536b71');
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('5a2c91fe-fa65-4cc5-879f-73f54d5549c9', '068bfab2-fd44-42bf-8f12-1f79b698a744', true, true, true, false, 10, '80294582-06b5-4faa-a85f-3323e5536b71');  
+INSERT INTO public."SysEntitySchemaOperationRight" ("Id", "SysAdminUnitId", "CanRead", "CanAppend", "CanEdit", "CanDelete", "Position", "SubjectSchemaUId") VALUES ('bcae3487-a26c-4c36-b250-1bf2bf1bf7e5', '9a4cf796-ac3f-4b2a-869d-c89d81b48233', true, true, true, false, 11, '80294582-06b5-4faa-a85f-3323e5536b71');

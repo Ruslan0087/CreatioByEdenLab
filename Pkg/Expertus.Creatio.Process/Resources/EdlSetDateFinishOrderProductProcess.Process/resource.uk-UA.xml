@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.ChangeDataUserTask1.Caption" Value="Оновити Дату закінчення" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Фільтри джерела даних" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.EntitySchemaUId.Caption" Value="Об'єкт" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IgnoreErrors.Caption" Value="Продовжувати виконання при наявності помилок" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IgnoreErrors.DisplayValue" Value="false" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.Caption" Value="Якщо об'єкт відповідає умовам" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.IsMatchConditions.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ChangeDataUserTask1.Parameters.RecordColumnValues.Caption" Value="Значення полів" />
+			<Item Name="BaseElements.ConditionalSequenceFlow1.Caption" Value="потрібно оновити Дату закінчення " />
+			<Item Name="BaseElements.ReadDataUserTask1.Caption" Value="Читати Продукт у замовленні" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.AggregationColumnName.Caption" Value="Ім'я колонки для агрегуючої функції" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.CanReadUncommitedData.Caption" Value="Читання непідтверджених даних" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.Caption" Value="Враховувати час у фільтрі" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ConsiderTimeInFilter.DisplayValue" Value="true" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.DataSourceFilters.Caption" Value="Джерело даних фільтрів" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.EntityColumnMetaPathes.Caption" Value="Перелік колонок для читання" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.FunctionType.Caption" Value="Тип агрегуючої функції" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.IgnoreDisplayValues.Caption" Value="Не читати значення колонок Довідників, що відображаються" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.NumberOfRecords.Caption" Value="Кількість записів для читання" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.OrderInfo.Caption" Value="Порядок сортування колонок" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ReadSomeTopRecords.Caption" Value="Читати перші" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCompositeObjectList.Caption" Value="Колекція записів" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultCount.Caption" Value="Кількість записів" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultDateTimeFunction.Caption" Value="Результат функції (Дата/Час)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntity.Caption" Value="Перший елемент результуючої колекції" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultEntityCollection.Caption" Value="Результуюча колекція" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultFloatFunction.Caption" Value="Результат функції (Дробове число)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultIntegerFunction.Caption" Value="Результат функції (Ціле)" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultRowsCount.Caption" Value="Кількість прочитаних записів" />
+			<Item Name="BaseElements.ReadDataUserTask1.Parameters.ResultType.Caption" Value="Тип результату" />
+			<Item Name="BaseElements.StartSignal1.Parameters.RecordId.Caption" Value="Унікальний ідентифікатор запису" />
+			<Item Name="BaseElements.UserTask1.Caption" Value="Встановлення Дати закінчення Продукт у замовленні" />
+			<Item Name="BaseElements.UserTask1.Parameters.DateFinish.Caption" Value="Дата закінчення" />
+			<Item Name="BaseElements.UserTask1.Parameters.Id.Caption" Value="Id" />
+			<Item Name="BaseElements.UserTask1.Parameters.Id.DisplayValue" Value="[#StartSignal1.Унікальний ідентифікатор запису#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.Interval.Caption" Value="Інтервал" />
+			<Item Name="BaseElements.UserTask1.Parameters.Interval.DisplayValue" Value="[#Читати Продукт у замовленні.Перший елемент результуючої колекції.Інтервал#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.isNewDateFinish.Caption" Value="Нова Дата закінчення" />
+			<Item Name="BaseElements.UserTask1.Parameters.LotId.Caption" Value="Лот" />
+			<Item Name="BaseElements.UserTask1.Parameters.LotId.DisplayValue" Value="[#Читати Продукт у замовленні.Перший елемент результуючої колекції.Лот#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.OrderId.Caption" Value="Замовлення" />
+			<Item Name="BaseElements.UserTask1.Parameters.OrderId.DisplayValue" Value="[#Читати Продукт у замовленні.Перший елемент результуючої колекції.Замовлення#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.ProductId.Caption" Value="Продукт" />
+			<Item Name="BaseElements.UserTask1.Parameters.ProductId.DisplayValue" Value="[#Читати Продукт у замовленні.Перший елемент результуючої колекції.Номенклатура#]" />
+			<Item Name="BaseElements.UserTask1.Parameters.StartDate.Caption" Value="Дата старта" />
+			<Item Name="BaseElements.UserTask1.Parameters.StartDate.DisplayValue" Value="[#Читати Продукт у замовленні.Перший елемент результуючої колекції.Дата старта#]" />
+			<Item Name="Caption" Value="Встановлення Дати закінчення у Продукті в замовленні" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Заголовок екземпляру процесу" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Назва процесу#]" />
+		</Items>
+	</Group>
+</Resources>

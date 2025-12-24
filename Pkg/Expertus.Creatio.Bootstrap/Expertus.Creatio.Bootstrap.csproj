@@ -1,0 +1,59 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <OutputPath>Files\Bin\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>None</ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
+    <LangVersion>12</LangVersion>
+    <Nullable>enable</Nullable>
+    <MSBuildWarningsAsMessages>MSB3277</MSBuildWarningsAsMessages>
+  </PropertyGroup>
+  <ItemGroup>
+    <AssemblyAttribute Include="Terrasoft.Core.Attributes.PackageReferenceAssemblyAttribute">
+      <_Parameter1>All</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Assemblies\**" />
+    <Compile Remove="Data\**" />
+    <Compile Remove="Resources\**" />
+    <Compile Remove="Schemas\**" />
+    <Compile Remove="SqlScripts\**" />
+    <Compile Remove="Files\src\**" />
+    <EmbeddedResource Remove="Assemblies\**" />
+    <EmbeddedResource Remove="Data\**" />
+    <EmbeddedResource Remove="Resources\**" />
+    <EmbeddedResource Remove="Schemas\**" />
+    <EmbeddedResource Remove="SqlScripts\**" />
+    <EmbeddedResource Remove="Files\src\**" />
+    <None Remove="Assemblies\**" />
+    <None Remove="Data\**" />
+    <None Remove="Resources\**" />
+    <None Remove="Schemas\**" />
+    <None Remove="SqlScripts\**" />
+    <None Remove="Files\src\**" />
+    <None Remove="descriptor.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="8.1.1" />
+    <PackageReference Include="Edenlab.Creatio.Process" Version="3.0.53" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.9.2" />
+    <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="9.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Expertus.Creatio.Api\Expertus.Creatio.Api.csproj" />
+    <ProjectReference Include="..\..\src\Expertus.Creatio.Core\Expertus.Creatio.Core.csproj" />
+    <ProjectReference Include="..\..\src\Expertus.Creatio.Infrastructure\Expertus.Creatio.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="appsettings.json" />
+    <Content Include="Files\appsettings.json">
+      <TargetPath>appsettings.json</TargetPath>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  
+</Project>

@@ -1,0 +1,152 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "781865a2-a2c7-448b-8783-52aba920ad00",
+      "A2": "EdlMcferCampaign_FormPageBusinessRule",
+      "A5": "a2349b44-2558-480b-8ae8-8b411d63f4e0",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "01e5190b-0c98-a9f5-ad62-5cd7beed985f",
+      "B8": "8.1.2.3842",
+      "AD1": "f2fd65bf-8387-435b-9f88-94064091d2f3",
+      "AD2": "ClientUnitSchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "d2950fec-53f3-c09b-f640-af65d1f7512e",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "78d038ad-cfbc-41ad-8451-6839656f9f3d",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "6a37aadd-1b50-a80a-3501-f24b88edc610",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "0e62aa53-e444-a1b8-afa2-b43693f80c73",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "c03f3312-6c54-ceb9-eb8d-b20e0cf2bcd4",
+                        "BRE1": "Boolean",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "BtcMcferCampaignDS_BtcCloseLeadEndMonth_fdauy9i",
+                        "BRX2": "null"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "a92e62b7-2532-4271-b044-1e78ad7691d1",
+                        "BRE1": "Boolean",
+                        "BVE1": false
+                      },
+                      "BCO3": 2
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionRequiredElement",
+                    "UId": "c6a7ee0a-b4a4-b2cf-8790-57976acb4e5c",
+                    "BRA4": "BtcCampaniaLifeTime"
+                  },
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionShowElement",
+                    "UId": "5492a700-813c-bd87-aa39-db7ef1f43dae",
+                    "BRA4": "BtcCampaniaLifeTime"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "1528d2d3-423a-2993-a30f-8152f667a4d7",
+                "BRT1": "null",
+                "BRT3": "null",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "53393ae3-a160-2874-7914-dcea3144da45",
+                "BRT1": "BtcMcferCampaignDS_BtcCloseLeadEndMonth_fdauy9i",
+                "BRT3": "null"
+              }
+            ],
+            "BR3": "BusinessRule_8a648a0"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "43b70781-baa2-d0be-0e3b-f9bcb2bbe141",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "f946a02b-0395-a8e9-f5f0-748d11321419",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "806d7ed8-7484-266e-9d94-9ad126e18130",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "b8411a9f-0056-96f3-4201-6638103d9257",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "1f28f8b4-8ca2-8893-6345-f0c75af7bf06",
+                        "BRE1": "Boolean",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "BtcMcferCampaignDS_BtcCloseLeadEndMonth_fdauy9i",
+                        "BRX2": "null"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "6d0b85c8-f7ef-58da-6a3b-aceea687d2af",
+                        "BRE1": "Boolean",
+                        "BVE1": false
+                      },
+                      "BCO3": 2
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionShowElement",
+                    "UId": "27941b36-74aa-5784-8d2b-145c27494d40",
+                    "BRA4": "BtcRingLifeTime"
+                  },
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionRequiredElement",
+                    "UId": "9820534b-9225-73c1-4152-55017dbbbf19",
+                    "BRA4": "BtcRingLifeTime"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "07844627-0de6-3634-3ba0-5ecada238ab3",
+                "BRT1": "null",
+                "BRT3": "null",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "a85cb958-a75e-c06d-8c14-cc7251082331",
+                "BRT1": "BtcMcferCampaignDS_BtcCloseLeadEndMonth_fdauy9i",
+                "BRT3": "null"
+              }
+            ],
+            "BR3": "BusinessRule_a61054b"
+          }
+        ]
+      }
+    }
+  }
+}

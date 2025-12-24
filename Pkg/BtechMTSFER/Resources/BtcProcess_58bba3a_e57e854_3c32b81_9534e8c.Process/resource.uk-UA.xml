@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="BaseElements.SubProcess1.Caption" Value="Довідкові системи. ПП -2. Створення ліда (1.08.2023) 1" />
+			<Item Name="BaseElements.SubProcess1.Parameters.CompletedIterationsCount.Caption" Value="Число виконаних екземплярів" />
+			<Item Name="BaseElements.SubProcess1.Parameters.InputRecordCollection.BtcLicenseId.Caption" Value="Ідентифікатор УКД" />
+			<Item Name="BaseElements.SubProcess1.Parameters.InputRecordCollection.BtcLicenseId.DisplayValue" Value="[#LicenseId#]" />
+			<Item Name="BaseElements.SubProcess1.Parameters.InputRecordCollection.Caption" Value="Вхідна колекція записів" />
+			<Item Name="BaseElements.SubProcess1.Parameters.InputRecordCollection.DisplayValue" Value="[#LicensesCollection#]" />
+			<Item Name="BaseElements.SubProcess1.Parameters.OutputRecordCollection.BtcLicenseId.Caption" Value="Ідентифікатор УКД" />
+			<Item Name="BaseElements.SubProcess1.Parameters.OutputRecordCollection.Caption" Value="Вихідна колекція записів" />
+			<Item Name="BaseElements.SubProcess1.Parameters.TerminatedIterationsCount.Caption" Value="Число переваних екземплярів" />
+			<Item Name="BaseElements.SubProcess1.Parameters.TotalIterationsCount.Caption" Value="Загальна кількість екземплярів" />
+			<Item Name="Caption" Value="Довідкові системи. ПП -2 (1.08.2023)" />
+			<Item Name="LaneSets.LaneSet1.Caption" Value="LaneSet 1" />
+			<Item Name="LaneSets.LaneSet1.Lanes.Lane1.Caption" Value="Lane 1" />
+			<Item Name="NotificationCaption.Caption" Value="Заголовок екземпляра процесу" />
+			<Item Name="NotificationCaption.DisplayValue" Value="[#Назва процесу#]" />
+			<Item Name="Parameters.LicensesCollection.Caption" Value="LicensesCollection" />
+			<Item Name="Parameters.LicensesCollection.LicenseId.Caption" Value="LicenseId" />
+			<Item Name="Parameters.TwoMonthesBeforeEnd.Caption" Value="TwoMonthesBeforeEnd" />
+			<Item Name="Parameters.TwoMonthesBeforeEnd.DisplayValue" Value="DateTime.Now.AddMonths(-1)" />
+			<Item Name="Parameters.TwoMonthesBeforeStart.Caption" Value="TwoMonthesBeforeStart" />
+			<Item Name="Parameters.TwoMonthesBeforeStart.DisplayValue" Value="DateTime.Now.AddMonths(-2)" />
+		</Items>
+	</Group>
+</Resources>

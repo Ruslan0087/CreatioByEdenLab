@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Edenlab.Creatio.Scheduler</id>
+    <version>3.0.29</version>
+    <authors>Edenlab.Creatio.Scheduler</authors>
+    <description>Package Description</description>
+    <repository type="git" url="https://github.com/edenlabllc/enterprise-edenlab-core" commit="875a88d27ed235e556ff6bce7e856dd5019a9360" />
+    <dependencies>
+      <group targetFramework="net6.0">
+        <dependency id="CreatioSDK" version="8.0.9.1585" exclude="Build,Analyzers" />
+        <dependency id="Edenlab.Creatio.Abstractions" version="3.0.67" exclude="Build,Analyzers" />
+        <dependency id="Edenlab.Creatio.Diagnostics" version="3.0.21" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Hosting.Abstractions" version="6.0.0" exclude="Build,Analyzers" />
+        <dependency id="Quartz.Serialization.Json" version="3.2.0" exclude="Build,Analyzers" />
+        <dependency id="Scrutor" version="3.2.2" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0">
+        <dependency id="CreatioSDK" version="8.0.9.1585" exclude="Build,Analyzers" />
+        <dependency id="Edenlab.Creatio.Abstractions" version="3.0.67" exclude="Build,Analyzers" />
+        <dependency id="Edenlab.Creatio.Diagnostics" version="3.0.21" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Hosting.Abstractions" version="8.0.1" exclude="Build,Analyzers" />
+        <dependency id="Quartz.Serialization.Json" version="3.2.0" exclude="Build,Analyzers" />
+        <dependency id="Scrutor" version="5.1.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="CreatioSDK" version="8.0.9.1585" exclude="Build,Analyzers" />
+        <dependency id="Edenlab.Creatio.Abstractions" version="3.0.67" exclude="Build,Analyzers" />
+        <dependency id="Edenlab.Creatio.Diagnostics" version="3.0.21" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Hosting.Abstractions" version="3.1.6" exclude="Build,Analyzers" />
+        <dependency id="Quartz.Serialization.Json" version="3.2.0" exclude="Build,Analyzers" />
+        <dependency id="Scrutor" version="4.1.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

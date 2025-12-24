@@ -1,0 +1,58 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "ea1ff804-4a91-4ed0-9e59-233e04de6bb3",
+      "A2": "BtcMcferCampaignBusinessRule",
+      "A5": "c78e5976-9e1d-48aa-badc-308584d032f1",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "01e5190b-0c98-a9f5-ad62-5cd7beed985f",
+      "B8": "8.1.4.2889",
+      "AD1": "2bb6404c-b7c3-4576-8b55-ec4ea9f347d9",
+      "AD2": "EntitySchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "ffc8927c-c7cc-1fa6-08bd-41c97744c650",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "20fc7ec4-8122-2f14-7532-e2d7fa058702",
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionSetFilter",
+                    "UId": "35751cec-83d7-10fd-fb44-505ffb16bb4f",
+                    "BRA2": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                      "UId": "dda59c17-904c-68ea-6c82-adb003fd66a0",
+                      "BRX1": "BtcCampaniaResponsible"
+                    },
+                    "BRA3": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                      "UId": "b737d849-7b7b-7116-da5e-086e5bd7e312",
+                      "BVE1": "{\"items\":{\"87683b96-ba70-42fe-9ec0-281064173c3e\":{\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"expressionType\":0,\"columnPath\":\"Type\"},\"isAggregative\":false,\"dataValueType\":10,\"referenceSchemaName\":\"ContactType\",\"rightExpressions\":[{\"expressionType\":2,\"parameter\":{\"dataValueType\":10,\"value\":{\"Name\":\"Співробітник\",\"Id\":\"60733efc-f36b-1410-a883-16d83cab0980\",\"value\":\"60733efc-f36b-1410-a883-16d83cab0980\",\"displayValue\":\"Співробітник\"}}}]}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"Contact\"}"
+                    }
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "4e379083-0d2d-b06f-15b3-52acde2ac699",
+                "BRT2": 2
+              }
+            ],
+            "BR3": "BusinessRule_48c1cc8"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "680e524f-c8fd-4ec1-879b-6fbc2050beb1"
+        },
+        {
+          "SchemaColumnUId": "154371d2-7624-4a1b-8019-e5c202c2260d",
+          "Value": ""
+        },
+        {
+          "SchemaColumnUId": "1a6de7b4-2b63-4983-989c-e5f5ad91c559",
+          "Value": "Замовлення"
+        },
+        {
+          "SchemaColumnUId": "1ec0aaa5-139f-e8c5-7269-e96044b51ae1",
+          "Value": "{\"className\":\"Terrasoft.FilterGroup\",\"items\":{\"3058b498-fbec-4676-99aa-31594d64217b\":{\"className\":\"Terrasoft.InFilter\",\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"Product.BtcProductType\"},\"isAggregative\":false,\"key\":\"3058b498-fbec-4676-99aa-31594d64217b\",\"dataValueType\":10,\"leftExpressionCaption\":\"Номенклатура.Вид номенклатури\",\"referenceSchemaName\":\"BtcProductType2Look\",\"rightExpressions\":[{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Послуги семінари\",\"Id\":\"ad4e17b2-b70b-4ad6-9ef9-0c710b40da5c\",\"value\":\"ad4e17b2-b70b-4ad6-9ef9-0c710b40da5c\",\"displayValue\":\"Послуги семінари\"}}}]},\"fcc7bbae-297c-491e-b33c-8dbba6751249\":{\"className\":\"Terrasoft.InFilter\",\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"Product.BtcLeadProduct.BtcMainProduct2.BtcMainProductType\"},\"isAggregative\":false,\"key\":\"fcc7bbae-297c-491e-b33c-8dbba6751249\",\"dataValueType\":10,\"leftExpressionCaption\":\"Номенклатура.Версія продукта.Головний продукт.Тип головного продукта\",\"referenceSchemaName\":\"BtcMainProductType\",\"rightExpressions\":[{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Семінари\",\"Id\":\"99992a76-e28b-49af-b796-1aa068842ed6\",\"value\":\"99992a76-e28b-49af-b796-1aa068842ed6\",\"displayValue\":\"Семінари\"}}}]},\"b97ca790-1a35-4387-bc59-287b5947005e\":{\"className\":\"Terrasoft.InFilter\",\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"Product.BtcLeadProduct.BtcFormatProduct\"},\"isAggregative\":false,\"key\":\"b97ca790-1a35-4387-bc59-287b5947005e\",\"dataValueType\":10,\"leftExpressionCaption\":\"Номенклатура.Версія продукта.Формат\",\"referenceSchemaName\":\"BtcProductFormatLook\",\"rightExpressions\":[{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Онлайн-семінар\",\"Id\":\"83433016-5721-45a5-97a1-fc40356438ba\",\"value\":\"83433016-5721-45a5-97a1-fc40356438ba\",\"displayValue\":\"Онлайн-семінар\"}}},{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Офлайн-семінар, Київ\",\"Id\":\"fbdb321f-59c9-45a8-9420-fee78fb832e8\",\"value\":\"fbdb321f-59c9-45a8-9420-fee78fb832e8\",\"displayValue\":\"Офлайн-семінар, Київ\"}}},{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Офлайн-семінар, Україна\",\"Id\":\"9a9305eb-c113-47c9-9b45-5f5a94d3fb65\",\"value\":\"9a9305eb-c113-47c9-9b45-5f5a94d3fb65\",\"displayValue\":\"Офлайн-семінар, Україна\"}}},{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Офлайн-семінар, зарубіж\",\"Id\":\"5f397cfa-8f1f-4b75-8a87-99e5c63ce904\",\"value\":\"5f397cfa-8f1f-4b75-8a87-99e5c63ce904\",\"displayValue\":\"Офлайн-семінар, зарубіж\"}}}]},\"7ebab3e2-84cf-430b-a1b0-30a0bf197dbe\":{\"className\":\"Terrasoft.CompareFilter\",\"filterType\":1,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"Order.BtcOrganization.Id\"},\"isAggregative\":false,\"key\":\"7ebab3e2-84cf-430b-a1b0-30a0bf197dbe\",\"dataValueType\":0,\"leftExpressionCaption\":\"Замовлення.Організація\",\"rightExpression\":{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":0,\"value\":\"e308b781-3c5b-4ecb-89ef-5c1ed4da488e\"}}}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"EdlVwOrderProductCalculation\",\"key\":\"\"}"
+        },
+        {
+          "SchemaColumnUId": "2f560358-9c67-4ddb-8ae8-e9507c0faab9",
+          "Value": "Калькуляція продуктів в замовленні (представлення)"
+        },
+        {
+          "SchemaColumnUId": "2f929142-c949-4965-822b-718d744291fa",
+          "Value": "a4bc97a9-970b-4a13-b684-d9a6303bfd25"
+        },
+        {
+          "SchemaColumnUId": "6e37e4a0-1c37-4475-83aa-dd218ff47173",
+          "Value": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617"
+        },
+        {
+          "SchemaColumnUId": "79a3fa68-aef2-4ed5-86d2-5fb4dc4a7ae3",
+          "Value": "c0d54631-ebab-6e8f-1ec1-b8f79a2df6d3"
+        },
+        {
+          "SchemaColumnUId": "7ac8fc3b-9f5f-40d3-8918-3c18bc54cc23",
+          "Value": "Id"
+        },
+        {
+          "SchemaColumnUId": "8501dbf4-1603-4e8b-b875-e1d9c8de5e8c",
+          "Value": "862ca127-bb7d-0af6-148f-6c349a3c0273",
+          "DisplayValue": "Калькуляція"
+        },
+        {
+          "SchemaColumnUId": "b368f76c-1279-4700-8914-e821390edfdd",
+          "Value": false
+        },
+        {
+          "SchemaColumnUId": "b54b15ab-474f-117c-f6ae-616896984747",
+          "Value": "[{caption:\"Номенклатура.Назва\",metaPath:\"f933ce7e-9973-c62f-ad73-6dc75e3b7010.e3040d2d-93ff-4528-a4b7-42603e08bdcf\",metaPathCaption:\"Номенклатура.Назва\",aggregationType:\"None\",subFilters:\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"EdlVwOrderProductCalculation\\\",\\\"key\\\":\\\"\\\"}\",dataValueType:\"Text\"},{caption:\"Кількість номенклатур в замовленні\",metaPath:\"1eb35e31-5fb2-4beb-795d-03d53e45f9b1\",metaPathCaption:\"Кількість номенклатур в замовленні\",aggregationType:\"None\",subFilters:\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"key\\\":\\\"\\\"}\",dataValueType:\"Integer\"},{caption:\"Загальна сума\",metaPath:\"8335a185-1302-c9f1-2f0d-e3fb3521e013\",metaPathCaption:\"Загальна сума\",aggregationType:\"None\",subFilters:\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"key\\\":\\\"\\\"}\",dataValueType:\"Float\"},{caption:\"Рентабельність\",metaPath:\"701f5ffa-9cf2-0244-2de0-8113b7df066d\",metaPathCaption:\"Рентабельність\",aggregationType:\"None\",subFilters:\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"key\\\":\\\"\\\"}\",dataValueType:\"Float\"},{caption:\"Сума\",metaPath:\"3a3707b9-a348-fb38-1472-4b9251591093\",metaPathCaption:\"Сума\",aggregationType:\"None\",subFilters:\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"key\\\":\\\"\\\"}\",dataValueType:\"Float\"},{caption:\"Сума податків\",metaPath:\"e1254236-00b1-9249-30e8-00eb2c884bb1\",metaPathCaption:\"Сума податків\",aggregationType:\"None\",subFilters:\"{\\\"className\\\":\\\"Terrasoft.FilterGroup\\\",\\\"items\\\":{},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"key\\\":\\\"\\\"}\",dataValueType:\"Float\"}]"
+        },
+        {
+          "SchemaColumnUId": "dcbcf570-397b-4c65-bc5c-ffc91e6cc60a",
+          "Value": "EdlVwOrderProductCalculation"
+        }
+      ]
+    }
+  ]
+}

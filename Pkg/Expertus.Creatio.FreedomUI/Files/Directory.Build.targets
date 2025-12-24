@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Data/**" />
+		<Compile Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas\**" />
+		<Compile Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Resources/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Assemblies/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Data/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/SqlScripts/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/**" />
+		<None Remove="$(PkgPath)/Expertus.Creatio.FreedomUI/Resources/**" />
+  </ItemGroup>
+</Project>

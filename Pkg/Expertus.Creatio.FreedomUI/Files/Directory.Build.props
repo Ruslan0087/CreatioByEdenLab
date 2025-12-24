@@ -1,0 +1,13 @@
+<Project>
+	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/AccountBillingInfo/AccountBillingInfo.cs" Condition="Exists('$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/AccountBillingInfo/AccountBillingInfo.cs')" />
+		<Compile Include="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/Activity/Activity.cs" Condition="Exists('$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/Activity/Activity.cs')" />
+		<Compile Include="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/BtcManagersInCampania/BtcManagersInCampania.cs" Condition="Exists('$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/BtcManagersInCampania/BtcManagersInCampania.cs')" />
+		<Compile Include="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/BtcMcferCampaign/BtcMcferCampaign.cs" Condition="Exists('$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/BtcMcferCampaign/BtcMcferCampaign.cs')" />
+		<Compile Include="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/Btcpriorities/Btcpriorities.cs" Condition="Exists('$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/Btcpriorities/Btcpriorities.cs')" />
+		<Compile Include="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/Case/Case.cs" Condition="Exists('$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/Case/Case.cs')" />
+		<Compile Include="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/EdlCampaignParameterInMailing/EdlCampaignParameterInMailing.cs" Condition="Exists('$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/EdlCampaignParameterInMailing/EdlCampaignParameterInMailing.cs')" />
+		<Compile Include="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/EdlEmailCampaign/EdlEmailCampaign.cs" Condition="Exists('$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/EdlEmailCampaign/EdlEmailCampaign.cs')" />
+		<Compile Include="$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/EdlEmailCampaignTemplate/EdlEmailCampaignTemplate.cs" Condition="Exists('$(PkgPath)/Expertus.Creatio.FreedomUI/Schemas/EdlEmailCampaignTemplate/EdlEmailCampaignTemplate.cs')" />
+	</ItemGroup>
+</Project>

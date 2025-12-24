@@ -1,0 +1,182 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ProcessSchemaManager",
+      "UId": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+      "A2": "BtcProcess_4fc018c",
+      "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+      "B1": [],
+      "B2": [],
+      "B3": [
+        {
+          "UId": "471bdab8-f763-44da-b598-12cb09cb7ed6",
+          "A2": "Btech.Base.Entities",
+          "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+          "GF1": "null"
+        },
+        {
+          "UId": "553530dd-ac15-42f7-a6a4-d42ceffadd69",
+          "A2": "System.Data",
+          "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+          "GF1": "null"
+        },
+        {
+          "UId": "d2a5f681-f1a3-4541-a6fd-9f640d04b1e7",
+          "A2": "Terrasoft.Messaging.Common",
+          "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+          "GF1": "null"
+        }
+      ],
+      "B6": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "B8": "8.0.10.4735",
+      "FJ1": [],
+      "IJ1": true,
+      "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+      "IJ10": true,
+      "BK15": [],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+        "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "BK1": "FFFFFFFF",
+      "BK2": "FFBBBBBB",
+      "BK3": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaLaneSet",
+          "UId": "7daaf870-0d7a-47c7-907c-d18e9418c348",
+          "A2": "LaneSet1",
+          "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+          "BL8": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "BM1": 0,
+          "BM4": [
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+              "UId": "79216e40-726e-464c-8cb0-68a331e0ec03",
+              "A2": "Lane1",
+              "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+              "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+              "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+              "IL2": "7daaf870-0d7a-47c7-907c-d18e9418c348",
+              "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+              "BL8": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+              "CD1": [],
+              "CD2": [],
+              "CD4": "7daaf870-0d7a-47c7-907c-d18e9418c348",
+              "CD7": []
+            }
+          ]
+        }
+      ],
+      "BK5": [],
+      "BK4": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaStartEvent",
+          "UId": "59e765a6-9775-4f65-8e57-02b9883819ec",
+          "A2": "StartEvent1",
+          "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "79216e40-726e-464c-8cb0-68a331e0ec03",
+          "BL3": "50;184",
+          "BL7": "53818048-7868-48f6-ada0-0ebaa65af628",
+          "BL8": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": [],
+          "ED1": false
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaTerminateEvent",
+          "UId": "2e3201e8-8122-4313-9f75-0c8bd684bc6f",
+          "A2": "TerminateEvent1",
+          "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "79216e40-726e-464c-8cb0-68a331e0ec03",
+          "BL3": "600;184",
+          "BL7": "1bd93619-0574-454e-bb4e-cf53b9eb9470",
+          "BL8": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+          "UId": "fe5707d6-a300-43d8-b22e-7259446c1d8c",
+          "A2": "ScriptTask1",
+          "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "79216e40-726e-464c-8cb0-68a331e0ec03",
+          "BL3": "249;172",
+          "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+          "BL8": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "BN2": "69;55",
+          "BO3": true,
+          "BP2": [],
+          "CL2": "FFFFFFFF",
+          "CH1": "//var allContacts = BtcEntityHelperBase.GetEntityListPaged(\"Contact\", new Dictionary<string, object> { }, new List<string> { }, 1000, UserConnection);\n//foreach (var contact in allContacts)\n//{\n//    if (contact == null) continue;\n//    var name = contact.GetTypedColumnValue<string>(\"GivenName\");\n//    var middleName = contact.GetTypedColumnValue<string>(\"MiddleName\");\n//    var surname = contact.GetTypedColumnValue<string>(\"Surname\");\n//    contact.SetColumnValue(\"Name\", surname + \" \" + name + \" \" + middleName);\n//    contact.Save(false);\n//}\n\nSelect selectContacts = new Select(UserConnection)\n\t.Column(\"Contact\", \"Id\")\n\t.Column(\"Contact\", \"GivenName\")\n\t.Column(\"Contact\", \"MiddleName\")\n\t.Column(\"Contact\", \"Surname\")\n\t.From(\"Contact\")\n\tas Select;\n\nvar name = \"\";\nvar middleName = \"\";\nvar surname = \"\";\nGuid contactId;\nstring fullName = \"\";\n\nusing (DBExecutor dbExecutor = UserConnection.EnsureDBConnection())\n{\n    using (IDataReader reader = selectContacts.ExecuteReader(dbExecutor))\n    {\n        while (reader.Read())\n        {\n            contactId = reader.GetValue<Guid>(\"Id\");\n            if (contactId != default)\n            {\n                name = reader.GetValue<string>(\"GivenName\");\n                middleName = reader.GetValue<string>(\"MiddleName\");\n                surname = reader.GetValue<string>(\"Surname\");\n                fullName = surname + \" \" + name + \" \" + middleName;\n            \n                var update = new Update(UserConnection, \"Contact\")\n                    .Set(\"Name\", Column.Parameter(fullName))\n                    .Where(\"Id\").IsEqual(Column.Parameter(contactId));\n                _ = update.Execute();\n            }\n        }\n    }\n}\n\nreturn true;",
+          "CH2": true
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "9471640e-3821-40fe-8fb3-9006035f2f91",
+          "A2": "SequenceFlow1",
+          "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "CI1": "59e765a6-9775-4f65-8e57-02b9883819ec",
+          "CI2": "fe5707d6-a300-43d8-b22e-7259446c1d8c",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "81;200",
+          "CI12": "249;200"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "6529c4de-11f4-4e3e-b38b-836a8ff6588f",
+          "A2": "SequenceFlow2",
+          "A3": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A4": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "7cb835b7-0c27-4c08-8f77-86bc21b9b666",
+          "CI1": "fe5707d6-a300-43d8-b22e-7259446c1d8c",
+          "CI2": "2e3201e8-8122-4313-9f75-0c8bd684bc6f",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "318;200",
+          "CI12": "600;200"
+        }
+      ],
+      "BK9": [],
+      "BK18": "Business Process",
+      "BK29": true,
+      "BK30": true,
+      "BK34": "uk-UA",
+      "Labels": [],
+      "BK24": []
+    }
+  }
+}

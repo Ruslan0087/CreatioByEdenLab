@@ -1,0 +1,4 @@
+DELETE FROM public."SysAdminOperationGrantee"
+WHERE "SysAdminOperationId" = 'fc351fe8-31b7-4022-944e-47764f0d092f';
+INSERT INTO public."SysAdminOperationGrantee" ("Id", "CreatedById", "ModifiedById", "SysAdminOperationId", "SysAdminUnitId", "CanExecute", "Position") VALUES ('c9ad3769-6492-4bef-8092-3a037f28e317', '410006e1-ca4e-4502-a9ec-e54d922d2c00', '410006e1-ca4e-4502-a9ec-e54d922d2c00', 'fc351fe8-31b7-4022-944e-47764f0d092f', '83a43ebc-f36b-1410-298d-001e8c82bcad', true, 0);
+INSERT INTO public."SysAdminOperationGrantee" ("Id", "CreatedById", "ModifiedById", "SysAdminOperationId", "SysAdminUnitId", "CanExecute", "Position") VALUES ('4f22595c-d2b9-47f2-a631-90c2ee35f380', '410006e1-ca4e-4502-a9ec-e54d922d2c00', '410006e1-ca4e-4502-a9ec-e54d922d2c00', 'fc351fe8-31b7-4022-944e-47764f0d092f', '068bfab2-fd44-42bf-8f12-1f79b698a744', true, 1);

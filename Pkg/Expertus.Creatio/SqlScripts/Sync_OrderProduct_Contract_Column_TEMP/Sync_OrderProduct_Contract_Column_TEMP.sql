@@ -1,0 +1,1 @@
+-- UPDATE "OrderProduct" SET "ContractId" = "BtcContractId" WHERE "BtcContractId" IS NOT NULL;

@@ -1,0 +1,82 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "ecbcd9dd-b65d-4eb9-b38d-1d6b673b7e3b",
+      "A2": "EdlCampaignParameterInMailingBusinessRule",
+      "A5": "da5b0c77-956d-48a3-b985-42ddb17af2a0",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "01e5190b-0c98-a9f5-ad62-5cd7beed985f",
+      "B8": "8.1.1.3635",
+      "AD1": "c8dbe899-94c3-411c-9dd6-cc7ec5ef0fc6",
+      "AD2": "EntitySchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "bb70fa9d-0e21-cd7f-91da-d18c70ea7793",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "fa0e8c35-fb45-82de-e0bd-daca2268000f",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "276c3136-c2d2-87a3-a4fa-91ae6a2178ab",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "0e802b31-4da3-d3cd-d281-f217bbc0eb98",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "b00a2168-04ef-475a-3032-a7cf1872def2",
+                        "BRE1": "Boolean",
+                        "BVE1": true
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "406b10f6-0f62-8000-b186-67b488a99a95",
+                        "BRE1": "Boolean",
+                        "BVE1": true
+                      },
+                      "BCO3": 2
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionSetFilter",
+                    "UId": "5ece1fbe-44af-179e-46b5-9bb1f1faeeea",
+                    "BRA2": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                      "UId": "9534e438-8c5e-aa6e-8b8b-f77352aa9154",
+                      "BRX1": "Lot"
+                    },
+                    "BRA3": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                      "UId": "c9747131-6463-cf85-6fea-f7ca1d9ce6b1",
+                      "BVE1": "{\"items\":{\"d3a0a0d1-9fbd-463b-bc20-335b885a5559\":{\"filterType\":1,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"expressionType\":0,\"columnPath\":\"BtcArchival\"},\"isAggregative\":false,\"dataValueType\":12,\"rightExpression\":{\"expressionType\":2,\"parameter\":{\"dataValueType\":12,\"value\":false}}},\"5dc9b76b-37d7-4de7-9651-3f52d7777dcf\":{\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"expressionType\":0,\"columnPath\":\"BtcLotType\"},\"isAggregative\":false,\"dataValueType\":10,\"referenceSchemaName\":\"BtcPriceType\",\"rightExpressions\":[{\"expressionType\":2,\"parameter\":{\"dataValueType\":10,\"value\":{\"Name\":\"Базові ціни\",\"Id\":\"656a1c6b-1bb4-48c0-b3ae-487f18a9e74f\",\"value\":\"656a1c6b-1bb4-48c0-b3ae-487f18a9e74f\",\"displayValue\":\"Базові ціни\"}}},{\"expressionType\":2,\"parameter\":{\"dataValueType\":10,\"value\":{\"Name\":\"Акційні ціни\",\"Id\":\"3acf670e-99bc-465a-bd18-0e5472160ebe\",\"value\":\"3acf670e-99bc-465a-bd18-0e5472160ebe\",\"displayValue\":\"Акційні ціни\"}}}]}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"BtcLot\"}"
+                    }
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "4de2d5ba-e880-a258-6edf-0a285e7fe0f2",
+                "BRT2": 2
+              }
+            ],
+            "BR3": "BusinessRule_e4df4c2"
+          }
+        ]
+      }
+    }
+  }
+}

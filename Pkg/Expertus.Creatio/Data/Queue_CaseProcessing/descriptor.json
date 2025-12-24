@@ -1,0 +1,84 @@
+﻿{
+  "Descriptor": {
+    "UId": "06708c9b-b6f2-ac7f-be4d-e72f316b9bac",
+    "Name": "Queue_CaseProcessing",
+    "ModifiedOnUtc": "\/Date(1715609779000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "c434cf4e-85f5-48e3-b545-bd3fe9c882ab",
+      "Name": "Queue"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "6cae06b4-b7bc-4c70-a5b3-f3d43c046206",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "221254af-1f3e-4307-afae-07b0b4ea6fa8",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Priority",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "0ed6afd7-e32c-4c37-b56b-b7ad5fac5ab6",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "Status",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "b4d49d9d-6e66-4713-bf29-50636fc8a992",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "FilterData",
+        "DataTypeValueUId": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+      },
+      {
+        "ColumnUId": "d3081b72-5be4-42aa-8416-d3b9a39b7395",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "FilterEditData",
+        "DataTypeValueUId": "c0f04627-4620-4bc0-84e5-9419dc8516b1"
+      },
+      {
+        "ColumnUId": "942e7c5a-29da-4ea8-ad7c-17ebb1222459",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "IsManuallyFilling",
+        "DataTypeValueUId": "90b65bf8-0ffc-4141-8779-2420877af907"
+      },
+      {
+        "ColumnUId": "c303a54e-e7fc-4836-854f-82757798e1d5",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "QueueEntitySchema",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "786afe14-f0ad-425b-990a-a4dda251099f",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "BusinessProcessSchema",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      },
+      {
+        "ColumnUId": "621442f1-3fb1-4ea0-ba1d-7f00029c93b2",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "QueueUpdateFrequency",
+        "DataTypeValueUId": "b295071f-7ea9-4e62-8d1a-919bf3732ff2"
+      }
+    ]
+  }
+}

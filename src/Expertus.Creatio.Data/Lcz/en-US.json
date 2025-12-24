@@ -1,0 +1,92 @@
+﻿{
+  "validation": {
+    "accounts": {
+      "edrpou_duplicate": "Unable to save a record. Account with this EDRPOU already exists.",
+      "edrpou_not_correct_lenght": "Invalid field value! Check the correctness of the entered data in the fields: EDRPOU, EDRPOU values, Code for DRFO, Code for DRFO values.",
+      "edrpou_not_digit": "Incorrect format of EDRPOU. Check the correctness of the entered EDRPOU.",
+      "drfo_invalid_length": "Invalid length of DRFO code",
+      "drfo_invalid_symbol": "Invalid format of DRFO code",
+      "ipn_invalid_length": "Invalid length of IPN",
+      "ipn_invalid_symbol": "Invalid format of IPN"
+    },
+    "managers-support-groups": {
+      "duplicate": "Unable to add a record. Record already exists."
+    },
+    "contacts": {
+      "email_duplicate": "Error saving record. Non-unique Email."
+    },
+    "lots": {
+      "online_sale_allowed_duplicate": "Error saving record. Lot organization with online sale allowed already exists."
+    },
+    "incoming_call_phone_number": {
+      "duplicate": "Number already exists"
+    },
+    "account_addresses": {
+      "duplicate": "Unable to add record. Address with the same type already exists"
+    },
+    "contact_addresses": {
+      "duplicate": "Unable to add record. Address with the same type already exists"
+    },
+    "account_communications": {
+      "additional_email_exists": "Impossible to delete primary Email if there is additional one.",
+      "invalid_url": "The link must be in the format \"https://www.example.com\""
+    },
+    "account_billing_info": {
+      "file_duplicate": "Unable to add file. A record with this type has already been added."
+    },
+    "nomenclature_default_measure_unit_setting": {
+      "record_duplicate": "Unable to add the record. Base unit is already specified for this nomenclature type"
+    },
+    "orders": {
+      "products": {
+        "start_date_first_day_of_month": "Start date is incorrect. Start date - only 1 date of the current and following months from the interval in the lot: Date of start of UKD from - Date of start of UKD on.",
+        "start_date_before_lot_start_date": "Start date is incorrect. Select any date from the 1st of the current month to the start date of UKD for on the lot",
+        "start_date_equal_lot_start_date": "Start date is incorrect. The start date must coincide with the UKD start date.",
+        "start_date_product_data": "Date validation error. Please note that to determine the date, the product types and format should match, as well as the specified start and end dates in the Lot!",
+        "start_date_invalid": "Date validation error.",
+        "delete_with_ukd": "Unable to delete order product with UKD"
+      }
+    }
+  },
+  "id3": {
+    "validation": {
+      "contact_not_found": "Contact not found!",
+      "contact_employee": "Contact is employee!",
+      "license_not_found": "License not found",
+      "license_contact_empty": "License contact empty"
+    },
+    "contacts": {
+      "address_changed_message": "{0} Address: {1} for publication changed by Id3 integration"
+    }
+  },
+  "notifications": {
+    "orders": {
+      "exists_ukd_in_product": "The order contains a shipped UKD"
+    },
+    "activities": {
+      "failed_to_reassign_owner": "Failed to reassign activities owner"
+    }
+  },
+  "sys_module_reports": {
+    "service_contract_fop": {
+      "payment_from_act_signing_date": "Акта приймання-передачі наданих послуг",
+      "payment_from_invoice_signing_date": "Рахунку",
+      "end_date": " і діє до {0} року",
+      "state_classifier_empty": "1.3.\tМета використання ЗАМОВНИКОМ Інформаційних ресурсів ВИКОНАВЦЯ – персональне використання ЗАМОВНИКОМ у господарській діяльності, що не пов’язана прямо, або опосередковано з отриманням прибутку.",
+      "state_classifier_filled": "1.3.\tКод предмету закупівлі послуги по Класифікації за ДК 021:2015:{0} – {1}.\n1.4.\tМета використання ЗАМОВНИКОМ Інформаційних ресурсів ВИКОНАВЦЯ – персональне використання ЗАМОВНИКОМ у господарській діяльності, що не пов’язана прямо, або опосередковано з отриманням прибутку."
+    }
+  },
+  "activities": {
+    "lead_from_incoming_call_name_mask": "Incoming call / to {0} / from {1}",
+    "calls": {
+      "no_lead": "Unable to check the next call date. Check if the Lead field is filled in.",
+      "no_campaign": "Lead does not have campaign link.",
+      "time_not_within_campaign": "Select the time of the next call within the campaign. Start: {0:HH:mm} , end: {1:HH:mm}.",
+      "date_greater_two_weeks": "The selected date is outside the range of 14 days from the current date.",
+      "date_less_current_date": "The selected date can't be earlier than today.",
+      "date_exceed_lead_lifetime": "The next call date cannot exceed the last date in the lead's lifetime.",
+      "no_call_threshold": "No call threshold reached.",
+      "recall_threshold": "Recall threshold reached."
+    }
+  }
+}

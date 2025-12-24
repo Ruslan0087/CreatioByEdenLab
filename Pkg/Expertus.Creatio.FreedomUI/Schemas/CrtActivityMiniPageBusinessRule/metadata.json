@@ -1,0 +1,212 @@
+= MetaData.Schema.UId "39e43d2e-0841-44bb-897d-21fa409d412e"
+= MetaData.Schema.A5 "688c49ac-f60f-4135-8791-4089a1bd6875"
+= MetaData.Schema.B6 "01e5190b-0c98-a9f5-ad62-5cd7beed985f"
++ MetaData.Schema.B7 true
+= MetaData.Schema.B8 "8.1.2.3842"
+= MetaData.Schema.AD5 "03d21539-34c2-42ad-bac0-f853d53fb7da"
++ MetaData.Schema.AD4.BRS1 {
+  "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+  "UId": "c5bbf432-94ec-3b6c-7e80-dad80904b65a",
+  "BR1": [
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+      "UId": "08c2a5f6-4792-a022-109f-7422676ae3e6",
+      "BRC1": {
+        "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+        "UId": "0f8821a7-c6c3-d472-2699-84cb54077ced",
+        "BGC1": 1,
+        "BGC2": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+            "UId": "6bf68c6a-f019-18f0-40e7-b6cfd5b98eeb",
+            "BCO1": {
+              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+              "UId": "4b3b5567-659f-a6d7-7063-b95cf418d868",
+              "BRE1": "Lookup",
+              "BRE2": "AttributeValue",
+              "BRX1": "Lead",
+              "BRX2": "ActivityDS"
+            },
+            "BCO3": 1
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+            "UId": "c869d4c1-8979-2af3-616f-df8bb26605d0",
+            "BCO1": {
+              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+              "UId": "5c5359a4-7c81-31f2-a51a-43c2ccb827b7",
+              "BRE1": "Lookup",
+              "BRE2": "AttributeValue",
+              "BRX1": "Owner",
+              "BRX2": "ActivityDS"
+            },
+            "BCO3": 1
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+            "UId": "88284a0e-5ecc-6852-a34e-aad30fca1ae6",
+            "BCO1": {
+              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+              "UId": "d7244d2a-9149-10d2-5120-002d50ae651a",
+              "BRE1": "Lookup",
+              "BRE2": "AttributeValue",
+              "BRX1": "ActivityCategory",
+              "BRX2": "ActivityDS"
+            },
+            "BCO2": {
+              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+              "UId": "a6c84d30-33f0-f563-d512-8493a9618e38",
+              "BRE1": "Lookup",
+              "BRE3": "ActivityCategory",
+              "BVE1": "e52bd583-7825-e011-8165-00155d043204"
+            },
+            "BCO3": 2
+          }
+        ]
+      },
+      "BRC2": [
+        {
+          "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionRequiredElement",
+          "UId": "7bf1eab9-112e-4a0e-f7ba-e539ae7ec20c",
+          "BRA4": "BtcCallResult,BtcResultType"
+        }
+      ]
+    }
+  ],
+  "BR2": [
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "fc56ff38-efdd-ad21-3a0a-08060f9473d1",
+      "BRT2": 2
+    },
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "4290a481-53ec-e465-7b2a-2af105249d80",
+      "BRT1": "ActivityDS",
+      "BRT2": 2
+    },
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "ff649440-e181-9a1f-2b43-609c4bc5fe2d",
+      "BRT1": "Lead",
+      "BRT3": "ActivityDS"
+    },
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "21fdcfce-392f-4eb9-dfa4-53c9fd7683f1",
+      "BRT1": "Owner",
+      "BRT3": "ActivityDS"
+    },
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "4fe4d089-6e1d-6311-eb0f-67d70566a83a",
+      "BRT1": "ActivityCategory",
+      "BRT3": "ActivityDS"
+    }
+  ],
+  "BR3": "BusinessRule_6224628"
+}
++ MetaData.Schema.AD4.BRS1 {
+  "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+  "UId": "11b8b891-e9f7-202a-a227-80943108a1b7",
+  "BR1": [
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+      "UId": "13f0af29-fa7c-9ff3-0a01-5fec16d4bef2",
+      "BRC1": {
+        "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+        "UId": "a3403aa1-ce0a-8e25-45cc-b53a8b38a069",
+        "BGC1": 1,
+        "BGC2": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+            "UId": "60b5474b-6bae-9514-171f-b07851c1fb1a",
+            "BCO1": {
+              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+              "UId": "fef74ac2-3a7f-adfb-413e-cae06d9d88a7",
+              "BRE1": "Lookup",
+              "BRE2": "AttributeValue",
+              "BRX1": "Lead",
+              "BRX2": "ActivityDS"
+            },
+            "BCO3": 1
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+            "UId": "5bd414fc-797d-b7e0-ce56-b5100ad2d4e8",
+            "BCO1": {
+              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+              "UId": "83eacd4d-31ac-15c1-b5cc-2058d127aa1f",
+              "BRE1": "Lookup",
+              "BRE2": "AttributeValue",
+              "BRX1": "Owner",
+              "BRX2": "ActivityDS"
+            },
+            "BCO3": 1
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+            "UId": "206f0618-f91a-72d7-4830-dab6b9a5f631",
+            "BCO1": {
+              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+              "UId": "12e14488-d4d9-bb93-4c51-7eb54f43a088",
+              "BRE1": "Lookup",
+              "BRE2": "AttributeValue",
+              "BRX1": "ActivityCategory",
+              "BRX2": "ActivityDS"
+            },
+            "BCO2": {
+              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+              "UId": "2e484465-a05f-3985-5c5c-03a37d32be77",
+              "BRE1": "Lookup",
+              "BRE3": "ActivityCategory",
+              "BVE1": "03df85bf-6b19-4dea-8463-d5d49b80bb28"
+            },
+            "BCO3": 2
+          }
+        ]
+      },
+      "BRC2": [
+        {
+          "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionRequiredElement",
+          "UId": "bdc54f47-f3b8-68de-8142-5418e8441b5e",
+          "BRA4": "BtcCallResult,BtcResultType"
+        }
+      ]
+    }
+  ],
+  "BR2": [
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "59ca2991-7ae4-3ee7-f0b7-6e075ee410ad",
+      "BRT2": 2
+    },
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "a132b0a8-dcc0-4c73-5fc3-285394ede667",
+      "BRT1": "ActivityDS",
+      "BRT2": 2
+    },
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "40b4b5a3-165c-40a5-14fc-9a2efcba8e06",
+      "BRT1": "Lead",
+      "BRT3": "ActivityDS"
+    },
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "894f3c9b-517e-d401-94c5-1098aef311a4",
+      "BRT1": "Owner",
+      "BRT3": "ActivityDS"
+    },
+    {
+      "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+      "UId": "6b63927c-6908-46e1-7c32-7c2601eaa692",
+      "BRT1": "ActivityCategory",
+      "BRT3": "ActivityDS"
+    }
+  ],
+  "BR3": "BusinessRule_5220c9c"
+}
+~ MetaData.Schema.AD4.BRS1 ["586f7919-5198-a1e2-63c8-cb2ba0c16977","c5bbf432-94ec-3b6c-7e80-dad80904b65a","11b8b891-e9f7-202a-a227-80943108a1b7"]
++ MetaData.Schema.B7 true

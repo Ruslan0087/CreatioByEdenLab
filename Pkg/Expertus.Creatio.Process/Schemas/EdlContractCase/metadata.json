@@ -1,0 +1,136 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "DcmSchemaManager",
+      "UId": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+      "A2": "EdlContractCase",
+      "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "B8": "8.0.1.1990",
+      "FJ1": [],
+      "IJ1": true,
+      "BK8": "51b280eb-d8a3-4932-81b9-ef61a0877aab",
+      "IJ10": true,
+      "EntitySchemaUId": "897be3e4-0333-467d-88e2-b7a945c0d810",
+      "BK15": [],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+        "A4": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "Stages": [
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "4facbee2-21db-4920-a94d-ec8f42519b35",
+          "A2": "Stage1",
+          "A3": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+          "A4": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "Color": "#8ecb60",
+          "StageRecordId": "8f7197fb-af9c-4674-9c7d-3d7d32aa3d2e",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "301bb3c5-cd59-48f9-9c7d-af96ed8680df",
+          "A2": "Stage2",
+          "A3": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+          "A4": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "Color": "#8ecb60",
+          "StageRecordId": "8d54a3df-fcd7-4d89-b182-593bd84b8821",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "2ed164e0-d82f-4a8b-8df8-feaab3d1f432",
+          "A2": "Stage3",
+          "A3": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+          "A4": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "Color": "#8ecb60",
+          "StageRecordId": "1f703f42-f7e8-4e3f-9b54-2b85f62ea507",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "c0441455-9773-4f99-9e83-b6cf33aecd86",
+          "A2": "Stage4",
+          "A3": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+          "A4": "1d4d6064-43cb-49fc-abf1-6402d2ea9178",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "Color": "#ef7e63",
+          "StageRecordId": "bb08517b-c579-4831-975a-e9e870ccdceb",
+          "Elements": [],
+          "IsSuccessful": false
+        }
+      ],
+      "Transitions": [],
+      "StageConnections": {
+        "Connections": [
+          {
+            "Source": "301bb3c5-cd59-48f9-9c7d-af96ed8680df",
+            "Target": "4facbee2-21db-4920-a94d-ec8f42519b35"
+          },
+          {
+            "Source": "4facbee2-21db-4920-a94d-ec8f42519b35",
+            "Target": "301bb3c5-cd59-48f9-9c7d-af96ed8680df"
+          },
+          {
+            "Source": "2ed164e0-d82f-4a8b-8df8-feaab3d1f432",
+            "Target": "4facbee2-21db-4920-a94d-ec8f42519b35"
+          },
+          {
+            "Source": "4facbee2-21db-4920-a94d-ec8f42519b35",
+            "Target": "2ed164e0-d82f-4a8b-8df8-feaab3d1f432"
+          },
+          {
+            "Source": "2ed164e0-d82f-4a8b-8df8-feaab3d1f432",
+            "Target": "301bb3c5-cd59-48f9-9c7d-af96ed8680df"
+          },
+          {
+            "Source": "301bb3c5-cd59-48f9-9c7d-af96ed8680df",
+            "Target": "2ed164e0-d82f-4a8b-8df8-feaab3d1f432"
+          },
+          {
+            "Source": "c0441455-9773-4f99-9e83-b6cf33aecd86",
+            "Target": "4facbee2-21db-4920-a94d-ec8f42519b35"
+          },
+          {
+            "Source": "4facbee2-21db-4920-a94d-ec8f42519b35",
+            "Target": "c0441455-9773-4f99-9e83-b6cf33aecd86"
+          },
+          {
+            "Source": "c0441455-9773-4f99-9e83-b6cf33aecd86",
+            "Target": "301bb3c5-cd59-48f9-9c7d-af96ed8680df"
+          },
+          {
+            "Source": "301bb3c5-cd59-48f9-9c7d-af96ed8680df",
+            "Target": "c0441455-9773-4f99-9e83-b6cf33aecd86"
+          },
+          {
+            "Source": "c0441455-9773-4f99-9e83-b6cf33aecd86",
+            "Target": "2ed164e0-d82f-4a8b-8df8-feaab3d1f432"
+          },
+          {
+            "Source": "2ed164e0-d82f-4a8b-8df8-feaab3d1f432",
+            "Target": "c0441455-9773-4f99-9e83-b6cf33aecd86"
+          }
+        ]
+      },
+      "StageColumnUId": "7c828ea0-9dcb-45b5-b051-7318ca556d11",
+      "Filters": "{\"className\":\"Terrasoft.FilterGroup\",\"items\":{\"db59fcc6-d48b-4e03-8c14-f59ef8bc9fc1\":{\"className\":\"Terrasoft.InFilter\",\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"BtcContractContractType\"},\"isAggregative\":false,\"key\":\"db59fcc6-d48b-4e03-8c14-f59ef8bc9fc1\",\"dataValueType\":10,\"leftExpressionCaption\":\"Тип договору\",\"referenceSchemaName\":\"BtcContractTypeLookup\",\"rightExpressions\":[{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Договір ліцензії\",\"Id\":\"8ce2c1c3-93f5-42c7-a2c8-eb2a1b0cf07a\",\"value\":\"8ce2c1c3-93f5-42c7-a2c8-eb2a1b0cf07a\",\"displayValue\":\"Договір ліцензії\"}}},{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Договір підписки/ друкованої продукції\",\"Id\":\"bd79e5ca-bb6c-4a40-bf9c-a6139a86f159\",\"value\":\"bd79e5ca-bb6c-4a40-bf9c-a6139a86f159\",\"displayValue\":\"Договір підписки/ друкованої продукції\"}}},{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Договір семінар\",\"Id\":\"102ad6be-51f6-4cd9-91ea-39e63058580d\",\"value\":\"102ad6be-51f6-4cd9-91ea-39e63058580d\",\"displayValue\":\"Договір семінар\"}}},{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Договір школи\",\"Id\":\"42362d02-3b97-4fae-8da3-853b871f4569\",\"value\":\"42362d02-3b97-4fae-8da3-853b871f4569\",\"displayValue\":\"Договір школи\"}}}]}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"Contract\",\"key\":\"\"}",
+      "SystemElements": []
+    }
+  }
+}

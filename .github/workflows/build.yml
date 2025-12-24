@@ -1,0 +1,115 @@
+name: 'Build'
+run-name: "Build packages ${{ github.run_number }}"
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+env:
+  WORKFLOW_BUILD_NAME: 'build.yml'
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v2
+        with:
+          dotnet-version: 8.0.x
+
+      - name: .NET - Prepare Nuget
+        run: dotnet nuget add source --username ${{ secrets.READ_GH_PACKAGES_USER }} --password ${{ secrets.READ_GH_PACKAGES_PASS }} --store-password-in-clear-text --name github "https://nuget.pkg.github.com/edenlabllc/index.json"
+
+      - uses: actions/setup-node@v4
+        with:
+          always-auth: true
+          node-version: '20.x'
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@edenlabllc'
+
+      - name: Install clio
+        run: |
+          git clone https://github.com/Advance-Technologies-Foundation/clio.git
+          cd clio
+          dotnet tool install clio -g
+          cd ..
+
+      - name: Cache NuGet packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.nuget/packages
+          key: ${{ runner.os }}-nuget-${{ hashFiles('**/*.csproj') }}
+          restore-keys: |
+            ${{ runner.os }}-nuget-
+
+      - name: .NET - Build backend
+        run: |
+          dotnet restore Terrasoft.Configuration.sln
+          dotnet build Terrasoft.Configuration.sln --configuration Release --no-restore
+
+      - name: Cache Node.js modules
+        uses: actions/cache@v4
+        with:
+          path: frontend/node_modules
+          key: ${{ runner.os }}-node-${{ hashFiles('frontend/**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-node-
+
+      - name: Typescript - Build frontend
+        run: |
+          cd frontend
+          npm set "//npm.pkg.github.com/:_authToken=${{ secrets.NPM_PACKAGES_TOKEN }}"
+          npm install --only=prod
+          npm run build
+          cd ..
+
+      - name: Creatio - Compress packages
+        shell: pwsh
+        run: |
+          $folderNames = (Get-ChildItem ./Pkg -Directory).Name;
+          Write-Host $folderNames;
+          foreach ($folderName in $folderNames) {
+              if (Test-Path -Path ".\Pkg\$folderName\descriptor.json") {
+                  Write-Host "Starting compression of $folderName package"
+                  clio generate-pkg-zip -d ".\Pkg\$folderName.gz" ".\Pkg\$folderName"
+              }
+          }
+          New-Item -ItemType Directory -Force -Path ./artifacts > $null
+
+      - name: Set current date
+        run: echo "CURRENT_DATE=$([System.DateTime]::Now.ToString('dd_MM_yyyy'))" >> $env:GITHUB_ENV
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ vars.PROJECT_NAME }}_dev_${{ env.CURRENT_DATE }}_1.7.${{ github.run_number }}
+          path: Pkg/*.gz
+      - name: Publish commit messages from successfull previous run to summary
+        run: |
+          try {
+            $lastRunUri = "https://api.github.com/repos/${{ github.repository }}/actions/workflows/${{ env.WORKFLOW_BUILD_NAME }}/runs?status=success&page=1&per_page=1"
+            $response = Invoke-RestMethod -Uri $lastRunUri -Headers @{Authorization = "Bearer ${{ secrets.GITHUB_TOKEN }}"}
+            if ($response.workflow_runs.Count -eq 0) {
+                Write-Output "No previous successful runs found."
+                exit 0
+            }
+            
+            $previousRunCommitId = $response.workflow_runs[0].head_commit.id
+            $currentCommitId = $(git rev-parse HEAD)
+            
+            $commitDiffUri = "https://api.github.com/repos/${{ github.repository }}/compare/$previousRunCommitId...$currentCommitId"
+            $commitDiffResponse = Invoke-RestMethod -Uri $commitDiffUri -Headers @{Authorization = "Bearer ${{ secrets.GITHUB_TOKEN }}"}
+            $commits = $commitDiffResponse.commits | ForEach-Object {
+              $shortSha = $_.sha.Substring(0, 7)
+              "[$shortSha]($($_.html_url)) - $($_.commit.message)"
+            }
+
+            $summary = "# Commits`n" + ($commits -join "`n")
+            Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Append -InputObject $summary
+          } catch {
+            Write-Output "An error occurred: $_"
+            exit 0
+          }

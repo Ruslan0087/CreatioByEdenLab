@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Edenlab.Creatio.Process</id>
+    <version>3.0.53</version>
+    <authors>Edenlab.Creatio.Process</authors>
+    <description>Package Description</description>
+    <repository type="git" url="https://github.com/edenlabllc/enterprise-edenlab-core" commit="b950db6e9a7ecc8bd68ba38d57cee3b98e5acc62" />
+    <dependencies>
+      <group targetFramework="net6.0">
+        <dependency id="Edenlab.Creatio.Abstractions" version="3.0.62" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="6.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="6.0.4" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Edenlab.Creatio.Abstractions" version="3.0.62" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="3.1.6" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="3.1.6" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

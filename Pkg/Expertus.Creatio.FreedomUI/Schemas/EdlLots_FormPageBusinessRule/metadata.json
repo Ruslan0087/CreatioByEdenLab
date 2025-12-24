@@ -1,0 +1,260 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "33a4a5ae-57f7-4480-993a-ef58890aa06e",
+      "A2": "EdlLots_FormPageBusinessRule",
+      "A5": "a0e60557-d3b7-4c51-b6e6-4b04082e313b",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "01e5190b-0c98-a9f5-ad62-5cd7beed985f",
+      "B8": "8.1.2.3842",
+      "AD1": "949be8b4-11fe-4758-8247-7f7566a0459a",
+      "AD2": "ClientUnitSchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "6e9ea338-4d31-a3ea-4329-ebd88bb363e4",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "65b68136-94e4-9042-cd47-9a748106119b",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "0308b1ac-f441-1398-e7be-80728ce04780",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "145ccd3c-6c6c-113e-11d7-5b06b3b05ab8",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "e017ace3-ddbc-6e89-0511-6d685149768e",
+                        "BRE1": "Lookup",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "BtcLotType"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "c3f003ac-2fc9-341a-e4c7-8caf5b0f659c",
+                        "BRE1": "Lookup",
+                        "BRE3": "BtcPriceType",
+                        "BVE1": "3acf670e-99bc-465a-bd18-0e5472160ebe"
+                      },
+                      "BCO3": 3
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionHideElement",
+                    "UId": "48220b64-0452-aa4b-82aa-ea85cc12d0c1",
+                    "BRA4": "SalesTab"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "3b4ac805-892d-f4df-23f7-e12bee833fbb",
+                "BRT1": "null",
+                "BRT3": "null",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "962ec762-4894-be13-6e7c-693112be9803",
+                "BRT1": "BtcLotType",
+                "BRT3": "null"
+              }
+            ],
+            "BR3": "BusinessRule_34d7468"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "be0fd64b-7883-8b59-5f6d-9b5587410ba9",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "1fb57879-59e8-640e-fccb-e761f006b626",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "3fd6aa77-334a-5995-6ab8-4e987c84c950",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "cc7d3023-d1df-86d5-f4b2-ff33081c62a7",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "e5aa4b08-1662-9adb-77cc-253075d50868",
+                        "BRE1": "Boolean",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "PDS_BtcSet_kvllz2i"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "1fc9e558-a074-498f-a9ab-58f630510ffb",
+                        "BRE1": "Boolean",
+                        "BVE1": true
+                      },
+                      "BCO3": 2
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionShowElement",
+                    "UId": "b5ad76fb-abd7-bdf9-ba9a-102c0a91262d",
+                    "BRA4": "BtcComplectType"
+                  },
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionRequiredElement",
+                    "UId": "218f1add-99e8-78c7-8018-2b6941ec53d8",
+                    "BRA4": "BtcComplectType"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "7852e8c4-c8d1-fb68-947c-84cdd7b7bc31",
+                "BRT1": "null",
+                "BRT3": "null",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "bc97a61e-52a6-3f5d-40cf-b4e60fc13a51",
+                "BRT1": "PDS_BtcSet_kvllz2i",
+                "BRT3": "null"
+              }
+            ],
+            "BR3": "BusinessRule_4f755c3"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "5a4a990e-53d6-9bbc-674a-81bfcaad722f",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "2b9072fa-fac0-4781-e2e2-49c4fcf34ddb",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "af959aad-fe58-03f2-2f23-93e04754f556",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "f152dc0e-58f4-5c30-590a-4673d41cd65b",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "fd1586d0-8bab-2e69-7531-12f353a7f27b",
+                        "BRE1": "Boolean",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "LockAllFields"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "52096a3c-9051-5644-5442-93000c93b3c2",
+                        "BRE1": "Boolean",
+                        "BVE1": true
+                      },
+                      "BCO3": 2
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionReadonlyElement",
+                    "UId": "d072ca01-4762-b139-0083-ebbac6547cd7",
+                    "BRA4": "BtcLotResponsible,BtcLotStartDateSales,BtcLotFinishDatePaymentGP2,BtcLotFinishDatePayment2,BtcLotShop,BtcActionTerm,BtcLotType,BtcActionType,BtcComplectType,BtcOrderStage,BtcLotNakaz,BtcLotFinishDateSales,CreatedOn,BtcLotTerm1,BtcLotTerm2,BtcLotDiscount,BtcLotSum,BtcLotSumWithDiscount,BtcSet,BtcCoolShop,BtcSubscribeShop,BtcArchival,BtcLotName,BtcPriceList,GridDetailAddBtn_6sn0bj6"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "836d9af2-3b87-6000-0641-97abf400a3d3",
+                "BRT1": "LockAllFields",
+                "BRT3": "null"
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "8a91c593-a63d-f334-783f-114b07770072",
+                "BRT1": "null",
+                "BRT3": "null",
+                "BRT2": 2
+              }
+            ],
+            "BR3": "BusinessRule_e128e41"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "25b6fa5f-55c6-e7f3-c395-56db99e7d23e",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "c3ed6df3-6c43-ca7b-3cf7-cc7c5e9528e8",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "0f561918-ef8e-198a-a818-2a36dbdfcf66",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "3b080218-bec6-aecc-ebdb-8913fc6ba4df",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "bb24ad3f-c6fb-2f99-b922-5abda6e7c117",
+                        "BRE1": "Boolean",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "CanEditSpecialFieldsLot",
+                        "BRX2": "null"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "b3aa4965-fab1-2f61-f8dd-d6aecae34e0b",
+                        "BRE1": "Boolean",
+                        "BVE1": false
+                      },
+                      "BCO3": 2
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionReadonlyElement",
+                    "UId": "a2704309-ec96-cbe4-4406-66765fbea34a",
+                    "BRA4": "BtcLotName,BtcLotTerm2,BtcLotNakaz,BtcLotFinishDateSales"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "1b7b36ee-d13d-e8e3-9882-22ae7870c9c8",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "79ed2bae-f1ac-f472-caa9-2522597e2aff",
+                "BRT1": "CanEditSpecialFieldsLot"
+              }
+            ],
+            "BR3": "BusinessRule_2a9c205"
+          }
+        ]
+      }
+    }
+  }
+}

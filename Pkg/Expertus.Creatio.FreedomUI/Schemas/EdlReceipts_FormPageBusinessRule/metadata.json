@@ -1,0 +1,149 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "a3791c0b-370d-4df8-8a80-0bf67f15f253",
+      "A2": "EdlReceipts_FormPageBusinessRule",
+      "A5": "a0e60557-d3b7-4c51-b6e6-4b04082e313b",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "01e5190b-0c98-a9f5-ad62-5cd7beed985f",
+      "B8": "8.1.2.3842",
+      "AD1": "bc28cd4b-fd74-4820-943b-d13165c06660",
+      "AD2": "ClientUnitSchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "00acfda2-83db-eadd-4507-87103d4994a6",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "ef77d85f-cd89-79f1-2b86-fdf295766a65",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "3ac05a94-8a49-5985-6006-cc607aeb638d",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "a4e0f1e7-40e6-22c5-6a80-4e715bbb79c1",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "1d2d0699-05b2-d1b5-ecf9-6c387d00d0cb",
+                        "BRE1": "Lookup",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "PDS_BtcOperationType_j1rw72u",
+                        "BRX2": "null"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "993404a6-5b8f-b838-0412-97a625cd6ee8",
+                        "BRE1": "Lookup",
+                        "BRE3": "BtcBtcOperationTypeLookup",
+                        "BVE1": "ccfd3fe2-a7e7-429d-b16e-fd6cc5ceaed1"
+                      },
+                      "BCO3": 2
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionHideElement",
+                    "UId": "dae90a5b-6a97-f35f-3eb0-8f7346c78b86",
+                    "BRA4": "BtcCurrency,BtcOrganizationEdrpou,BtcCorrespondentMFOBank,BtcOrganisationMFO,BtcContact,BtcRozpodileno,BtcCorrespondentAccount,BtcPurposeOfPayment,BtcSupplier,BtcCorrespondentBank,BtcOrganizationBankAccount,BtcAccount,BtcPovernennya,BtcRaspredelenie,BtcReceiptStatus,BtcCorrespondent,BtcDateDocument,BtcDocument,BtcOperationCode,BtcSupplierBillingInfo,BtcAccountBillingInfo,BtcCorrespondentEdrpou,Tabs"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "bde9c6bc-11be-e607-eeee-af28ca4fd11d",
+                "BRT1": "null",
+                "BRT3": "null",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "9c78954e-1528-4610-c727-cfbc4846a35c",
+                "BRT1": "PDS_BtcOperationType_j1rw72u",
+                "BRT3": "null"
+              }
+            ],
+            "BR3": "BusinessRule_e121647"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "7775afe2-fa59-16ac-529b-ce0b9679298c",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "ba7610ad-968f-0e27-1f22-5a6df706c3d1",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "fc7b0232-6637-da21-4af0-1168dd9a9284",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "4713cbfb-dccc-cfff-4729-bc98c8e49135",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "f4389e93-b84e-2fcf-9ba7-5c5a00f72abc",
+                        "BRE1": "Lookup",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "PDS_BtcOperationType_j1rw72u",
+                        "BRX2": "null"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "800653b1-7415-a9e4-45ea-fa083a05394e",
+                        "BRE1": "Lookup",
+                        "BRE3": "BtcBtcOperationTypeLookup",
+                        "BVE1": "240d27d2-e4fb-43ca-8418-3c729b2c1503"
+                      },
+                      "BCO3": 2
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionHideElement",
+                    "UId": "26f4ad39-3f65-a4d2-b04e-1a6045ba6f56",
+                    "BRA4": "BtcMainReceipt"
+                  },
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionReadonlyElement",
+                    "UId": "e03791d3-3a31-53e5-f90d-c848badb416c",
+                    "BRA4": "BtcAmount,BtcBuyerSupplierDocument"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "0283fd66-c59d-50bb-cd0a-d27d1f16eeed",
+                "BRT1": "null",
+                "BRT3": "null",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "84448929-65ff-f04f-272e-39fbd85e2362",
+                "BRT1": "PDS_BtcOperationType_j1rw72u",
+                "BRT3": "null"
+              }
+            ],
+            "BR3": "BusinessRule_1c863e6"
+          }
+        ]
+      }
+    }
+  }
+}

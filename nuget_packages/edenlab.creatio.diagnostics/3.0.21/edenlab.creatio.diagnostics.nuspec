@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Edenlab.Creatio.Diagnostics</id>
+    <version>3.0.21</version>
+    <authors>Edenlab.Creatio.Diagnostics</authors>
+    <description>Package Description</description>
+    <repository type="git" url="https://github.com/edenlabllc/enterprise-edenlab-core" commit="c8e4e9db1525e332d224a1a0cbc4c532fca707b9" />
+    <dependencies>
+      <group targetFramework="net6.0">
+        <dependency id="DogStatsD-CSharp-Client" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration.Abstractions" version="6.0.0" exclude="Build,Analyzers" />
+        <dependency id="NLog" version="4.7.15" exclude="Build,Analyzers" />
+        <dependency id="NLog.Target.Datadog" version="1.0.11" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net8.0">
+        <dependency id="DogStatsD-CSharp-Client" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration.Abstractions" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="NLog" version="4.7.15" exclude="Build,Analyzers" />
+        <dependency id="NLog.Target.Datadog" version="1.0.11" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="DogStatsD-CSharp-Client" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration.Abstractions" version="3.1.6" exclude="Build,Analyzers" />
+        <dependency id="NLog" version="4.7.15" exclude="Build,Analyzers" />
+        <dependency id="NLog.Target.Datadog" version="1.0.11" exclude="Build,Analyzers" />
+        <dependency id="System.Diagnostics.DiagnosticSource" version="4.7.1" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="4.7.2" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

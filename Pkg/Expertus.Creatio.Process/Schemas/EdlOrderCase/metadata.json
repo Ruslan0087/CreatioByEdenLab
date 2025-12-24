@@ -1,0 +1,97 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "DcmSchemaManager",
+      "UId": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+      "A2": "EdlOrderCase",
+      "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "B8": "8.0.9.1582",
+      "FJ1": [],
+      "IJ1": true,
+      "BK8": "51b280eb-d8a3-4932-81b9-ef61a0877aab",
+      "IJ10": true,
+      "EntitySchemaUId": "80294582-06b5-4faa-a85f-3323e5536b71",
+      "BK15": [],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+        "A4": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "Stages": [
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "f70724e4-ff85-4e27-8b75-7b14abc3f3b3",
+          "A2": "Stage1",
+          "A3": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A4": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "Color": "#54AA4D",
+          "StageRecordId": "04ca1ed6-1f5f-4973-b3e2-ec6cfd38dde5",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "53552647-b8ed-4251-b469-d582934c0c24",
+          "A2": "Stage2",
+          "A3": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A4": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "Color": "#54AA4D",
+          "StageRecordId": "8445ce95-cbe1-4591-a1d8-6c705b7304ea",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "9d762b2a-7744-46af-ba70-43b81f1c7313",
+          "A2": "Stage3",
+          "A3": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A4": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "Color": "#54AA4D",
+          "StageRecordId": "456bd5bd-2952-49cc-8326-ad9ba680637a",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "e9adc6bc-71eb-4549-a15c-8320552fc273",
+          "A2": "Stage4",
+          "A3": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A4": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "Color": "#54AA4D",
+          "StageRecordId": "5b9bad44-d76c-4f49-9902-76b649cc705c",
+          "Elements": []
+        },
+        {
+          "BL1": "Terrasoft.Core.DcmProcess.DcmSchemaStage",
+          "UId": "b5f061f5-d4ae-40b9-b1f7-ed6ae6677d5d",
+          "A2": "Stage5",
+          "A3": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A4": "40bba1a5-a8da-4e66-99b3-b15dde2cb464",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "ParentStageUId": "e9adc6bc-71eb-4549-a15c-8320552fc273",
+          "Color": "#E06F56",
+          "StageRecordId": "e10e7f5d-469b-469a-9988-064eb044b0c4",
+          "Elements": [],
+          "IsSuccessful": false
+        }
+      ],
+      "Transitions": [],
+      "StageConnections": {},
+      "StageColumnUId": "6bb7d086-75e7-4cbd-8055-578cd36495d1",
+      "Filters": "{\"className\":\"Terrasoft.FilterGroup\",\"items\":{\"56ce42ca-4c35-427b-9a1c-2da0df2ff830\":{\"className\":\"Terrasoft.InFilter\",\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"className\":\"Terrasoft.ColumnExpression\",\"expressionType\":0,\"columnPath\":\"BtcPaymentMethod\"},\"isAggregative\":false,\"key\":\"56ce42ca-4c35-427b-9a1c-2da0df2ff830\",\"dataValueType\":10,\"leftExpressionCaption\":\"Сценарій оплати\",\"referenceSchemaName\":\"BtcPaymentMethodLook\",\"rightExpressions\":[{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Аванс\",\"Id\":\"7b4cea82-ff18-4a16-9ac2-c2649748f55f\",\"value\":\"7b4cea82-ff18-4a16-9ac2-c2649748f55f\",\"displayValue\":\"Аванс\"}}},{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Оплата частинами\",\"Id\":\"2a23de6e-8b64-44d6-9498-49e093603136\",\"value\":\"2a23de6e-8b64-44d6-9498-49e093603136\",\"displayValue\":\"Оплата частинами\"}}},{\"className\":\"Terrasoft.ParameterExpression\",\"expressionType\":2,\"parameter\":{\"className\":\"Terrasoft.Parameter\",\"dataValueType\":10,\"value\":{\"Name\":\"Післяплата\",\"Id\":\"471e65d3-b9fe-4b5d-8d33-dd46a770f21f\",\"value\":\"471e65d3-b9fe-4b5d-8d33-dd46a770f21f\",\"displayValue\":\"Післяплата\"}}}]}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"Order\",\"key\":\"\"}",
+      "SystemElements": []
+    }
+  }
+}

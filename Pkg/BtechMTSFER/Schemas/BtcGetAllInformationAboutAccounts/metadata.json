@@ -1,0 +1,194 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ProcessSchemaManager",
+      "UId": "7989b245-7533-47f0-a277-9b28c0777bbe",
+      "A2": "BtcGetAllInformationAboutAccounts",
+      "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+      "B1": [],
+      "B2": [],
+      "B3": [
+        {
+          "UId": "f094bbd9-2452-4a41-a11d-c03cdc35b085",
+          "A2": "System.Linq",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+          "GF1": "null"
+        },
+        {
+          "UId": "a25dbfda-5936-47be-aa7a-6e0221337883",
+          "A2": "System.Data",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+          "GF1": "null"
+        },
+        {
+          "UId": "d047c285-12a5-4b37-9277-4932db998eb1",
+          "A2": "global::Common.Logging",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+          "GF1": "null"
+        }
+      ],
+      "B6": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "B8": "8.0.3.2908",
+      "FJ1": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "cab9268c-1849-487f-b199-07f68b7aaae4",
+          "A2": "accountsId",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "L1": "4b51a8b5-1ee9-4437-9d58-f35e083cbcdf",
+          "L8": {
+            "GS5": "7989b245-7533-47f0-a277-9b28c0777bbe"
+          }
+        }
+      ],
+      "IJ1": true,
+      "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+      "BK15": [],
+      "BK37": {
+        "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+        "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "BK1": "FFFFFFFF",
+      "BK2": "FFBBBBBB",
+      "BK3": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaLaneSet",
+          "UId": "bbbad1e4-06c0-4e7c-bba5-5b5f128682e5",
+          "A2": "LaneSet1",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+          "BL8": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "BM1": 0,
+          "BM4": [
+            {
+              "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+              "UId": "fb73b024-46a3-407a-b320-e1d7088057e8",
+              "A2": "Lane1",
+              "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+              "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+              "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+              "IL2": "bbbad1e4-06c0-4e7c-bba5-5b5f128682e5",
+              "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+              "BL8": "7989b245-7533-47f0-a277-9b28c0777bbe",
+              "CD1": [],
+              "CD2": [],
+              "CD4": "bbbad1e4-06c0-4e7c-bba5-5b5f128682e5",
+              "CD7": []
+            }
+          ]
+        }
+      ],
+      "BK5": [],
+      "BK4": [
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaStartEvent",
+          "UId": "382a50de-7dc6-44f7-b571-3dca717fdffe",
+          "A2": "StartEvent1",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "fb73b024-46a3-407a-b320-e1d7088057e8",
+          "BL3": "50;184",
+          "BL7": "53818048-7868-48f6-ada0-0ebaa65af628",
+          "BL8": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": [],
+          "ED1": false
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaTerminateEvent",
+          "UId": "f38c99c7-0b15-40fb-9858-52364232a78a",
+          "A2": "TerminateEvent1",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "fb73b024-46a3-407a-b320-e1d7088057e8",
+          "BL3": "600;184",
+          "BL7": "1bd93619-0574-454e-bb4e-cf53b9eb9470",
+          "BL8": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": []
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+          "UId": "c12be21c-678a-48fc-9a6c-8ce62e782b48",
+          "A2": "ScriptTask1",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "IL2": "fb73b024-46a3-407a-b320-e1d7088057e8",
+          "BL3": "267;172",
+          "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+          "BL8": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "BN2": "69;55",
+          "BO3": true,
+          "BP2": [],
+          "CL2": "FFFFFFFF",
+          "CH1": "List<Guid> allAccounts = GetAllAccounts(context.UserConnection);\nCheckAllAccountsEDRPOU(allAccounts, context.UserConnection);\nreturn true;",
+          "CH2": true
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "a9a27dc2-c0cb-419f-87c5-eb88a32c1ea1",
+          "A2": "SequenceFlow1",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "CI1": "382a50de-7dc6-44f7-b571-3dca717fdffe",
+          "CI2": "c12be21c-678a-48fc-9a6c-8ce62e782b48",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "81;200",
+          "CI12": "267;200"
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "10a42ba3-1605-4093-ad66-1e0590ded4ed",
+          "A2": "SequenceFlow2",
+          "A3": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A4": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "7989b245-7533-47f0-a277-9b28c0777bbe",
+          "CI1": "c12be21c-678a-48fc-9a6c-8ce62e782b48",
+          "CI2": "f38c99c7-0b15-40fb-9858-52364232a78a",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "336;200",
+          "CI12": "600;200"
+        }
+      ],
+      "BK9": [],
+      "BK18": "Business Process",
+      "BK29": true,
+      "BK30": true,
+      "BK32": "public virtual List<Guid> GetAllAccounts(UserConnection userConnection)\n{\n\tList<Guid> allAccountsId = new List<Guid>();\n\tSelect select = new Select(userConnection).Column(\"Id\").Column(\"BtcUpdateInformationDate\").From(\"Account\");\n\tDateTime thirtyDaysBefore = DateTime.Now.AddDays(-30);\n\tusing (DBExecutor dbExecutor = userConnection.EnsureDBConnection())\n\t{\n\t\tusing (IDataReader reader = select.ExecuteReader(dbExecutor))\n\t\t{\n\t\t\twhile (reader.Read())\n\t\t\t{\n\t\t\t\tif(reader.GetColumnValue<DateTime>(\"BtcUpdateInformationDate\") < thirtyDaysBefore)\n\t\t\t\t{\n\t\t\t\t\tallAccountsId.Add(reader.GetColumnValue<Guid>(\"Id\"));\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\tLogManager.GetLogger(\"BtcGetAllInformationAboutAccounts\").Info($\"allAccountsId.Count {allAccountsId.Count}\");\n\treturn allAccountsId;\n}\n\npublic virtual void CheckAllAccountsEDRPOU(List<Guid> allAccounts, UserConnection userConnection)\n{\n\tBtcYouScoreService youScoreService = new BtcYouScoreService(userConnection);\n\tLogManager.GetLogger(\"BtcGetAllInformationAboutAccounts\").Info($\"MTSFERCheckAccountByEDRPOU userConnection.CurrentUser.ContactId {userConnection.CurrentUser.ContactId}\");\n\ttry\n\t{\n\t\tforeach(Guid accountId in allAccounts)\n\t\t{\n\t\t\tstring result = youScoreService.CheckAccountByEDRPOU(accountId);\n\t\t\tLogManager.GetLogger(\"BtcGetAllInformationAboutAccounts\").Info($\"CheckAllAccountsEDRPOU result {result}\");\n\t\t}\n\t}\n\tcatch(Exception e)\n\t{\n\t\tLogManager.GetLogger(\"BtcGetAllInformationAboutAccounts\").Error($\"CheckAllAccountsEDRPOU Exception {e.Message}\", e);\n\t\tthrow new Exception(e.Message+\"CheckAllAccountsEDRPOU\");\n\t}\n}",
+      "BK34": "null",
+      "Labels": [],
+      "BK24": []
+    }
+  }
+}

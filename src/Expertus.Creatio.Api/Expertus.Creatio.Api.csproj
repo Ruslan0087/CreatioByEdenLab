@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>None</ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
+    <LangVersion>12</LangVersion>
+    <NoWarn>SA0001,NU1902,NU1903,NU1904</NoWarn>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Nullable>enable</Nullable>
+    <MSBuildWarningsAsMessages>MSB3277</MSBuildWarningsAsMessages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Edenlab.Creatio.Files" Version="3.0.69" />
+    <PackageReference Include="Edenlab.Creatio.Localizations" Version="3.0.45" />
+    <PackageReference Include="Edenlab.Creatio.Web.AspNet" Version="3.0.147" />
+    <PackageReference Include="PolySharp" Version="1.15.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+      <PackageReference Include="StyleCop.Analyzers" Version="1.2.0-beta.435">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.Core" Version="5.6.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Expertus.Creatio.Abstractions\Expertus.Creatio.Abstractions.csproj" />
+    <ProjectReference Include="..\Expertus.Creatio.Contracts\Expertus.Creatio.Contracts.csproj" />
+    <ProjectReference Include="..\Expertus.Creatio.Core\Expertus.Creatio.Core.csproj" />
+    <ProjectReference Include="..\Expertus.Creatio.Infrastructure\Expertus.Creatio.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

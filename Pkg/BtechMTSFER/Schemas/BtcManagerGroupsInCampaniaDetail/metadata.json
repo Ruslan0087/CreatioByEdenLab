@@ -1,0 +1,353 @@
+= MetaData.Schema.UId "d73b4670-5985-4fde-8d89-fd0f52c7d7ae"
+= MetaData.Schema.A2 "BtcManagerGroupsInCampaniaDetail"
+= MetaData.Schema.A5 "7f074e22-f8bd-4c6b-87bf-89687084fc98"
+= MetaData.Schema.B6 "76b22d16-3958-3f51-4c49-ae5354650d0d"
+= MetaData.Schema.B8 "8.0.1.1990"
+= MetaData.Schema.EG1.UId "64d2e11e-d6af-4cce-8300-1a85dd5e4587"
+= MetaData.Schema.EG1.A2 "BtcManagerGroupsInCampaniaDetailEventsProcess"
+= MetaData.Schema.EG1.A5 "7f074e22-f8bd-4c6b-87bf-89687084fc98"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "8.0.1.1990"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
++ MetaData.Schema.EG1.BK3 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaLaneSet",
+  "UId": "8e264d9b-006f-48c2-bd49-7d423eb16d0c",
+  "A2": "LaneSet_8e264d9b006f48c2bd497d423eb16d0c",
+  "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+  "BL3": "0;5",
+  "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+  "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "BL9": "EntitySchemaManager",
+  "BM1": 0,
+  "BM4": [
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaLane",
+      "UId": "69b92c2a-1e31-440c-8095-a586d976c59f",
+      "A2": "Lane_69b92c2a1e31440c8095a586d976c59f",
+      "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "IL2": "8e264d9b-006f-48c2-bd49-7d423eb16d0c",
+      "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+      "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "BL9": "EntitySchemaManager",
+      "CD1": [],
+      "CD2": [],
+      "CD4": "8e264d9b-006f-48c2-bd49-7d423eb16d0c",
+      "CD7": []
+    }
+  ]
+}
+- MetaData.Schema.EG1.BK3.["619c2403-5046-4076-b4ec-5421200d9785"]
+- MetaData.Schema.EG1.BK3.["079c1a2b-96d1-4935-9764-180b73ed11ac"]
+~ MetaData.Schema.EG1.BK3 ["8e264d9b-006f-48c2-bd49-7d423eb16d0c"]
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaEventSubProcess",
+  "UId": "8b2db9c4-f5f4-4145-920b-1c09da911f5f",
+  "A2": "EventSubProcess1_8b2db9c4f5f44145920b1c09da911f5f",
+  "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+  "IL2": "69b92c2a-1e31-440c-8095-a586d976c59f",
+  "BL3": "434;121",
+  "BL7": "0824af03-1340-47a3-8787-ef542f566992",
+  "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "BL9": "EntitySchemaManager",
+  "BN1": true,
+  "BN2": "300;300",
+  "BP2": [],
+  "CK1": true,
+  "CK2": [
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaStartMessageEvent",
+      "UId": "8246c251-37a9-4b2b-bc6e-231ef083561a",
+      "A2": "StartMessage1_8246c25137a94b2bbc6e231ef083561a",
+      "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "IL2": "8b2db9c4-f5f4-4145-920b-1c09da911f5f",
+      "BL3": "60;135",
+      "BL7": "429178f5-d44a-40d6-8b74-e72cad04ee73",
+      "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "BL9": "EntitySchemaManager",
+      "BN2": "31;31",
+      "FC1": [],
+      "ED1": false,
+      "CJ1": "BtcManagerGroupsInCampaniaDetailInserted"
+    },
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+      "UId": "2b581825-e427-4c6c-9bbb-3af0d1a7c7b8",
+      "A2": "ScriptTask1_2b581825e4274c6c9bbb3af0d1a7c7b8",
+      "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "IL2": "8b2db9c4-f5f4-4145-920b-1c09da911f5f",
+      "BL3": "179;123",
+      "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+      "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "BL9": "EntitySchemaManager",
+      "BN2": "69;55",
+      "BP2": [],
+      "CL2": "FFFFFFFF",
+      "CH1": "BtcInserted();\nreturn true;",
+      "CH2": true
+    }
+  ],
+  "CK3": []
+}
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaEventSubProcess",
+  "UId": "b9019d17-4b66-400a-aca3-28870132623f",
+  "A2": "EventSubProcess2_b9019d174b66400aaca328870132623f",
+  "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+  "IL2": "69b92c2a-1e31-440c-8095-a586d976c59f",
+  "BL3": "814;121",
+  "BL7": "0824af03-1340-47a3-8787-ef542f566992",
+  "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "BL9": "EntitySchemaManager",
+  "BN1": true,
+  "BN2": "300;300",
+  "BP2": [],
+  "CK1": true,
+  "CK2": [
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaStartMessageEvent",
+      "UId": "dd9d894d-c707-4f4a-8dca-f85a2a18debc",
+      "A2": "StartMessage2_dd9d894dc7074f4a8dcaf85a2a18debc",
+      "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "IL2": "b9019d17-4b66-400a-aca3-28870132623f",
+      "BL3": "52;135",
+      "BL7": "429178f5-d44a-40d6-8b74-e72cad04ee73",
+      "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "BL9": "EntitySchemaManager",
+      "BN2": "31;31",
+      "FC1": [],
+      "ED1": false,
+      "CJ1": "BtcManagerGroupsInCampaniaDetailDeleting"
+    },
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+      "UId": "736ad5c4-3285-40e6-9dd8-d3a491927ed6",
+      "A2": "ScriptTask2_736ad5c4328540e69dd8d3a491927ed6",
+      "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "IL2": "b9019d17-4b66-400a-aca3-28870132623f",
+      "BL3": "173;123",
+      "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+      "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "BL9": "EntitySchemaManager",
+      "BN2": "69;55",
+      "BP2": [],
+      "CL2": "FFFFFFFF",
+      "CH1": "BtcDeleting();\nreturn true;",
+      "CH2": true
+    }
+  ],
+  "CK3": []
+}
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaEventSubProcess",
+  "UId": "720ea9e9-751b-4eef-a50e-421c797e2a96",
+  "A2": "EventSubProcess3_720ea9e9751b4eefa50e421c797e2a96",
+  "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+  "IL2": "69b92c2a-1e31-440c-8095-a586d976c59f",
+  "BL3": "434;-188",
+  "BL7": "0824af03-1340-47a3-8787-ef542f566992",
+  "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "BL9": "EntitySchemaManager",
+  "BN1": true,
+  "BN2": "300;300",
+  "BP2": [],
+  "CK1": true,
+  "CK2": [
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaStartMessageEvent",
+      "UId": "88d1dcc5-c70a-4a56-8283-6b9e46ecfefc",
+      "A2": "StartMessage3_88d1dcc5c70a4a5682836b9e46ecfefc",
+      "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "IL2": "720ea9e9-751b-4eef-a50e-421c797e2a96",
+      "BL3": "63;135",
+      "BL7": "429178f5-d44a-40d6-8b74-e72cad04ee73",
+      "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "BL9": "EntitySchemaManager",
+      "BN2": "31;31",
+      "FC1": [],
+      "ED1": false,
+      "CJ1": "BtcManagerGroupsInCampaniaDetailInserting"
+    },
+    {
+      "BL1": "Terrasoft.Core.Process.ProcessSchemaScriptTask",
+      "UId": "0baf6f9f-aeb9-42a2-911b-bee808463ad4",
+      "A2": "ScriptTask3_0baf6f9faeb942a2911bbee808463ad4",
+      "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+      "IL2": "720ea9e9-751b-4eef-a50e-421c797e2a96",
+      "BL3": "177;123",
+      "BL7": "0e490dda-e140-4441-b600-6f5c64d024df",
+      "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+      "BL9": "EntitySchemaManager",
+      "BN2": "69;55",
+      "BP2": [],
+      "CL2": "FFFFFFFF",
+      "CH1": "BtcInserting();\nreturn true;",
+      "CH2": true
+    }
+  ],
+  "CK3": []
+}
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+  "UId": "82920759-9359-4ed3-a765-b2e73061ccd3",
+  "A2": "SequenceFlow1_8292075993594ed3a765b2e73061ccd3",
+  "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+  "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+  "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "BL9": "EntitySchemaManager",
+  "CI1": "8246c251-37a9-4b2b-bc6e-231ef083561a",
+  "CI2": "2b581825-e427-4c6c-9bbb-3af0d1a7c7b8",
+  "CI3": "null",
+  "CI5": "FF939598",
+  "CI6": 1,
+  "CI11": "525;272",
+  "CI12": "613;272"
+}
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+  "UId": "d76fffd0-4d5c-46e1-8517-bf1afa05ffb4",
+  "A2": "SequenceFlow2_d76fffd04d5c46e18517bf1afa05ffb4",
+  "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+  "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+  "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "BL9": "EntitySchemaManager",
+  "CI1": "dd9d894d-c707-4f4a-8dca-f85a2a18debc",
+  "CI2": "736ad5c4-3285-40e6-9dd8-d3a491927ed6",
+  "CI3": "null",
+  "CI5": "FF939598",
+  "CI6": 1,
+  "CI11": "897;272",
+  "CI12": "987;272"
+}
++ MetaData.Schema.EG1.BK4 {
+  "BL1": "Terrasoft.Core.Process.ProcessSchemaSequenceFlow",
+  "UId": "b3d8ce37-99a7-403f-982f-5c7b774f98f3",
+  "A2": "SequenceFlow3_b3d8ce3799a7403f982f5c7b774f98f3",
+  "A3": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A4": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "A5": "76b22d16-3958-3f51-4c49-ae5354650d0d",
+  "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+  "BL8": "64d2e11e-d6af-4cce-8300-1a85dd5e4587",
+  "BL9": "EntitySchemaManager",
+  "CI1": "88d1dcc5-c70a-4a56-8283-6b9e46ecfefc",
+  "CI2": "0baf6f9f-aeb9-42a2-911b-bee808463ad4",
+  "CI3": "null",
+  "CI5": "FF939598",
+  "CI6": 1,
+  "CI11": "528;-37",
+  "CI12": "611;-37"
+}
+- MetaData.Schema.EG1.BK4.["08594d74-60b0-45ce-bf17-bac1a8b127f7"]
+- MetaData.Schema.EG1.BK4.["90027ac8-c9c3-4d21-a4f9-da1cde752cd1"]
+- MetaData.Schema.EG1.BK4.["5f3bfbbe-1820-44ca-92f1-6f993169b2dd"]
+- MetaData.Schema.EG1.BK4.["dbf48103-dcf6-4f53-a052-d727a95ea0b4"]
+- MetaData.Schema.EG1.BK4.["f0646c74-f291-474f-9a10-143ee868f1c9"]
+- MetaData.Schema.EG1.BK4.["8140d7e7-fb91-4999-8347-543345440efb"]
+- MetaData.Schema.EG1.BK4.["db2f2393-5d29-47cf-a756-8e26392d342f"]
+- MetaData.Schema.EG1.BK4.["60ca0a5b-c2b5-4ee3-acd8-f25e9e91ec44"]
+- MetaData.Schema.EG1.BK4.["7feb971a-3b75-486d-bb0b-92352f82a420"]
+- MetaData.Schema.EG1.BK4.["2f317c63-b9de-4594-befc-1e8413c1ddfe"]
+- MetaData.Schema.EG1.BK4.["8a5a0739-a2a3-4581-9476-2909c2e98c39"]
+- MetaData.Schema.EG1.BK4.["a53d2c03-849b-47b6-9032-066c63d26056"]
+- MetaData.Schema.EG1.BK4.["76ca325d-c9c6-4992-b7d6-11b890506ae3"]
+~ MetaData.Schema.EG1.BK4 ["8b2db9c4-f5f4-4145-920b-1c09da911f5f","b9019d17-4b66-400a-aca3-28870132623f","720ea9e9-751b-4eef-a50e-421c797e2a96","82920759-9359-4ed3-a765-b2e73061ccd3","d76fffd0-4d5c-46e1-8517-bf1afa05ffb4","b3d8ce37-99a7-403f-982f-5c7b774f98f3"]
++ MetaData.Schema.EG1.JC1 {
+  "UId": "d73b4670-5985-4fde-8d89-fd0f52c7d7ae"
+}
+~ MetaData.Schema.EG1.JC1 ["d73b4670-5985-4fde-8d89-fd0f52c7d7ae","1bab9dcf-17d5-49f8-9536-8e0064f1dce0"]
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D38 true
++ MetaData.Schema.D4 "a3d26493-f455-4a41-8660-d3147a2b3317"
+- MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16
+- MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16
+- MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16
+- MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16
+- MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16
+- MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16
++ MetaData.Schema.D2 {
+  "UId": "a3d26493-f455-4a41-8660-d3147a2b3317",
+  "A2": "BtcName",
+  "A3": "d73b4670-5985-4fde-8d89-fd0f52c7d7ae",
+  "A4": "d73b4670-5985-4fde-8d89-fd0f52c7d7ae",
+  "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "243e5f93-4970-45bf-b844-3d17d66c4b7c",
+  "A2": "BtcBtcMcferCampaign",
+  "A3": "d73b4670-5985-4fde-8d89-fd0f52c7d7ae",
+  "A4": "d73b4670-5985-4fde-8d89-fd0f52c7d7ae",
+  "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "2bb6404c-b7c3-4576-8b55-ec4ea9f347d9",
+  "E5": false,
+  "E6": true,
+  "E9": true,
+  "E17": "BtcBtcMcferCampaignId",
+  "E18": "BtcBtcMcferCampaignBtcName"
+}
++ MetaData.Schema.D2 {
+  "UId": "2e5bfafd-bc2c-4816-9f9d-3087221862bf",
+  "A2": "BtcManagerGroup",
+  "A3": "d73b4670-5985-4fde-8d89-fd0f52c7d7ae",
+  "A4": "d73b4670-5985-4fde-8d89-fd0f52c7d7ae",
+  "A5": "7f074e22-f8bd-4c6b-87bf-89687084fc98",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "fe3ab81e-9eb7-4621-8616-a142080738b1",
+  "E6": true,
+  "E17": "BtcManagerGroupId",
+  "E18": "BtcManagerGroupName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","a3d26493-f455-4a41-8660-d3147a2b3317","243e5f93-4970-45bf-b844-3d17d66c4b7c","2e5bfafd-bc2c-4816-9f9d-3087221862bf"]
+= MetaData.Schema.D20.A2 "BtcManagerGroupsInCampaniaDetailEvents"
++ MetaData.Schema.D20.FA5 true
++ MetaData.Schema.D20.FA6 true
++ MetaData.Schema.D20.FA7 true
++ MetaData.Schema.D20.FA11 true
++ MetaData.Schema.D20.FA12 true
+= MetaData.Schema.D36.A3 "d73b4670-5985-4fde-8d89-fd0f52c7d7ae"
+= MetaData.Schema.D36.BS1 false
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA15
+- MetaData.Schema.B7
++ MetaData.Schema.B7 false
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false
