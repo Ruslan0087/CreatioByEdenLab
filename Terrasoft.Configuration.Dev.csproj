@@ -349,13 +349,13 @@
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
-		<Reference Include="CrtSecurity">
-			<HintPath>$(PkgPath)/CrtSecurity/Files/Bin/CrtSecurity.dll</HintPath>
+		<Reference Include="CrtMLangContent">
+			<HintPath>$(PkgPath)/CrtMLangContent/Files/Bin/CrtMLangContent.dll</HintPath>
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
-		<Reference Include="CrtMLangContent">
-			<HintPath>$(PkgPath)/CrtMLangContent/Files/Bin/CrtMLangContent.dll</HintPath>
+		<Reference Include="CrtSecurity">
+			<HintPath>$(PkgPath)/CrtSecurity/Files/Bin/CrtSecurity.dll</HintPath>
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
@@ -419,11 +419,6 @@
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
-		<Reference Include="CrtPortal">
-			<HintPath>$(PkgPath)/CrtPortal/Files/Bin/CrtPortal.dll</HintPath>
-			<SpecificVersion>False</SpecificVersion>
-			<Private>False</Private>
-		</Reference>
 		<Reference Include="CrtCaseService">
 			<HintPath>$(PkgPath)/CrtCaseService/Files/Bin/CrtCaseService.dll</HintPath>
 			<SpecificVersion>False</SpecificVersion>
@@ -434,18 +429,23 @@
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
+		<Reference Include="CrtPortal">
+			<HintPath>$(PkgPath)/CrtPortal/Files/Bin/CrtPortal.dll</HintPath>
+			<SpecificVersion>False</SpecificVersion>
+			<Private>False</Private>
+		</Reference>
 		<Reference Include="CrtSLM">
 			<HintPath>$(PkgPath)/CrtSLM/Files/Bin/CrtSLM.dll</HintPath>
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
-		<Reference Include="CrtContractVisaProvider">
-			<HintPath>$(PkgPath)/CrtContractVisaProvider/Files/Bin/CrtContractVisaProvider.dll</HintPath>
+		<Reference Include="CrtInvoiceVisaProvider">
+			<HintPath>$(PkgPath)/CrtInvoiceVisaProvider/Files/Bin/CrtInvoiceVisaProvider.dll</HintPath>
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
-		<Reference Include="CrtInvoiceVisaProvider">
-			<HintPath>$(PkgPath)/CrtInvoiceVisaProvider/Files/Bin/CrtInvoiceVisaProvider.dll</HintPath>
+		<Reference Include="CrtContractVisaProvider">
+			<HintPath>$(PkgPath)/CrtContractVisaProvider/Files/Bin/CrtContractVisaProvider.dll</HintPath>
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
